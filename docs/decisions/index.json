@@ -1061,6 +1061,25 @@
       "amended_by": []
     },
     {
+      "id": "D-199",
+      "ids": [
+        "D-199"
+      ],
+      "label": "D-199",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-11-29",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "usage-and-pacing"
+      ],
+      "rule": "Sessions paused for lack of usage stay unarchived, so the maintainer can continue each one later. The coordinator archives a session only when its work is finished and the maintainer does not want it kept.",
+      "entry": "operations.md#d-199",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

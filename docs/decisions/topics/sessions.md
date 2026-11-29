@@ -56,6 +56,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-185](../operations.md#d-185) | 2026-11-29 | All projects cut to the essentials so the week's usage lasts to 5 December. The coordinator keeps only 3D running, and ZIN keeps its build, reworked trees, map and Haiku drawing. The rest waits. Nothing is simplified. |
 | [D-190](../operations.md#d-190) | 2026-11-29 | Weekly usage reached 80% on 29 Nov with six days left, so until the 5 December reset only the humanoid template work keeps running on the coordinator's side. The beast, demon, devil, goblin and clip-video lanes pause with resume notes. Narrows D-185. |
 | [D-197](../operations.md#d-197) | 2026-11-29 | With the weekly limit near (96%), work continues on the maintainer's Anthropic API key, up to $100, not on the subscription or its extra usage. Lanes keep their lean pace and the coordinator logs the spend. Narrows D-142 and D-190 for this week. |
+| [D-199](../operations.md#d-199) | 2026-11-29 | Sessions paused for lack of usage stay unarchived, so the maintainer can continue each one later. The coordinator archives a session only when its work is finished and the maintainer does not want it kept. |
 
 ## Replaced or expired on this topic
 

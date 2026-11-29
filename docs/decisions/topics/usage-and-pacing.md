@@ -38,6 +38,7 @@ Weekly usage, session limits, model and effort choices. These are the rules in f
 | [D-190](../operations.md#d-190) | 2026-11-29 | Weekly usage reached 80% on 29 Nov with six days left, so until the 5 December reset only the humanoid template work keeps running on the coordinator's side. The beast, demon, devil, goblin and clip-video lanes pause with resume notes. Narrows D-185. |
 | [D-194](../3d.md#d-194) | 2026-11-29 | The 3D workflow trailer is an impressive motion-graphics trailer built on Opus at high effort. It shows only accepted models and accepted clips in in-game footage, reusing earlier in-game captures. Its worker picks the music and the maintainer approves it. It follows the maintainer's trailer standard, as kept by the Mac Live Tools lead. |
 | [D-197](../operations.md#d-197) | 2026-11-29 | With the weekly limit near (96%), work continues on the maintainer's Anthropic API key, up to $100, not on the subscription or its extra usage. Lanes keep their lean pace and the coordinator logs the spend. Narrows D-142 and D-190 for this week. |
+| [D-199](../operations.md#d-199) | 2026-11-29 | Sessions paused for lack of usage stay unarchived, so the maintainer can continue each one later. The coordinator archives a session only when its work is finished and the maintainer does not want it kept. |
 
 ## Replaced or expired on this topic
 
