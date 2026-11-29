@@ -365,8 +365,26 @@ def render_readme(records):
     return text
 
 
+def table_problems(data) -> list[str]:
+    """Every row of a table must have as many cells as its header, or the row would be dropped."""
+    problems = []
+    for name, d in data.items():
+        for sec, rows in d["secs"].items():
+            if not rows:
+                continue
+            want = len(cells(d["lines"][rows[0]]))
+            for i in rows[1:]:
+                got = len(cells(d["lines"][i]))
+                if got != want:
+                    problems.append(f"docs/decisions/{name}.md line {i + 1} ({sec}): {got} cells, header has {want}")
+    return problems
+
+
 def generate():
     data = load()
+    bad = table_problems(data)
+    if bad:
+        raise SystemExit("table rows with the wrong number of cells:\n  " + "\n  ".join(bad))
     records, replaced_rows, anchor_of, state, amended = build(data)
     files = {}
     for name, lines in rewrite_tables(data, records, replaced_rows, anchor_of, state, amended).items():
