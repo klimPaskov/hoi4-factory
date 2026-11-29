@@ -15,6 +15,26 @@ Project-folder edition: **v02**. Use the parent `hoi4-factory/` directory as you
 
 Implementation is deferred by the maintainer. The next implementation action, when it comes, is explicit authorization of **S01 only**. The copyable [Claude Code S01 prompt](06-agent-handoffs/CLAUDE-CODE-START-STAGE-01.md) is ready for that future step. Do not infer permission to initialize or implement the product from opening this archive.
 
+## What is current and what is history
+
+Look here first to know which folder to trust for what. The newest rule on any subject lives in [decisions](decisions/README.md), whose topic map leads to one page per subject.
+
+| Folder or file | State | Use it for |
+|---|---|---|
+| [decisions](decisions/README.md) | Current | The rules in force, by project and by topic, with the dated record and what replaced what |
+| [09-planning](09-planning/NEXT-STEPS-2026-11.md) | Current | The plan across every HOI4 project, priorities and open questions |
+| [PACKAGE_STATUS](PACKAGE_STATUS.md), [MASTER_GOAL](MASTER_GOAL.md) | Current | Where the package stands and the product goal |
+| [07-developer-workflow](07-developer-workflow/SKILLS-AND-INSTRUCTION-MAP.md) | Current | Skills, workflow pages, video standard, engineering lessons, knowledge changelog |
+| [04-implementation-stages](04-implementation-stages/ROADMAP.md) | Current | The stage roadmap and the packet for each stage |
+| [05-verification](05-verification/REQUIREMENTS-ACCEPTANCE-MATRIX.md) | Current | Acceptance rows, tests and risks |
+| [06-agent-handoffs](06-agent-handoffs/STAGE-HANDOFF-TEMPLATE.md) | Current | Stage prompts and the handoff template |
+| [03-subsystem-specs](03-subsystem-specs) | Baseline | Subsystem behavior the stages implement |
+| [01-product](01-product/product-requirements.md) | Baseline | Requirements, users and scenarios |
+| [02-architecture](02-architecture/contracts-and-interfaces.md) | Baseline, decision files are history | Contracts and state model are current. The ADR files [options and decisions](02-architecture/options-and-decisions.md) and [maintainer decisions](02-architecture/maintainer-decisions-2026-10-24.md) are history that the decisions index points into |
+| [08-expansion-research](08-expansion-research/README.md) | Approved plan, its [decision record](08-expansion-research/00-decision-record.md) is history | The expansion plan and research behind it |
+| [design](design/DESIGN-DECISIONS.md) | History | The page designs the maintainer chose |
+| [00-research](00-research/00-executive-recommendation.md) | History | The research that led to the architecture |
+
 ## Package map
 
 | Area | Contents |

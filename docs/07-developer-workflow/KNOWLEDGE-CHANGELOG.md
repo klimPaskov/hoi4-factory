@@ -2,6 +2,14 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.74, 2026-11-29, decisions index and topic pages
+
+- New `scripts/decisions_index.py`. It reads the In force, Decisions and Replaced or expired tables of every file in `docs/decisions/` and generates `docs/decisions/index.json` (one record per row with ID, file, group, date, status, topics, rule, entry link, replaces and replaced-by), one page per topic under `docs/decisions/topics/` and the topic map in the decisions README. It also gives every dated Decisions row an anchor (`operations.md#d-33`) and a status mark with a link to what replaced or amended it. Row text is never changed.
+- The package validator runs `decisions_index.py --check` (check `decision_index_in_sync`), so the tables, index and topic pages cannot drift. D-35's recording steps gain a final step: run `--write`.
+- The decisions README now opens with how to find the rule in force, and `docs/README.md` marks each folder as current or historical.
+- Reason and evidence: the maintainer asked on 2026-11-29 for decisions and docs organised so agents and coordinators find the rule in one or two reads. About 390 rules sat in nine files, grouped by file but not by subject such as Tripo, game launches or usage.
+- Authority: the maintainer's request and D-90. It widens no access, cost or scope, and no decision's meaning changed.
+
 ## 0.2.73, 2026-11-29, video standard and standing answers
 
 - New page `VIDEO-STANDARD.md`: the maintainer's trailer and video standard (two acts, motion graphics, music proposed and approved, accepted models only in in-game footage with particles and sound, provider wording and the Tripo referral link, deliverables, delivery folder and tidying). The `prepare-promotion-release` skill points to it.

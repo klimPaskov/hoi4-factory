@@ -269,6 +269,17 @@ def main() -> int:
     except (OSError, subprocess.TimeoutExpired) as exc:
         skill_errors.append(str(exc))
     add("skills_frontmatter_import_and_drift", skill_errors, real_skill_files=12)
+    decision_errors = []
+    index_script = root / "scripts/decisions_index.py"
+    if index_script.exists():
+        try:
+            run = subprocess.run([sys.executable, str(index_script), "--check"],
+                cwd=root, capture_output=True, text=True, timeout=60)
+            if run.returncode:
+                decision_errors.append("Decision index is stale: " + run.stdout.strip() + run.stderr.strip())
+        except (OSError, subprocess.TimeoutExpired) as exc:
+            decision_errors.append(str(exc))
+    add("decision_index_in_sync", decision_errors)
     config_errors = []
     try:
         c = parsed_toml[".codex/config.toml"]
