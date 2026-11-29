@@ -55,3 +55,12 @@ The maintainer's Gemini voice for Act 2 and narrated cuts, from his own key in a
 - The maintainer approves the music first, then the cuts. The coordinator posts the final render in the maintainer's chat. The maintainer publishes, and agents upload and post nothing (R-12).
 - After delivery, delete the video's own stale material (old revisions, unused renders and plates, scratch stages). List anything else that looks stale, with sizes, for the maintainer, and delete none of it.
 - Before anything reaches the maintainer, look at every scene at full size yourself, then have a fresh-context reviewer check it (D-144).
+
+## Lessons from the 3D workflow trailer (2026-11-29)
+
+- Before reusing old game footage, check it with `ffprobe` for a sound track and with a frame grab at each role's peak for its particles. The 2026-10-04 unit captures have no sound, and some attacks hide their muzzle flash at that zoom. Read which particles a unit should fire from its entity `.asset` files first.
+- Rerun the kit's current check on every unit a video names before writing the script. Units accepted for their look can fail newer checks, so pick the walkthrough unit from the units that pass today.
+- A plain Blender render cannot show a death that burns away with particles. Show such clips only from the game.
+- The WSL copy renders at about 3 fps with `llvmpipe`, which is too slow for trailer footage. `GALLIUM_DRIVER=d3d12` gives WSLg's accelerated renderer. Prove one take at 30 fps or better with sound before shooting a list.
+- Map a track's sections before cutting it. Measure the loudness per bar with `ffmpeg astats` after `aresample` to the source rate, because a chunk size counted at the wrong rate shifts every bar.
+- In HyperFrames, a flash or overlay animated with `fromTo` from a visible state shows at that state before its start time. Give such tweens `immediateRender: false` and hide the element in CSS.
