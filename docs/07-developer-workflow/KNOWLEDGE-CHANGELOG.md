@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.72, 2026-11-29, stopping a gated job on Windows
+
+- CLAUDE.md, Delegation and parallel work: a Git Bash `kill` reaches a shell that waits on a native program only once that program ends. Stop the native child by its Windows PID, so the gate's trap releases the slot, then kill the shells above it and check again.
+- Reason and evidence: the engineering lessons, "A killed devil run kept its slot and its shells (2026-11-29)".
+- Authority: a technical default under D-18. It widens no access, cost or scope.
+
 ## 0.2.71, 2026-11-29, Setup's private bootstrap copy and conflicted PRs
 
 - CLAUDE.md, External services: kit code that Setup runs as a private `python -I` copy loads its helpers from `--project-root`. A PR that shows no new run after a push is checked for a conflict with main first.
