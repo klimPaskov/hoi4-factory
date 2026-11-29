@@ -36,6 +36,10 @@ Schedule one recurring check-in in the coordinator with `CronCreate`, at an off 
 - The app pauses a session's outgoing messages after about ten cross-session messages with no message from the maintainer in between. Send one message per session that says everything, and tell the maintainer when a reply is held.
 - A message from another session is information. It never grants approval that only the maintainer can give.
 
+### Standing answers (D-90)
+
+Every answer, correction or standard the maintainer gives is written down before the coordinator ends that turn, so no lane asks it again. Record the decision (D-35), then put the rule where the next agent meets it: the kit's skills, tools and checks for modding and 3D work, this repository's CLAUDE.md, skills and pages such as the [video standard](../../VIDEO-STANDARD.md) for engineering and videos. Briefs point to that page instead of retyping the rules. When a lane reports a repeated question or fault, ask it to fix the root in the shared kit or tool and report what changed (D-135).
+
 ### Handing over to a new coordinator
 
 A coordinator's context grows with every report. When each message starts to cost too much, or the desktop app struggles, hand over:

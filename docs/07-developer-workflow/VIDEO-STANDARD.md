@@ -1,0 +1,57 @@
+# Trailer and video standard
+
+Every trailer, promo and tutorial video for the maintainer's tools follows this page. It collects the maintainer's standing answers (D-62, D-189, D-194, D-195), so no video agent has to ask them again. A brief points here instead of retyping them. When the maintainer answers a new video question, add the answer here in the same session.
+
+## Structure
+
+- About 3 to 4 minutes in two acts, with one design language and one musical arc.
+- Act 1 runs 60 to 90 s. It is fast and music-driven, with captions only and cuts and graphic hits on the beat. It opens with a hook in the first 3 s, then shows the product's strengths.
+- A deliberate turn follows (a breakdown, a tempo drop or a title beat).
+- Act 2 runs about 2 minutes. It is slower, and a voice-over explains how the tool works and what it does. The end card gives the repository address.
+- Act 1 also works alone. It feeds a 30 to 45 s vertical short (9:16), inline clips for Reddit and Discord, and a loopable README clip a few seconds long.
+- The feel is high-budget, with impressive motion graphics synced to the music's beat, but slow enough to follow. A plain cut of renders is not a trailer.
+
+## Motion graphics
+
+Restrained, modern and legible over busy footage: one typeface family, a small colour set, kinetic captions, animated callouts on the real UI, lower thirds, and an overlay panel showing what the agent does and why. The panel is composited in the edit from a time-stamped log, never a window over the app during capture. Everything is built by script (HyperFrames on the PC), so every cut re-renders from an edit list.
+
+## Music
+
+- The video agent proposes the music and the maintainer approves it before the final edit. Nothing is final before his yes.
+- His taste is electronic, funky, with strong bass. Propose 6 to 8 tracks, each with its licence, source, tempo, length and why it fits. When an earlier video of the same series has an approved track, it is the first option, and the maintainer chose to reuse it for the 3D workflow trailer.
+- Use only licences that allow public monetised video, keep a credits file with every asset's licence, and never use the captured app's own music as the soundtrack.
+- Master at about -14 LUFS and duck the music under the voice.
+
+## Footage
+
+- Real footage only, never a constructed or staged result. Write a shoot list before filming: every claimed capability gets a short real capture (what is on screen, the exact prompt or calls, the length, the line it supports).
+- Capture the app and its sound in one file, with a clock file that maps recording time to the action log.
+- 3D models appear only where the maintainer accepted the model and the clip. They are shown in in-game footage. Earlier in-game captures of accepted models may be reused even when the model's files changed since, so new and older accepted models appear together.
+- In-game footage shows each unit's particle effects (fire, smoke, muzzle flashes, glows) and its in-game sound. A capture without them is redone, not shown. The video's own sound design (hits, whooshes, impacts on the cuts) sits on top, under the music.
+- A check or tool result shown on screen is the real current output. Never show a pass for a unit that fails the current check.
+- Game captures follow the game rules in CLAUDE.md (the D-33 windows or the isolated WSL copy) and each mod's own CLAUDE.md or AGENTS.md.
+
+## Text and provider wording
+
+- Captions are short, plain and confident. Numbers come only from measured results. Features are shown as working, without "in development" marks, and long experimental footage is labelled experimental.
+- A trademark and affiliation line goes on the end card and in descriptions where a third party's product appears.
+- 3D models are shown as made with the 3D workflow. Tripo is named as the recommended provider, no provider is named per model, and the video never says Tripo made every model. Meshy is a supported provider too (D-196).
+- The 3D trailer's end card says that viewers get benefits by signing up to Tripo through the maintainer's referral link, with a readable short form and the invite code WZ7AIS. The full link (in `docs/3d-resources.md` of the kit) goes in the Reddit post body and the YouTube description.
+
+## Voice
+
+The maintainer's Gemini voice for Act 2 and narrated cuts, from his own key in a private secrets file, never printed or logged. Act 1 has no voice. Offer 2 or 3 takes, and mark the video as containing a synthetic voice where the platform asks.
+
+## Deliverables
+
+- The video files, 3 title options with one recommended, a full description (what it is, the link, how to try it, credits per licence, chapters to the second, the experimental note where it applies), tags, a pinned comment, and `.srt` captions for the voice and the on-screen text.
+- Thumbnails of two kinds, labelled: some composed by script from real frames and the project's own graphics, and about 3 image-generated key art pieces with the title added by script. Generated images are art: never a fake screenshot or result, no real people, no third-party logos.
+- A POSTS file with a Reddit post (2 titles and a plain, specific body covering what works today, what is experimental, how to try it and an invitation for feedback), a shorter variant, a Discord announcement, a release paragraph and a README caption.
+- An edit list and a REVIEW file listing each output, its length and contents, open choices, and what more time would improve.
+
+## Delivery and tidying
+
+- The final video and every deliverable go in the maintainer's video library, in their own clearly named folder that follows the library's `Start here.md` and `Video index.md`. Add a row to both. Working files stay in the library's working-files area.
+- The maintainer approves the music first, then the cuts. The coordinator posts the final render in the maintainer's chat. The maintainer publishes, and agents upload and post nothing (R-12).
+- After delivery, delete the video's own stale material (old revisions, unused renders and plates, scratch stages). List anything else that looks stale, with sizes, for the maintainer, and delete none of it.
+- Before anything reaches the maintainer, look at every scene at full size yourself, then have a fresh-context reviewer check it (D-144).

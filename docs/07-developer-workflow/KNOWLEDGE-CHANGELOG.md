@@ -2,6 +2,13 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.73, 2026-11-29, video standard and standing answers
+
+- New page `VIDEO-STANDARD.md`: the maintainer's trailer and video standard (two acts, motion graphics, music proposed and approved, accepted models only in in-game footage with particles and sound, provider wording and the Tripo referral link, deliverables, delivery folder and tidying). The `prepare-promotion-release` skill points to it.
+- `coordinate-sessions` skill: a "Standing answers" step. Each maintainer answer or standard is recorded and put where the next agent meets it before the turn ends, and briefs point there.
+- Reason and evidence: the maintainer asked on 2026-11-29 that repeated questions, problems and standards never have to be gone through again (D-90). D-194, D-195 and D-196 were answered in one evening and had to be relayed lane by lane.
+- Authority: the maintainer's request and D-90. It widens no access, cost or scope.
+
 ## 0.2.72, 2026-11-29, stopping a gated job on Windows
 
 - CLAUDE.md, Delegation and parallel work: a Git Bash `kill` reaches a shell that waits on a native program only once that program ends. Stop the native child by its Windows PID, so the gate's trap releases the slot, then kill the shells above it and check again.
