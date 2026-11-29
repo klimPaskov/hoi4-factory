@@ -4089,6 +4089,24 @@
       "amended_by": []
     },
     {
+      "id": "D-198",
+      "ids": [
+        "D-198"
+      ],
+      "label": "D-198",
+      "file": "kit.md",
+      "group": "Knowledge and generated copies",
+      "since": "2026-11-29",
+      "status": "in force",
+      "topics": [
+        "kit"
+      ],
+      "rule": "The kit gets a built-in learning system: a user file in the home folder, project lessons committed with the mod after a privacy scan, de-identified kit suggestions the user may file, a learned digest of up to about 1,050 tokens at session start, and project check rules. Agents keep project knowledge current and say so in one line. Deleting, promoting to the kit and learning from untrusted text need the user.",
+      "entry": "kit.md#d-198",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "FR-4",
       "ids": [
         "FR-4"
