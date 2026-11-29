@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.71, 2026-11-29, Setup's private bootstrap copy and conflicted PRs
+
+- CLAUDE.md, External services: kit code that Setup runs as a private `python -I` copy loads its helpers from `--project-root`. A PR that shows no new run after a push is checked for a conflict with main first.
+- Reason and evidence: the engineering lessons, "The 3D component never got ready through Setup, and a conflicted PR ran no CI (2026-11-29)".
+- Authority: a technical default under D-18. It widens no access, cost or scope.
+
 ## 0.2.70, 2026-11-28, check ownership before moving a .work folder
 
 - CLAUDE.md, Working environment, cleanup: before moving or deleting a `.work` folder, check that `.work/INDEX.md` names you as its owner and that no script, RESUME or STATUS file under `.work/` names its path.
