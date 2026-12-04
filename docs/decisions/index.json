@@ -1382,6 +1382,25 @@
       "amended_by": []
     },
     {
+      "id": "D-225",
+      "ids": [
+        "D-225"
+      ],
+      "label": "D-225",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "releases-and-promotion"
+      ],
+      "rule": "Third-party art in the public repositories stays as it is: the base-game textures in the kit, the reference images from The New Order and The Fire Rises in the hoi4-imagegen gallery, whose teams agreed, and the kit's super-event assets. Nothing is removed or replaced for the release.",
+      "entry": "operations.md#d-225",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
