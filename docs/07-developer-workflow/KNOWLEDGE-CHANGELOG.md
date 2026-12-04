@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.90, 2026-12-04, a coordinator's handover opens with its standing facts
+
+- `coordinate-sessions`: the handover opens with a list of every date, deadline and limit in force, and the coordinator reads it again after a context summary before any question about pace or usage.
+- Reason and evidence: on 2026-12-04 a context summary dropped the recorded fact that the subscription ended the next day. The coordinator then asked the maintainer two usage questions built on a reset a week later, and he had to point the fact out. The story is in the engineering lessons.
+
 ## 0.2.89, 2026-12-04, outside model services are tested from a neutral container
 
 - CLAUDE.md: another vendor's model service or agent client is tested only from a container with a neutral user and neutral paths, after a search of what it can read for the account name.
