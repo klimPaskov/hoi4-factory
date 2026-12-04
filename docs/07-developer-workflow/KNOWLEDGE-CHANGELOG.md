@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.86, 2026-12-04, release runs first in the CI queue, memory a lowered pool does not free
+
+- CLAUDE.md: before a release run reaches its macOS jobs, every lane cancels its queued runs that need not merge that day, and a CI hold is lifted only once the release's macOS jobs have started. A Docker image build or container run fills the WSL file cache like any large job in WSL. Lowering the heavy pool stops no running job, and `status` then hides the slots above the new size. Read the subject's decision page before asking the maintainer a question.
+- Reason and evidence: on 2026-12-04 lifted CI holds put 21 macOS jobs ahead of a release's signing jobs with one runner free, and two lanes cancelling their queued runs cut the queue to 11 within minutes. The same evening a pool lowered to one slot freed little memory at first, because two renders finished their work, a Docker image build left 4.6 GB in the WSL cache and `status` showed one slot while three were held. The story is in the engineering lessons.
+- Authority: D-90, D-96 and D-113. It widens no access, cost or scope.
+
 ## 0.2.85, 2026-12-04, merge freezes and headless agent runs
 
 - CLAUDE.md: a merge freeze before a release goes to every lane with an open pull request in that repository, taken from `gh pr list`, and it names pushes and reruns as well as merges. A headless agent run takes no heavy slot, one runs per lane with 8 GB of RAM free, and the reserve counts never sum to more than the pool size.
