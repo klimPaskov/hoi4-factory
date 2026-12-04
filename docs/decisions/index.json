@@ -1101,6 +1101,27 @@
       "amended_by": []
     },
     {
+      "id": "D-203",
+      "ids": [
+        "D-203"
+      ],
+      "label": "D-203",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "usage-and-pacing",
+        "trailers-and-video",
+        "zin"
+      ],
+      "rule": "Video production becomes a reusable, project-independent agentic workflow with permanent standards: profiles per kind of video, tools that let agents inspect whole videos (contact sheets, transition strips, motion, audio and timing checks), read-only critics at milestones, a production log, shared cue data for music and picture, a library of procedural effects, and measured cost per stage with economical, standard and premium profiles. It never uses Fable: scripts first, cheap models for routine work, Sonnet for most work and Opus only for the hardest creative calls and key reviews. No new paid service is added. Its core stays separate from any one renderer, provider or interface, so it can later become part of Urushi, and open timeline formats are evaluated. It is applied first to the ZIN videos and the tool showcase videos, which are finished with ZIN and the public tools before the tutorial is recorded.",
+      "entry": "operations.md#d-203",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
