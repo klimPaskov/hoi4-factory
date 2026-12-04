@@ -11,7 +11,7 @@ The maintainer films the "From Zero to Hero" tutorial when all of this is true (
 - [ ] The software and workflow milestones below are implemented, tested and publicly available.
 - [ ] The 3D workflow trailer is finished.
 - [ ] The ZIN trailer is finished.
-- [ ] The ZIN development video is finished.
+- [ ] The ZIN development video is finished. It is the all-in-one ecosystem trailer, with ZIN as the example mod (D-226).
 - [ ] The planned HOI4 Live Tools videos are finished.
 - [ ] The all-in-one ecosystem trailer is finished.
 - [ ] The whole tutorial workflow has been rehearsed from a clean environment on the public app, tools and install procedures.
@@ -48,7 +48,7 @@ The detailed plan of each video stays with its owner and is not restated here.
 |---|---|---|---|
 | 3D workflow trailer | 3d-trailer-2 | First cut rendered. Voice, title and thumbnail chosen (D-207, D-217, D-224). The fixes from two review passes are being rendered. No shot may show a weapon fault (D-211) | Fire attack renders, sound laid under the in-game clips, a final look by the maintainer |
 | ZIN trailer | ZIN lead, with the video lead | Plan, two storyboard sheets and a music analysis exist. The video lead builds the first animatic from them with ZIN's committed art and the 29 Nov Linux captures. Fresh stills come from the Linux copy after each build. No armed 3D unit appears before the weapon checks pass | ZIN art in its approved looks, footage from the Linux copy, the ZIN video identity |
-| ZIN development video | ZIN lead, with the video lead | Not started. What this video is has been asked of the maintainer, because no plan for it exists apart from the tools showcase trailer. Footage of real sessions and the build state is being gathered meanwhile | ZIN build state, screen recordings of real sessions |
+| ZIN development video | video-lead | The same video as the all-in-one ecosystem trailer, with ZIN shown as the example mod being built (D-226). No separate making-of video is made. Its state is the ecosystem trailer's row. | [D-226](../decisions/operations.md#d-226) |
 | HOI4 Live Tools videos | Live Tools coordinator | Four are planned: the trailer in two acts (draft 2 exists on stand-in footage), the narrated campaign film (outline), the raw full-length run (assembler tested) and a vertical short with clips (drafts). All wait for a clean recorded campaign, by the maintainer's word. The Live Tools coordinator reports his answer of 4 Dec: the tool comes first and the video work starts when the time demands it, and the testing mode gets its own trailer or a part of the main one. Every gameplay shot in the drafts is a stand-in. Real footage so far: two peace-only recordings of 29 Nov | The maintainer's word to record, the Mac for one sitting of several hours and for capture sessions, a build that plays the campaign well, his approval of the cuts |
 | All-in-one ecosystem trailer | video-lead | Brief and a storyboard of 17 shots exist. It is the same video as the tools showcase trailer, in the two-act form of the tool videos, with ZIN shown as one mod built with the tools. A first cut from what is real today is being built, with a list of shots to swap after the releases and the new name | Verified capabilities from the milestones above, the app's final name, the released app's real screens |
 

@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.83, 2026-12-04, the game may run on the Mac
+
+- CLAUDE.md: the game may be started on the Mac at any time, and it is closed first when something there needs the maintainer's own action. This replaces the line that the game is never started on the Mac.
+- Reason and evidence: the maintainer's answer of 2026-12-04, recorded as D-228.
+- Authority: D-228, a maintainer decision. The Windows game rules are unchanged.
+
 ## 0.2.82, 2026-12-04, CI queue and process killers
 
 - CLAUDE.md: one push per pull request when the Actions queue is deep, superseded runs are cancelled, and pull request workflows cancel their older runs. A script that stops processes reads the command line and parent, skips headless modes and is tested with a stand-in.

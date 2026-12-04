@@ -1401,6 +1401,65 @@
       "amended_by": []
     },
     {
+      "id": "D-226",
+      "ids": [
+        "D-226"
+      ],
+      "label": "D-226",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video",
+        "zin"
+      ],
+      "rule": "The \"ZIN development video\" in the list of required videos is the tools showcase, the all-in-one ecosystem trailer, with ZIN shown as the example mod being built. There is no separate making-of video, so the earlier ZIN answer that no making-of is shown stands.",
+      "entry": "operations.md#d-226",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-227",
+      "ids": [
+        "D-227"
+      ],
+      "label": "D-227",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "money-keys-privacy"
+      ],
+      "rule": "HOI4 Mod Setup keeps its name at 1.0. The two shortlists of new names are closed and no lane spends more time on a rename.",
+      "entry": "operations.md#d-227",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-228",
+      "ids": [
+        "D-228"
+      ],
+      "label": "D-228",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "game-launches",
+        "sessions",
+        "machines"
+      ],
+      "rule": "On the Mac, agents may start the game at any time. When something on the Mac needs the maintainer's own action, the game is closed first so that he can do it. This replaces the rule that the game is never started on the Mac. The Mac Live Tools coordinator names the session that runs it, one instance at a time.",
+      "entry": "operations.md#d-228",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
