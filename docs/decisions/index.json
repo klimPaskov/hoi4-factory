@@ -1542,6 +1542,27 @@
       "amended_by": []
     },
     {
+      "id": "D-235",
+      "ids": [
+        "D-235"
+      ],
+      "label": "D-235",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "usage-and-pacing",
+        "releases-and-promotion",
+        "trailers-and-video"
+      ],
+      "rule": "With weekly usage at 92% and the reset on 11 December, the remaining usage goes to the videos and the releases only. Every other lane pauses with its work pushed and an exact RESUME.",
+      "entry": "operations.md#d-235",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
