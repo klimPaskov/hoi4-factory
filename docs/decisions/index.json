@@ -7440,6 +7440,45 @@
       "amended_by": []
     },
     {
+      "id": "D-210",
+      "ids": [
+        "D-210"
+      ],
+      "label": "D-210",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "money-keys-privacy",
+        "3d-route",
+        "zin"
+      ],
+      "rule": "A bulky unit whose skin fails some library animation sets after the weight transfers have been tried leaves those sets out, and its report lists them. Its own clips stay fully checked. Base clips face front: the hips stay within 20 degrees of front in idle and move and within 40 degrees in defend and retreat. The mounted rider is the ZIN cavalry rider rebuilt on the template, swaying with the horse's gait and synced to its clips. Every approval set carries a hand close-up sheet, and a unit whose hands fail is not shown or shipped.",
+      "entry": "3d.md#d-210",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-211",
+      "ids": [
+        "D-211"
+      ],
+      "label": "D-211",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "money-keys-privacy",
+        "3d-route"
+      ],
+      "rule": "Weapon handling is the top 3D priority. A unit with a weapon holds it by the grip with the hand closed around it, the right way round, uses it in its attacks with the business end moving toward the target, and the weapon never passes through the body, the ground or the other arm in any frame. Each of these is a check that blocks, and the approval set carries a weapon close-up sheet.",
+      "entry": "3d.md#d-211",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-128",
       "ids": [
         "D-128"
