@@ -49,6 +49,7 @@ Windows, Mac and WSL rules. These are the rules in force on this topic across ev
 | [D-220](../operations.md#d-220) | 2026-12-04 | HOI4 Mod Setup is never started on the maintainer's Windows PC, because its windows take over the machine while he works. The app, its installer and any test that opens a window run in a Linux container or in WSL with a virtual display and a scratch home folder. A check that truly needs Windows is recorded as not run, with its steps. |
 | [D-228](../operations.md#d-228) | 2026-12-04 | On the Mac, agents may start the game at any time. When something on the Mac needs the maintainer's own action, the game is closed first so that he can do it. This replaces the rule that the game is never started on the Mac. The Mac Live Tools coordinator names the session that runs it, one instance at a time. |
 | [D-230](../operations.md#d-230) | 2026-12-04 | The Mac coordinator may run HOI4 Mod Setup's public install on the Mac, which adds the HOI4 tools and skills to the Claude configuration there, so a real agent session can be recorded for the all-in-one trailer. The recording shows the Claude desktop app. |
+| [D-232](../operations.md#d-232) | 2026-12-04 | ZIN may be copied to the Mac and started there with HOI4 Live Tools, so the flagship trailer's beat of live testing in the game is captured where Live Tools is fully supported. |
 
 ## Replaced or expired on this topic
 

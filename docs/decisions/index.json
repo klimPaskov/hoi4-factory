@@ -1501,6 +1501,27 @@
       "amended_by": []
     },
     {
+      "id": "D-232",
+      "ids": [
+        "D-232"
+      ],
+      "label": "D-232",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video",
+        "machines",
+        "zin"
+      ],
+      "rule": "ZIN may be copied to the Mac and started there with HOI4 Live Tools, so the flagship trailer's beat of live testing in the game is captured where Live Tools is fully supported.",
+      "entry": "operations.md#d-232",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
