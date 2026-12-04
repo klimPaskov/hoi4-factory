@@ -96,6 +96,7 @@ The kit's 3D route, models, animation and review rules. These are the rules in f
 | [D-194](../3d.md#d-194) | 2026-11-29 | The 3D workflow trailer is an impressive motion-graphics trailer built on Opus at high effort. It shows only accepted models and accepted clips in in-game footage, reusing earlier in-game captures. Its worker picks the music and the maintainer approves it. It follows the maintainer's trailer standard, as kept by the Mac Live Tools lead. |
 | [D-195](../3d.md#d-195) | 2026-11-29 | The maintainer's Tripo referral link is advertised in the 3D trailer's end card, its Reddit post body and its YouTube description. HOI4 Mod Setup and the kit's agent also recommend it to users who have no Tripo account yet or need a subscription. |
 | [D-196](../3d.md#d-196) | 2026-11-29 | Meshy stays a fully supported provider for every kind of model the workflow makes (units and any other model a user asks for), and the full Meshy workflow keeps working and takes the new improvements. Tripo is recommended because it gives better, more reliable results and is tested more. Clarifies D-188. |
+| [D-202](../3d.md#d-202) | 2026-12-04 | For the 3D trailer's Windows takes the runner may use a debug launch and console camera commands on a private user folder. An agent builds the four shared Canvas workflows in the maintainer's Chrome. The public sample units are the M2A4 light tank and one accepted walking unit. |
 
 ## Replaced or expired on this topic
 
