@@ -84,6 +84,7 @@ Spending, API keys, accounts and what stays private. These are the rules in forc
 | [D-197](../operations.md#d-197) | 2026-11-29 | With the weekly limit near (96%), work continues on the maintainer's Anthropic API key, up to $100, not on the subscription or its extra usage. Lanes keep their lean pace and the coordinator logs the spend. Narrows D-142 and D-190 for this week. |
 | [D-200](../operations.md#d-200) | 2026-12-04 | Final-day push: the subscription ends on 5 Dec, so the reset allowance is used in full on 4 Dec on implemented, tested, merged work toward public release. Lanes run in parallel, land small merged PRs, keep resume notes current and never wait on the maintainer. Completed chats are archived. |
 | [D-202](../3d.md#d-202) | 2026-12-04 | For the 3D trailer's Windows takes the runner may use a debug launch and console camera commands on a private user folder. An agent builds the four shared Canvas workflows in the maintainer's Chrome. The public sample units are the M2A4 light tank and one accepted walking unit. |
+| [D-204](../operations.md#d-204) | 2026-12-04 | The maintainer's Anthropic API key is not used for now. A session uses it only when a task truly cannot be done on the subscription, keeps that use minimal and logs it. Headless Claude runs sign in with the subscription, with `ANTHROPIC_API_KEY` removed from the child's environment so the key is never picked up by accident. This narrows D-197 and D-142. |
 
 ## Replaced or expired on this topic
 

@@ -1122,6 +1122,25 @@
       "amended_by": []
     },
     {
+      "id": "D-204",
+      "ids": [
+        "D-204"
+      ],
+      "label": "D-204",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "money-keys-privacy"
+      ],
+      "rule": "The maintainer's Anthropic API key is not used for now. A session uses it only when a task truly cannot be done on the subscription, keeps that use minimal and logs it. Headless Claude runs sign in with the subscription, with `ANTHROPIC_API_KEY` removed from the child's environment so the key is never picked up by accident. This narrows D-197 and D-142.",
+      "entry": "operations.md#d-204",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
