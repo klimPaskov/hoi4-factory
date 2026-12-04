@@ -27,6 +27,7 @@ Decisions governing the Chaos Redux mod. These are the rules in force on this to
 | [D-84](../3d.md#d-84) | 2026-11-18 | The Chaos Redux zombie may be recoloured away from its drawing so it reads as a zombie at game size: pale corpse-grey skin and a darker, stained, torn uniform, with the cut and gear kept. |
 | [D-89](../3d.md#d-89) | 2026-11-18 | The Chaos Redux zombie wears a steel helmet, added to its reference at the maintainer's word. |
 | [D-94](../3d.md#d-94) | 2026-11-21 | The Chaos Redux zombie is first fixed through posture and clips on the same model and look. A new picture or a change to the helmet comes only if that still fails, and only after asking. |
+| [D-206](../kit.md#d-206) | 2026-12-04 | Compatibility is part of the kit's modding standards. New content avoids needless dependence on vanilla tags, state IDs, fixed values and definitions from elsewhere, and uses dynamic scopes, contextual scaling and defensive scripting where that keeps the intended gameplay, while references the design needs stay hardcoded. The kit gains a dedicated skill for submods, compatibility patches and upkeep after parent updates, backed by deterministic tools for multi-mod indexing, conflict analysis and structured comparison in the existing tools. Nothing is called compatible from a launch or a static check: each feature and mod pair is reported as verified, adapted, patched, partial, incompatible or untested, with versions. Chaos Redux with Kaiserreich is the benchmark. The work must not delay the tutorial. |
 
 ## Replaced or expired on this topic
 

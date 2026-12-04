@@ -47,14 +47,14 @@ Generated. A decision may appear under several topics.
 | [Meshy](topics/meshy.md) | 3D-1, 3D-2, 3D-10, 3D-12, D-21, D-55, D-172, D-188, D-189, D-196, W5-1 |
 | [3D route and production](topics/3d-route.md) | 3D-1, 3D-2, 3D-3, 3D-4, 3D-5, 3D-6, 3D-10, 3D-11, 3D-12, 3D-13, 3D-14, 3D-15, D-29, D-36 and 77 more |
 | [ZIN](topics/zin.md) | 3D-1, 3D-2, 3D-6, 3D-10, D-29, D-30, D-36, D-55, D-56, D-60, D-62, D-74, D-75, D-104 and 11 more |
-| [Chaos Redux](topics/chaos-redux.md) | 3D-1, 3D-3, 3D-5, 3D-15, D3, D-56, D-65, D-76, D-84, D-89, D-94, M-6, P7, P10 and 3 more |
+| [Chaos Redux](topics/chaos-redux.md) | 3D-1, 3D-3, 3D-5, 3D-15, D3, D-56, D-65, D-76, D-84, D-89, D-94, D-206, M-6, P7 and 4 more |
 | [HOI4 Factory product](topics/factory-product.md) | A1, A2, A3, A4, A1-2, ADR-001, ADR-003, ADR-004, ADR-005, ADR-006, ADR-007, ADR-008, ADR-009, ADR-010 and 66 more |
 | [HOI4 Agent Tools](topics/agent-tools.md) | C1, C2, D-07, D-10, D-36, D-40, D-41, D-68, D-71, D-79, D-80, D-98, D-102, D-131 and 32 more |
-| [The kit](topics/kit.md) | D3, D-08, D-23, D-36, D-40, D-43, D-118, D-152, D-154, D-162, D-170, D-171, D-198, D-201 and 19 more |
+| [The kit](topics/kit.md) | D3, D-08, D-23, D-36, D-40, D-43, D-118, D-152, D-154, D-162, D-170, D-171, D-198, D-201 and 20 more |
 | [HOI4 Mod Setup](topics/setup.md) | D-23, D-36, D-40, D-43, D-73, D-97, D-180, P4, R-2, W5-2, W5-3, W5-7 |
 | [HOI4 Live Tools](topics/live-tools.md) | C4 (see factory), D-15, D-17, D-30, D-33, D-36, D-40, D-117, D-154, D-157, D-159, D-165, D-167, D-168 and 3 more |
 | [hoi4-imagegen](topics/imagegen.md) | D3, D4a, D-09, D-11, D-12, D-12b, D-12c, D-36, D-40, D-78, D-91, D-141, D-143, FR-2 and 8 more |
-| [Quality, tests and benchmarks](topics/quality.md) | 3D-3, ADR-023, D-30, D-72, D-79, D-113, D-152, D-162, D-166, M-2, M-6, M-7, M-12, M-13 and 12 more |
+| [Quality, tests and benchmarks](topics/quality.md) | 3D-3, ADR-023, D-30, D-72, D-79, D-113, D-152, D-162, D-166, D-206, M-2, M-6, M-7, M-12 and 13 more |
 
 <!-- topic-map:end -->
 

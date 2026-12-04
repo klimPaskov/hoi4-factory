@@ -4226,6 +4226,26 @@
       "amended_by": []
     },
     {
+      "id": "D-206",
+      "ids": [
+        "D-206"
+      ],
+      "label": "D-206",
+      "file": "kit.md",
+      "group": "Knowledge and generated copies",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "chaos-redux",
+        "kit",
+        "quality"
+      ],
+      "rule": "Compatibility is part of the kit's modding standards. New content avoids needless dependence on vanilla tags, state IDs, fixed values and definitions from elsewhere, and uses dynamic scopes, contextual scaling and defensive scripting where that keeps the intended gameplay, while references the design needs stay hardcoded. The kit gains a dedicated skill for submods, compatibility patches and upkeep after parent updates, backed by deterministic tools for multi-mod indexing, conflict analysis and structured comparison in the existing tools. Nothing is called compatible from a launch or a static check: each feature and mod pair is reported as verified, adapted, patched, partial, incompatible or untested, with versions. Chaos Redux with Kaiserreich is the benchmark. The work must not delay the tutorial.",
+      "entry": "kit.md#d-206",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "FR-4",
       "ids": [
         "FR-4"
