@@ -14,7 +14,7 @@ Ask the maintainer every question you can foresee up front and in batches, so la
 
 ## Reading order
 
-1. Read [package status](docs/PACKAGE_STATUS.md), [master goal](docs/MASTER_GOAL.md), the current authorization, [decisions in force](docs/decisions/README.md) (look the subject up in its topic map, and one topic page lists every rule in force on it) and the [current plan](docs/09-planning/NEXT-STEPS-2026-11.md).
+1. Read [package status](docs/PACKAGE_STATUS.md), [master goal](docs/MASTER_GOAL.md), the current authorization, [decisions in force](docs/decisions/README.md) (look the subject up in its topic map, and one topic page lists every rule in force on it) the [current plan](docs/09-planning/NEXT-STEPS-2026-11.md) and the [release roadmap](docs/09-planning/RELEASE-ROADMAP.md), which holds the state of every release milestone and required video (D-218).
 2. Read the approved stage packet from the [roadmap](docs/04-implementation-stages/ROADMAP.md), its dependency evidence under `evidence/`, and the relevant specs.
 3. Read [architecture decisions](docs/02-architecture/options-and-decisions.md), [maintainer decisions](docs/02-architecture/maintainer-decisions-2026-10-24.md), [contracts](docs/02-architecture/contracts-and-interfaces.md) and the relevant [acceptance rows](docs/05-verification/REQUIREMENTS-ACCEPTANCE-MATRIX.md).
 4. Inspect the working tree, configuration, tools and skills. Use [the instruction map](docs/07-developer-workflow/SKILLS-AND-INSTRUCTION-MAP.md) to pick a workflow.
@@ -60,6 +60,7 @@ On both machines:
 
 On Windows only:
 
+- Never start HOI4 Mod Setup on the maintainer's Windows PC (D-220). That covers the app, its installer, `scripts/run_offline_acceptance.mjs`, the `offline_lifecycle` tests and any test that opens a window, because each run opens the app on his desktop while he works. Run them in a Linux container or in WSL under `setsid Xvfb` with a scratch HOME, or leave them to the pull request's CI runners. Unit tests that open no window may run on Windows. If you cannot tell whether a test opens a window, it does not run on Windows. Record a check that truly needs Windows as not run, with its steps.
 - The WSL VM keeps its file cache after a large copy, sync or game run, and Windows counts it as used memory (`vmmemWSL` at 7 GB or more with nothing running in it). A job that reads large files in WSL releases them from the cache as the ordinary user when it ends, for example `dd if=<file> iflag=nocache count=0 status=none` per file, and checks that `vmmemWSL` is small again before the next heavy job starts. Dropping the whole cache needs root in the distro. Agents may run that one command as root (a `sync`, then write `3` to `/proc/sys/vm/drop_caches`) when memory blocks a heavy job and nothing runs in WSL, and they log it (D-96). Any other use of root needs the maintainer's yes.
 - Leave Docker Desktop running once it is up. Stop your own containers and nothing else. A `docker desktop stop` can leave a socket file under `%LOCALAPPDATA%\Docker\run` that Windows refuses to delete, and then the next start crashes.
 - The locale encoding is cp1252, and Python text-mode writes produce CRLF. Write files in binary mode or with `newline="\n"`.

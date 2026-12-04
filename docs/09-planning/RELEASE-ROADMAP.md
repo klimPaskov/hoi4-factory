@@ -1,0 +1,81 @@
+# Release roadmap: the public ecosystem and the tutorial gate
+
+This is the one authoritative roadmap for the public release of the agentic HOI4 modding ecosystem (D-218). The coordinator keeps it. Every lead reads it at the start of a session and reports changes to the coordinator, who updates it. Decisions live in [decisions in force](../decisions/README.md), and this file points to them instead of repeating them. Last update: 2026-12-04 15:15.
+
+A row is "verified" only when a run on the public install path proves it, and the lane's record names that run. An implementation that exists is not a state. States: verified, in progress (work running, not verified), open (nobody on it yet), blocked (needs the maintainer, another machine or a release).
+
+## The gate
+
+The maintainer films the "From Zero to Hero" tutorial when all of this is true (D-216, D-218):
+
+- [ ] The software and workflow milestones below are implemented, tested and publicly available.
+- [ ] The 3D workflow trailer is finished.
+- [ ] The ZIN trailer is finished.
+- [ ] The ZIN development video is finished.
+- [ ] The planned HOI4 Live Tools videos are finished.
+- [ ] The all-in-one ecosystem trailer is finished.
+- [ ] The whole tutorial workflow has been rehearsed from a clean environment on the public app, tools and install procedures.
+- [ ] Remaining blockers are resolved, and accepted limits are stated in the public docs.
+
+Not part of the gate: the AI companion trailer, HOI4 Factory, Urushi integration, other games.
+
+## Software and workflow milestones
+
+| # | Milestone | State | True today | What is left | Lane |
+|---|---|---|---|---|---|
+| 1 | The app's stable 1.0.0 under its new user-facing name (D-215) | open | Latest release is 0.9.7. Fix release 0.9.8 is prepared from open pull requests and goes out when green (D-213). The first name shortlist was declined: the maintainer wants a shorter name of two words | Name chosen by the maintainer. Acceptance criteria written and met with evidence. Linux and macOS lines verified | setup-1-0, release-readiness |
+| 2 | A polished, highly automated desktop app | open | No visual tour or click audit of the running app exists yet. Known faults in 0.9.7: 3D setup skipped without a Meshy key, a missing Linux Node found only after files changed, empty diagnostics | Visual tour, defect list, click audit, fixes, screenshot regression tests | setup-1-0 |
+| 3 | The web edition at realistic parity | open | Web newcomer fixes are in a pull request. A manual path after an assistant error is approved (D-213). No desktop against web comparison exists | Parity table, no dead controls, browser tests, a parity check in CI | setup-web-parity |
+| 4 | A complete and stable agentic modding workflow | in progress | Kit work merged on 4 Dec: burn settle, learning system, Tripo API route, planning round with autonomy levels. The last tagged kit package is a month old and pins an old Agent Tools. A release blocker found on 4 Dec: the package manifest ships no learning scripts, so the lessons check fails in every installed mod | Manifest fix with an install test. A new kit package. The Atlantis benchmark on the released package | kit-atlantis, kit-learning, kit-previews, kit-compat, ecosystem-audit |
+| 5 | Reliable install with minimal steps | in progress | Windows clean-install runs exist from release-readiness. Linux runs waited for Docker Desktop on the Windows machine. macOS is not run | Linux clean run. The macOS checklist on the Mac. Recovery and update scenarios | release-readiness |
+| 6 | Provider and harness compatibility | in progress | Inventory done: Setup offers 17 coding clients plus the DeepSeek harness. Claude Code and Codex are signed in on the Windows machine. No real run in a second harness is recorded yet | A real run of the same three tasks per installed harness. A tested compatibility table in the kit docs | harness-independence |
+| 7 | Context efficiency, persistent learning, adaptive autonomy | in progress | The static context baseline is measured. The learning system and the autonomy levels are merged. A small-model proof of the learning system is running | Task measurements, a context budget check in the kit, the proof result, both ends of autonomy shown on Sonnet | context-efficiency, kit-learning, kit-atlantis |
+| 8 | Interactive planning and automatic previews | in progress | The planning round is merged. The preview audit exists, and its gallery has not been reviewed by the maintainer | Preview kinds verified on a fresh install. Gallery reviewed | kit-atlantis, kit-previews |
+| 9 | A complete, reliable 3D asset workflow | in progress | The top gap is weapon handling (D-211): grip, direction, use in the attack, penetration. Checks, a weapon close-up sheet and a posed blow are in open pull requests. The bootstrap check crashed without numpy on a clean machine. Setup offers the 3D option on Windows only. In-game validation runs only on the Linux copy (D-205) | Weapon checks merged and passing on three weapon kinds. The mounted rider. Sample units approved. A clean-install 3D run. In-game validation of exported assets | 3d-template-3, 3d-research, 3d-public-d193, 3d-fire-cogs |
+| 10 | Submods and compatibility-first modding (D-206) | in progress | Lane started on 4 Dec. Nothing verified yet | Skill and checks merged. The Chaos Redux with Kaiserreich benchmark report, with verified and theoretical compatibility kept apart | kit-compat |
+| 11 | Clean, documented public tools and MCP servers | in progress | Agent Tools 4.21.0 is the latest release and has a silent event corruption in its event writer. Release 4.22.0 carries the fix and is in CI. hoi4-imagegen 0.4.8 has no blocker. Live Tools 1.4.2 is the published version, its docs linked an unpublished beta and are being corrected. Windows has no native Live Tools runtime yet | Agent Tools 4.22.0 out and pinned. Audit findings fixed. Live Tools install state per platform | at-rust-4, ecosystem-audit, Live Tools coordinator |
+| 12 | ZIN finished | in progress | The ZIN lead runs its lanes with its own plans. ZIN has 11 armed unit models, none checked against the weapon rules yet. The roster apply is held until the tag ceiling is proven | The ZIN lead's own list. The 11 armed units through the weapon checks | ZIN lead |
+| 13 | End-to-end tests from clean environments | in progress | The thirteen scenarios of D-212 are assigned to lanes. None is recorded as passed on the public install path | Each scenario run and recorded with effort, time and faults | every lane |
+| 14 | The tutorial rehearsal | open | Not run. It needs the released app, kit package and tools | A full run from one short prompt on Sonnet on a clean install, with every manual step counted | release-readiness |
+
+## Required videos
+
+The detailed plan of each video stays with its owner and is not restated here.
+
+| Video | Owner | State | Depends on |
+|---|---|---|---|
+| 3D workflow trailer | 3d-trailer-2 | First cut rendered. Voice and title chosen (D-207, D-217). Thumbnails and a review pass are in rework. No shot may show a weapon fault (D-211) | Fire attack renders, sound laid under the in-game clips, a final look by the maintainer |
+| ZIN trailer | ZIN lead | Plan, two storyboard sheets and a music analysis exist. No animatic, project or footage | ZIN art in its approved looks, footage from the Linux copy, the ZIN video identity |
+| ZIN development video | ZIN lead, with the video lead | Not started as a production. Its plan is to be confirmed by the ZIN lead | ZIN build state, screen recordings of real sessions |
+| HOI4 Live Tools videos | Live Tools coordinator | Waiting for a clean campaign run, by the maintainer's word | The native runtime, a clean run, footage capture on the Mac |
+| All-in-one ecosystem trailer | video-lead | Plan only. It took over the tools showcase trailer from the ZIN plans, and ZIN supplies art, footage and its identity | Verified capabilities from the milestones above, the app's final name, the released app's real screens |
+
+The agentic video workflow (D-203) serves these five first. Its rendering base stays HyperFrames with a thin per-shot layer.
+
+## Dependencies between projects
+
+- The kit package pins the tool releases, and Setup installs the kit. Order of a release: tools, then the kit package, then Setup (D-40).
+- The app's new name is needed by Setup 1.0.0, the web edition, the all-in-one trailer and the public descriptions of every tool. Nothing is renamed before the maintainer chooses.
+- The weapon checks in the kit are needed by ZIN's armed units, the 3D trailer and the sample units.
+- In-game proof depends on Live Tools and on the Linux copy of the game while the Windows game is paused (D-205).
+- Harness compatibility and context measurements both need a fresh install made by Setup, so they depend on the kit package and manifest being right.
+- Footage for any video is captured from verified builds, after the name and the interface changes that would show in it.
+
+## Waiting for the maintainer
+
+- The app's user-facing name: a second shortlist of two-word names is being prepared.
+- The Mac: the macOS install checklist, the Live Tools clean campaign run, footage capture.
+- Windows availability: the Windows game is paused (D-205), and Setup is never started on the Windows machine (D-220).
+
+## Scope classes
+
+- **Release requirement:** the gate above.
+- **Supports the release:** fixes for faults found by the benchmarks, the context budget, regression tests.
+- **Optional:** the AI companion trailer, further showcase videos, further library breadth in 3D.
+- **Long-term, recorded and not started:** HOI4 Factory as the dedicated harness built on this ecosystem. AI gaming partners (real-time play with a real-time companion, HOI4 first, other games much later). Urushi as the later home of the video, recording and companion work.
+
+No feature freeze is in force yet (D-219). New requirements still come from the maintainer. Lanes add nothing on their own beyond fixes for demonstrated problems.
+
+## How each lead works with this file
+
+Each lead keeps a short record of its own state (what works with the run behind it, what merged, what is open and ranked, the next step) and a resume note that a new session can start from. The coordinator joins the records into this file. When a decision changes, the coordinator updates the decision record and this file, and tells the affected leads.

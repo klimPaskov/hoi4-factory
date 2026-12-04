@@ -9,6 +9,12 @@ This is the versioned index of accepted engineering guidance changes. Detailed c
 - Reason and evidence: on 2026-12-04, kit tests failed falsely under the default Python 3.9. The first learning proof started while the headless sign-in had expired. Details are in the engineering lessons.
 - Authority: D-90 and D-204. It narrows key use and widens no access, cost or scope.
 
+## 0.2.78, 2026-12-04, Setup never starts on the Windows PC, one release roadmap
+
+- CLAUDE.md: HOI4 Mod Setup, its installer, its offline acceptance script and any test that opens a window never run on the maintainer's Windows PC. They run in a Linux container or WSL with a virtual display, or in CI.
+- CLAUDE.md: the reading order names the release roadmap, the one file that holds the state of every release milestone and required video.
+- Reason and evidence: on 2026-12-04 a lane's Setup offline acceptance run opened the app on the maintainer's desktop again and again while he worked, and he ordered it stopped (D-220). The roadmap is D-218. Both narrow what agents may do and widen nothing.
+
 ## 0.2.77, 2026-12-04, the Windows game is paused
 
 - CLAUDE.md: the Windows game does not run, the night window included, until the maintainer says Windows is available again. Only the isolated Linux copy runs.

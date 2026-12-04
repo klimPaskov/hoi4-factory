@@ -1264,6 +1264,84 @@
       "amended_by": []
     },
     {
+      "id": "D-218",
+      "ids": [
+        "D-218"
+      ],
+      "label": "D-218",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "releases-and-promotion",
+        "trailers-and-video",
+        "zin"
+      ],
+      "rule": "One authoritative release roadmap, `docs/09-planning/RELEASE-ROADMAP.md`, holds the state of every release milestone, the required videos, the dependencies between projects, what waits for the maintainer and the scope classes. The coordinator keeps it and every lead reads it. Five videos are prerequisites for filming the tutorial: the 3D workflow trailer, the ZIN trailer, the ZIN development video, the planned HOI4 Live Tools videos and the all-in-one ecosystem trailer. The maintainer films only when the gate in that file is met with evidence. HOI4 Factory, AI gaming partners and Urushi stay recorded as long-term aims and are not started.",
+      "entry": "operations.md#d-218",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-219",
+      "ids": [
+        "D-219"
+      ],
+      "label": "D-219",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "money-keys-privacy"
+      ],
+      "rule": "Work continues at its normal pace past the end of 4 Dec, because the subscription may not stop at once. The stop times of D-209 no longer apply. Instead every lane keeps its work easy to continue at any moment: pushed, with an exact resume note. No feature freeze is in force yet.",
+      "entry": "operations.md#d-219",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-220",
+      "ids": [
+        "D-220"
+      ],
+      "label": "D-220",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "machines"
+      ],
+      "rule": "HOI4 Mod Setup is never started on the maintainer's Windows PC, because its windows take over the machine while he works. The app, its installer and any test that opens a window run in a Linux container or in WSL with a virtual display and a scratch home folder. A check that truly needs Windows is recorded as not run, with its steps.",
+      "entry": "operations.md#d-220",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-221",
+      "ids": [
+        "D-221"
+      ],
+      "label": "D-221",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video"
+      ],
+      "rule": "The drawing by the maintainer that appears in the two HOI4 Mod Setup videos of 18 Oct may be shown in those videos. They are not pulled or cut again for that reason.",
+      "entry": "operations.md#d-221",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
