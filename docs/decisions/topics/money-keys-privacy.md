@@ -97,6 +97,7 @@ Spending, API keys, accounts and what stays private. These are the rules in forc
 | [D-227](../operations.md#d-227) | 2026-12-04 | HOI4 Mod Setup keeps its name at 1.0. The two shortlists of new names are closed and no lane spends more time on a rename. |
 | [D-233](../3d.md#d-233) | 2026-12-04 | Every model the 3D workflow delivers has its sounds. A unit whose files hold no sound is unfinished, whatever else passes. |
 | [D-234](../operations.md#d-234) | 2026-12-04 | The ChatGPT subscription is for image generation only. No Codex run, benchmark, harness test or other agent work uses that sign-in. |
+| [D-235](../operations.md#d-235) | 2026-12-04 | With weekly usage at 92% on the last working day before the subscription ends (D-209), the remaining usage goes to the videos and the releases only, and those lanes work until the limit or the end of the subscription stops them. Every other lane pauses with its work pushed and an exact RESUME. |
 
 ## Replaced or expired on this topic
 

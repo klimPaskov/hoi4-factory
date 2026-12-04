@@ -1555,9 +1555,10 @@
         "sessions",
         "usage-and-pacing",
         "releases-and-promotion",
-        "trailers-and-video"
+        "trailers-and-video",
+        "money-keys-privacy"
       ],
-      "rule": "With weekly usage at 92% and the reset on 11 December, the remaining usage goes to the videos and the releases only. Every other lane pauses with its work pushed and an exact RESUME.",
+      "rule": "With weekly usage at 92% on the last working day before the subscription ends (D-209), the remaining usage goes to the videos and the releases only, and those lanes work until the limit or the end of the subscription stops them. Every other lane pauses with its work pushed and an exact RESUME.",
       "entry": "operations.md#d-235",
       "replaces": [],
       "amended_by": []

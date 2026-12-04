@@ -80,7 +80,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-231](../operations.md#d-231) | 2026-12-04 | The all-in-one ecosystem trailer is the flagship promotional film: a cinematic product launch film about the creation of a whole world. It shows only ZIN and its world, AOAZ, and no Atlantis or other demonstration mod. It dramatizes the ideal experience of building a mod with the workflow in Claude Code, with short prompts written for the trailer, and it is not a record of how ZIN was made. Several concepts, storyboards, visual previews, music directions and transitions come before final production. |
 | [D-232](../operations.md#d-232) | 2026-12-04 | ZIN may be copied to the Mac and started there with HOI4 Live Tools, so the flagship trailer's beat of live testing in the game is captured where Live Tools is fully supported. |
 | [D-234](../operations.md#d-234) | 2026-12-04 | The ChatGPT subscription is for image generation only. No Codex run, benchmark, harness test or other agent work uses that sign-in. |
-| [D-235](../operations.md#d-235) | 2026-12-04 | With weekly usage at 92% and the reset on 11 December, the remaining usage goes to the videos and the releases only. Every other lane pauses with its work pushed and an exact RESUME. |
+| [D-235](../operations.md#d-235) | 2026-12-04 | With weekly usage at 92% on the last working day before the subscription ends (D-209), the remaining usage goes to the videos and the releases only, and those lanes work until the limit or the end of the subscription stops them. Every other lane pauses with its work pushed and an exact RESUME. |
 
 ## Replaced or expired on this topic
 
