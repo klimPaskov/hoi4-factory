@@ -76,3 +76,14 @@ The maintainer's Gemini voice for Act 2 and narrated cuts, from his own key in a
 - Check the source of every on-screen label against the edit project's `SOURCES.md` before a render. A guessed name or an unverified check result is a fault.
 - A gated render can wait for hours in a full slot pool. Ask the coordinator for a reserve and take it with a plain take whose text matches the reserve.
 - Have a fresh reviewer look at frames from every bar of both acts. Layout faults such as text over units, units cut by the frame and mid-animation tiles do not show in numeric checks.
+
+## Lessons from the 3D workflow trailer final cut (2026-12-04)
+
+- Round every shot and tile start and length to whole frames in film time. Beat-length clips (0.632 s at 30 fps) that fall between frames hold or double a frame at each cut.
+- Old captures can jump the unit to a new spot partway through, and can hold a game window or the bottom panel band beside it. Look at a strip of frames over the whole clip, not one frame. Start after a jump, or use the labelled render.
+- Check every weapon shot frame by frame for grip, direction, use and clipping (D-211). Cut a faulty state or unit, never caption it.
+- A death tile shows the fall only when it starts where the unit falls. Read each death render as a strip and set its start per unit.
+- Animate corner brackets with x and y transforms. Left, top, width and height tweens fail the HyperFrames check. Clamp brackets to the frame.
+- Show a kit review sheet by its game-camera cells. Its front-camera cells use a magenta check background, and its debug notes read as a broken render to viewers.
+- Build the .srt from cue times rounded to milliseconds on both sides of every comparison, or cues drop out. While the voice speaks, its line is the caption. Leave out on-screen labels that overlap it.
+- Say "referral" wherever a referral code or link appears, on screen and in every text.

@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.84, 2026-12-04, trailer final cut lessons
+
+- Video standard: a new lessons section for the 3D workflow trailer final cut. Shots are rounded to whole frames. Old captures are checked as frame strips for jumps and game windows. Weapon shots are checked frame by frame (D-211). Death tiles start where the unit falls. Brackets move by transforms and stay in the frame. Review sheets are shown by their game-camera cells. The .srt compares rounded cue times. Referral codes are named as referrals.
+- Reason and evidence: the fresh review of the final cut on 2026-12-04 found a game window in a capture, magenta sheet cells, standing units in the death grid and brackets off the frame. The voice check found two voice lines with no caption.
+- Authority: D-90 and D-144. It widens no access, cost or scope.
+
 ## 0.2.83, 2026-12-04, the game may run on the Mac
 
 - CLAUDE.md: the game may be started on the Mac at any time, and it is closed first when something there needs the maintainer's own action. This replaces the line that the game is never started on the Mac.
