@@ -28,6 +28,7 @@ Image generation for HOI4 assets. These are the rules in force on this topic acr
 | [D-91](../imagegen.md#d-91) | 2026-11-21 | Agents use hoi4-imagegen freely, with several requests at a time within the tool's own pacing. They complete a sign-in themselves when it needs no password or code from the maintainer, and never type his credentials. |
 | [D-141](../imagegen.md#d-141) | 2026-11-23 | The login route has no fixed ceiling. It sends up to 10 at once by default, and a higher number needs the user's confirmation. Every sign-out lowers the number in use by one, so the route learns the account's limit. It ships at once as 0.4.7. |
 | [D-143](../imagegen.md#d-143) | 2026-11-23 | After a server sign-out the tool opens the sign-in page once and waits up to an hour, sessions notify the maintainer, and he finishes the sign-in. The tool never types or stores credentials. Ships as 0.4.8. |
+| [D-229](../imagegen.md#d-229) | 2026-12-04 | hoi4-imagegen no longer drops to one request at a time for six hours after a 429. It holds for the retry time the server gives, then ramps back up to the configured number, which is 11 at a time by default. This replaces the default of 10 in D-141. A sign-out is not a 429: the tool still stops and reports on a sign-in error (D-143). |
 
 ## Replaced or expired on this topic
 

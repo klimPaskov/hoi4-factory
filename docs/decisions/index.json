@@ -5944,6 +5944,25 @@
       "amended_by": []
     },
     {
+      "id": "D-229",
+      "ids": [
+        "D-229"
+      ],
+      "label": "D-229",
+      "file": "imagegen.md",
+      "group": "Usage and cost",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "usage-and-pacing",
+        "imagegen"
+      ],
+      "rule": "hoi4-imagegen no longer drops to one request at a time for six hours after a 429. It holds for the retry time the server gives, then ramps back up to the configured number, which is 11 at a time by default. This replaces the default of 10 in D-141. A sign-out is not a 429: the tool still stops and reports on a sign-in error (D-143).",
+      "entry": "imagegen.md#d-229",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-55",
       "ids": [
         "D-55"
