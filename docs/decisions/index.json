@@ -1162,6 +1162,27 @@
       "amended_by": []
     },
     {
+      "id": "D-209",
+      "ids": [
+        "D-209"
+      ],
+      "label": "D-209",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video",
+        "money-keys-privacy",
+        "issues-and-github"
+      ],
+      "rule": "The subscription ends at the start of 5 Dec, so 4 Dec evening is the last working time: by 23:00 local every lane has its work merged or pushed, its resume note current and nothing running. The video production project is backed up to the private GitHub repository `klimPaskov/agentic-video`, and nothing in it is public.",
+      "entry": "operations.md#d-209",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
@@ -4242,6 +4263,24 @@
       ],
       "rule": "Compatibility is part of the kit's modding standards. New content avoids needless dependence on vanilla tags, state IDs, fixed values and definitions from elsewhere, and uses dynamic scopes, contextual scaling and defensive scripting where that keeps the intended gameplay, while references the design needs stay hardcoded. The kit gains a dedicated skill for submods, compatibility patches and upkeep after parent updates, backed by deterministic tools for multi-mod indexing, conflict analysis and structured comparison in the existing tools. Nothing is called compatible from a launch or a static check: each feature and mod pair is reported as verified, adapted, patched, partial, incompatible or untested, with versions. Chaos Redux with Kaiserreich is the benchmark. The work must not delay the tutorial.",
       "entry": "kit.md#d-206",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-208",
+      "ids": [
+        "D-208"
+      ],
+      "label": "D-208",
+      "file": "kit.md",
+      "group": "Knowledge and generated copies",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "kit"
+      ],
+      "rule": "The kit ships its Codex configuration with no approval prompts and full access on purpose, so everything works out of the box without surprise restrictions. This is intended and is not raised with the maintainer again. Reviews record it as a known, accepted setting.",
+      "entry": "kit.md#d-208",
       "replaces": [],
       "amended_by": []
     },
@@ -7377,6 +7416,26 @@
       ],
       "rule": "For the 3D trailer's Windows takes the runner may use a debug launch and console camera commands on a private user folder. An agent builds the four shared Canvas workflows in the maintainer's Chrome. The public sample units are the M2A4 light tank and one accepted walking unit.",
       "entry": "3d.md#d-202",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-207",
+      "ids": [
+        "D-207"
+      ],
+      "label": "D-207",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "trailers-and-video",
+        "money-keys-privacy",
+        "3d-route"
+      ],
+      "rule": "The 3D workflow trailer's Act 2 voice is the Gemini voice Sadaltager, the same voice as the Live Tools trailer.",
+      "entry": "3d.md#d-207",
       "replaces": [],
       "amended_by": []
     },
