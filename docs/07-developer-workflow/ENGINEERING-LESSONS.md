@@ -138,6 +138,10 @@ CLAUDE.md rule: a job that reads large files in WSL releases them from the file 
 
 ## Verification and handoff
 
+### A window that passed its checklist was shown with visible faults (2026-12-04)
+
+CLAUDE.md rule: judge every preview beside a shipped example of the same kind, and a passed checklist is not acceptance. A scripted window built by a proof agent passed all four items of its preview check and a fresh review, and the coordinator passed it on after looking only at whether it was labelled and complete. It had ambiguous button labels, bars drawn over the panel frames, icons in mixed styles and ragged columns. The check counted parts that were present. Nobody had put the render beside a real window of the same kind. The preview gate now needs that comparison and a list of blocking defects.
+
 ### A queue that blocked its own waiters (2026-11-24)
 
 CLAUDE.md rule: the 3D lanes' gated steps start first come, first served. The first version of the queue in `heavy-slot.sh kept` looked for the nearest ancestor whose command line was `gated.sh`. But gated.sh asks from a command substitution, and that forked subshell has the same command line. So the code found the fork, which is never in the waiting list, and told every waiter "not yet listed, keep waiting". From about 22:40 on 2026-11-23 to 04:48 the next morning, almost no 3D step started, while the pool showed free slots and the memory lines passed. The test had used a stand-in with the same fork structure, and its "not yet listed" answer was misread as expected. The fix takes the topmost matching ancestor and leaves forks out of the list. Lesson: when a test's answer says "not found", check that it found the right process before accepting it, and watch the pool for a few minutes after changing it.

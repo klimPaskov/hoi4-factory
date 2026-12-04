@@ -9,6 +9,11 @@ This is the versioned index of accepted engineering guidance changes. Detailed c
 - Reason and evidence: on 2026-12-04, kit tests failed falsely under the default Python 3.9. The first learning proof started while the headless sign-in had expired. Details are in the engineering lessons.
 - Authority: D-90 and D-204. It narrows key use and widens no access, cost or scope.
 
+## 0.2.80, 2026-12-04, a passed checklist is not acceptance
+
+- CLAUDE.md: every preview or render is judged beside a shipped example of the same kind at the same size. A passed checklist proves that parts are present, not that the result is good. The maker of a thing never grades it.
+- Reason and evidence: on 2026-12-04 a scripted window that passed its four preview items and a fresh review was shown with visible layout faults. The story is in the engineering lessons. The change narrows what may be shown and widens nothing.
+
 ## 0.2.79, 2026-12-04, research ends in a decision, controlled feature freeze
 
 - CLAUDE.md: a research task is done only when its findings have a status in the area's register. New research starts from a named problem. Guidance points at registers and decisions, never at research reports. A controlled feature freeze holds until the public release.
