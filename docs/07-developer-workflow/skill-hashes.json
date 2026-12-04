@@ -8,15 +8,15 @@
     {
       "name": "audit-hoi4-integrations",
       "source": "docs/07-developer-workflow/skill-workflows/audit-hoi4-integrations/BODY.md",
-      "body_sha256": "7a783f998538920f16b938241c863c46fbbd39456231499020a6ea9b2e5421ff",
+      "body_sha256": "a80b806792d4badb53d05d416bbb16495d50a31393fd47558373c510315e84e4",
       "generated": [
         {
           "path": ".claude/skills/audit-hoi4-integrations/SKILL.md",
-          "sha256": "af459f3dd49baafce381f8bb1a4c2d0afb9fbce32123279f1fc21f671f376dda"
+          "sha256": "34797882edd4d638a02af5745d9761e6ae2d2b502885f29a8ccb4052ab52b127"
         },
         {
           "path": ".codex/skills/audit-hoi4-integrations/SKILL.md",
-          "sha256": "189e8ddb9f36f146f701bb57637860b2e9fbc0a3a792362feb83389055646897"
+          "sha256": "b19d9948415bac0e4d85d8149a1d4f2fcf6f78195d0688ef55b17a4e8a3c2937"
         },
         {
           "path": ".codex/skills/audit-hoi4-integrations/agents/openai.yaml",
@@ -24,7 +24,7 @@
         },
         {
           "path": ".agents/skills/audit-hoi4-integrations/SKILL.md",
-          "sha256": "189e8ddb9f36f146f701bb57637860b2e9fbc0a3a792362feb83389055646897"
+          "sha256": "b19d9948415bac0e4d85d8149a1d4f2fcf6f78195d0688ef55b17a4e8a3c2937"
         },
         {
           "path": ".agents/skills/audit-hoi4-integrations/agents/openai.yaml",

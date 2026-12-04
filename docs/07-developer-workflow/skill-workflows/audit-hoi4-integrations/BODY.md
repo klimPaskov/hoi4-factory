@@ -4,7 +4,7 @@
 
 Use this workflow for an explicitly requested source, config or available-tool audit relevant to the approved stage. Inputs are the named repository/tool, exact requested capability, source access, allowed workspace roots and existing evidence. Source inspection does not authorize installation, server activation, paid generation or external writes.
 
-Read [HOI4 tools specification](../../../03-subsystem-specs/006-hoi4-tools-and-validation.md), [onboarding specification](../../../03-subsystem-specs/001-onboarding-and-mod-setup.md), [config migration](../../CONFIG-MIGRATION-REPORT.md), [source inventory](../../CONFIG-SOURCE-INVENTORY.json), and [research log](../../../00-research/04-evidence-and-research-log.md).
+Read [HOI4 tools specification](../../../03-subsystem-specs/006-hoi4-tools-and-validation.md), [onboarding specification](../../../03-subsystem-specs/001-onboarding-and-mod-setup.md), [config migration](../../CONFIG-MIGRATION-REPORT.md), [source inventory](../../CONFIG-SOURCE-INVENTORY.json). For earlier findings on a tool, look the subject up in [decisions in force](../../../decisions/README.md) and the area's findings register (D-222). Do not load the old research logs whole.
 
 ## Procedure
 

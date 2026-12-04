@@ -9,6 +9,12 @@ This is the versioned index of accepted engineering guidance changes. Detailed c
 - Reason and evidence: on 2026-12-04, kit tests failed falsely under the default Python 3.9. The first learning proof started while the headless sign-in had expired. Details are in the engineering lessons.
 - Authority: D-90 and D-204. It narrows key use and widens no access, cost or scope.
 
+## 0.2.79, 2026-12-04, research ends in a decision, controlled feature freeze
+
+- CLAUDE.md: a research task is done only when its findings have a status in the area's register. New research starts from a named problem. Guidance points at registers and decisions, never at research reports. A controlled feature freeze holds until the public release.
+- Skill `audit-hoi4-integrations`: it no longer loads the research log of 24 Oct. It looks earlier findings up in the decisions and the findings register.
+- Reason and evidence: the maintainer asked on 2026-12-04 that past research be put to use and that the freeze bar scope growth, not improvement (D-222). A research audit found this skill still loading an old research log. Both changes narrow what agents load and do, and widen nothing.
+
 ## 0.2.78, 2026-12-04, Setup never starts on the Windows PC, one release roadmap
 
 - CLAUDE.md: HOI4 Mod Setup, its installer, its offline acceptance script and any test that opens a window never run on the maintainer's Windows PC. They run in a Linux container or WSL with a virtual display, or in CI.
