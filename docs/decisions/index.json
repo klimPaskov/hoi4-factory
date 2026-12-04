@@ -1342,6 +1342,25 @@
       "amended_by": []
     },
     {
+      "id": "D-222",
+      "ids": [
+        "D-222"
+      ],
+      "label": "D-222",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "releases-and-promotion"
+      ],
+      "rule": "Research must end in an engineering decision, and a controlled feature freeze is in force. Each lead keeps one short findings register for its area, with a status, the reason and the condition for looking again on every significant finding. Work inside the release scope keeps improving, small tools that fix a demonstrated problem included. Major scope expansion waits until after the public release. New research starts from a named problem.",
+      "entry": "operations.md#d-222",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

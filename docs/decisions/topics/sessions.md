@@ -70,6 +70,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-219](../operations.md#d-219) | 2026-12-04 | Work continues at its normal pace past the end of 4 Dec, because the subscription may not stop at once. The stop times of D-209 no longer apply. Instead every lane keeps its work easy to continue at any moment: pushed, with an exact resume note. No feature freeze is in force yet. |
 | [D-220](../operations.md#d-220) | 2026-12-04 | HOI4 Mod Setup is never started on the maintainer's Windows PC, because its windows take over the machine while he works. The app, its installer and any test that opens a window run in a Linux container or in WSL with a virtual display and a scratch home folder. A check that truly needs Windows is recorded as not run, with its steps. |
 | [D-221](../operations.md#d-221) | 2026-12-04 | The drawing by the maintainer that appears in the two HOI4 Mod Setup videos of 18 Oct may be shown in those videos. They are not pulled or cut again for that reason. |
+| [D-222](../operations.md#d-222) | 2026-12-04 | Research must end in an engineering decision, and a controlled feature freeze is in force. Each lead keeps one short findings register for its area, with a status, the reason and the condition for looking again on every significant finding. Work inside the release scope keeps improving, small tools that fix a demonstrated problem included. Major scope expansion waits until after the public release. New research starts from a named problem. |
 
 ## Replaced or expired on this topic
 
