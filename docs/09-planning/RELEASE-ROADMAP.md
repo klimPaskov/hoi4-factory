@@ -40,11 +40,13 @@ Not part of the gate: the AI companion trailer, HOI4 Factory, Urushi integration
 
 ## Required videos
 
+These five are the first priority of the remaining time (D-223). Video renders get slots and memory before other heavy jobs.
+
 The detailed plan of each video stays with its owner and is not restated here.
 
 | Video | Owner | State | Depends on |
 |---|---|---|---|
-| 3D workflow trailer | 3d-trailer-2 | First cut rendered. Voice and title chosen (D-207, D-217). Thumbnails and a review pass are in rework. No shot may show a weapon fault (D-211) | Fire attack renders, sound laid under the in-game clips, a final look by the maintainer |
+| 3D workflow trailer | 3d-trailer-2 | First cut rendered. Voice, title and thumbnail chosen (D-207, D-217, D-224). The fixes from two review passes are being rendered. No shot may show a weapon fault (D-211) | Fire attack renders, sound laid under the in-game clips, a final look by the maintainer |
 | ZIN trailer | ZIN lead | Plan, two storyboard sheets and a music analysis exist. No animatic, project or footage | ZIN art in its approved looks, footage from the Linux copy, the ZIN video identity |
 | ZIN development video | ZIN lead, with the video lead | Not started as a production. Its plan is to be confirmed by the ZIN lead | ZIN build state, screen recordings of real sessions |
 | HOI4 Live Tools videos | Live Tools coordinator | Four are planned: the trailer in two acts (draft 2 exists on stand-in footage), the narrated campaign film (outline), the raw full-length run (assembler tested) and a vertical short with clips (drafts). All wait for a clean recorded campaign, by the maintainer's word | The maintainer's word to record, the Mac for one sitting of several hours and for capture sessions, a build that plays the campaign well, his approval of the cuts |

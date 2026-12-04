@@ -102,6 +102,7 @@ The kit's 3D route, models, animation and review rules. These are the rules in f
 | [D-211](../3d.md#d-211) | 2026-12-04 | Weapon handling is the top 3D priority. A unit with a weapon holds it by the grip with the hand closed around it, the right way round, uses it in its attacks with the business end moving toward the target, and the weapon never passes through the body, the ground or the other arm in any frame. Each of these is a check that blocks, and the approval set carries a weapon close-up sheet. |
 | [D-214](../3d.md#d-214) | 2026-12-04 | Cog ship d keeps its model: the loose rope loops and the cream strip are removed and the creased lower sail stays. A unit that is wider than the division designer's preview camera, such as the devil and the dragon, keeps its size, and the tile may crop its wing tips. |
 | [D-217](../3d.md#d-217) | 2026-12-04 | The 3D workflow trailer is titled "Custom 3D units for your HOI4 mod, from one picture". The ZIN forge works building uses its second texture, the one with the glowing forge door. |
+| [D-224](../3d.md#d-224) | 2026-12-04 | The 3D workflow trailer's thumbnail is option 2: the input picture of the robot, an arrow, and the same unit in the game, with the line "Picture in. Unit out." |
 
 ## Replaced or expired on this topic
 

@@ -1361,6 +1361,27 @@
       "amended_by": []
     },
     {
+      "id": "D-223",
+      "ids": [
+        "D-223"
+      ],
+      "label": "D-223",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "heavy-jobs",
+        "trailers-and-video",
+        "zin"
+      ],
+      "rule": "Publish-ready videos are the first priority of the remaining hours: the 3D workflow trailer, the ZIN trailer, the ZIN development video, the HOI4 Live Tools videos and the all-in-one ecosystem trailer. Video renders get slots and memory before other heavy jobs. The coordinator decides routine questions itself, shows the result, and asks only for what truly needs the maintainer. Execution comes before more planning and reporting.",
+      "entry": "operations.md#d-223",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
@@ -7693,6 +7714,26 @@
       ],
       "rule": "The 3D workflow trailer is titled \"Custom 3D units for your HOI4 mod, from one picture\". The ZIN forge works building uses its second texture, the one with the glowing forge door.",
       "entry": "3d.md#d-217",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-224",
+      "ids": [
+        "D-224"
+      ],
+      "label": "D-224",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "trailers-and-video",
+        "money-keys-privacy",
+        "3d-route"
+      ],
+      "rule": "The 3D workflow trailer's thumbnail is option 2: the input picture of the robot, an arrow, and the same unit in the game, with the line \"Picture in. Unit out.\"",
+      "entry": "3d.md#d-224",
       "replaces": [],
       "amended_by": []
     },
