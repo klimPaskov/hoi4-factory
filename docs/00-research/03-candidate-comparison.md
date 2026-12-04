@@ -1,5 +1,7 @@
 # Native runtime and factory candidate comparison
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Status: **Proposed selection, supported by source inspection**. Research date: 2026-10-23. This review inspected pinned implementation and test files. It did not install these projects, run their tests, call their model providers or establish packaged Windows behavior.
 
 Read first: [architecture options](../02-architecture/options-and-decisions.md), [authority and contracts](../02-architecture/contracts-and-interfaces.md), [runtime specification](../03-subsystem-specs/002-native-runtime-and-models.md), [recovery specification](../03-subsystem-specs/003-orchestration-and-recovery.md) and [evaluation matrix](../05-verification/EVALUATION-MATRIX.md).

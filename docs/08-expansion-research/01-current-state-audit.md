@@ -1,5 +1,7 @@
 # Current-state audit
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Status: **Research record, 2026-10-31**. This audit describes what exists today in HOI4 Factory and the related projects, so the expansion plan builds on evidence and not on assumptions. Detailed per-project reports are in the [research appendices](research/README.md). Every statement below was checked against source at the revisions listed in the table.
 
 ## Revisions inspected

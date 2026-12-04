@@ -1,5 +1,7 @@
 # Evidence and research log
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Date: 2026-10-23. This log distinguishes supplied-source reading, external source inspection, actual investigative checks and proposed product verification. It is not a transcript of every retrieval call.
 
 ## Mandatory supplied-source gate

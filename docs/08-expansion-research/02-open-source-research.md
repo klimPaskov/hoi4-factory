@@ -1,5 +1,7 @@
 # Open-source research
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Status: **Research record, 2026-10-31**. This document compares the open-source projects the maintainer named and the ones the research found, by responsibility. Each project gets one verdict: **Integrate** (take it as a dependency), **Adapt** (reimplement a named idea) or **Reject**. The rule throughout is one dependency per responsibility, so overlapping frameworks are never combined. Commit SHAs, licenses and depth of reading for every source are in the research appendices: [orchestration, jobs and drift](research/08-oss-orchestration-jobs-drift.txt), [graphics, editors and modding tools](research/09-oss-graphics-editors-modding.txt) and [knowledge, onboarding and Git](research/10-oss-knowledge-onboarding-git.txt). Hagane Works is covered separately in the [Hagane Works analysis](03-hagane-works-analysis.md).
 
 The maintainer's Rust preference (D-07) applies to every recommendation: new backend and tool code is Rust where practical, browser code stays React and TypeScript.

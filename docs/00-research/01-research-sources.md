@@ -1,5 +1,7 @@
 # Research sources and evidence registry
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Inspection date: 2026-10-23. All requested starting sources are accounted for below. The machine-readable [source registry](source-registry.json) contains normalized evidence labels and links to full records. The detailed ledgers preserve exact inspected paths, coverage ranges, version pins, findings and limitations.
 
 **Verified** means implementation inspection or a named reproducible check, within its stated scope. It never silently means a runtime test passed. **Documented only** includes official client/protocol descriptions and paper/vendor claims whose behavior was not executed here. All product designs remain **Proposed**, with execution and applicability gaps **Unknown**.

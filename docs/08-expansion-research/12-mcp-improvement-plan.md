@@ -1,5 +1,7 @@
 # hoi4-agent-tools improvement plan
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Written 2026-11-01. Covers version 4.6.4 (origin/main `109b55d`). Planning only: each work package starts when the maintainer approves it.
 
 ## Goal

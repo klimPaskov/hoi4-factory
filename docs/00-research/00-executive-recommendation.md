@@ -1,5 +1,7 @@
 # Executive recommendation
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Status: **Research recommendation, partly superseded**. This page records the v02 research recommendation. On 2026-10-24 the maintainer selected a public hosted web application with a Rust server, a native Rust agent loop, a React browser client, Docker deployment and GitHub integration. See the [maintainer decision record](../02-architecture/maintainer-decisions-2026-10-24.md). The findings below still apply. The desktop and Pi worker parts of the original recommendation do not.
 
 Original recommendation: build a local desktop workspace around reused HOI4 Mod Setup services, a small replaceable native model adapter and host-owned integrity. The leading candidate was Tauri/React with a Rust workspace host and packaged Node worker embedding Pi, with Electron and embedded OpenCode as the alternative.

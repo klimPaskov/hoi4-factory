@@ -1,5 +1,7 @@
 # Testing strategy
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Status: **Proposed for approval**. This strategy covers the work packages in the [roadmap](09-implementation-roadmap.md) and the HOI4 Factory designs. It follows the existing [test strategy](../05-verification/TEST-STRATEGY.md) and the evidence rules in CLAUDE.md: real providers for live calls, recorded-real replay labelled as such for faults a live API cannot produce, and an explicit "unavailable" with a reason for anything that could not run.
 
 ## Evidence kinds stay separate

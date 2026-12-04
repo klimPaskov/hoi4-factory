@@ -1,5 +1,7 @@
 # Feature specifications
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Status: **Proposed for approval**. Covers shared notes, the jobs board, the integrated Git experience, onboarding and graphics, and records why there is no Drift Bot. The research behind each choice is summarised in [open-source research](02-open-source-research.md). Requirement areas FR-1 to FR-4 are specified separately in [ecosystem requirements](06-ecosystem-requirements.md). Under D-13 these are product designs. They are built only when the HOI4 Factory stage that owns them is authorized.
 
 ## Shared notes

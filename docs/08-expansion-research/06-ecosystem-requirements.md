@@ -1,5 +1,7 @@
 # Ecosystem requirements FR-1 to FR-4
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Status: **Proposed for approval**. These four areas are established maintainer requirements, recorded in the [decision record](00-decision-record.md#established-follow-up-requirements-2026-10-31). They are kept apart from the optional Hagane Works ideas. Only the way to meet them went through rounds (D-09 to D-12 and round D). Following D-13, each design stays as simple as the requirement allows, and kit work happens directly in the kit checkout. Detailed findings are in the research appendices [12](research/12-imagegen-mcp.txt), [13](research/13-focus-tree-quality.txt) and [14](research/14-kit-sync-and-questions.txt).
 
 ## FR-1 Upfront questions rule

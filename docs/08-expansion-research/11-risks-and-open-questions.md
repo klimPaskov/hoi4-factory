@@ -1,5 +1,7 @@
 # Risks and open questions
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Status: **Proposed for approval**. Risks are grouped by the four concerns the request names: licensing, maintenance, compatibility and architectural complexity, plus cost and security. Open questions that need the maintainer are listed last, so they can be answered in one batch.
 
 ## Licensing and rights

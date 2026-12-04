@@ -1,5 +1,7 @@
 # Architecture proposal
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Status: **Proposed for approval**. This document shows how the expansion fits the existing HOI4 Factory architecture without a second orchestration system, a second tracker or a second copy of HOI4 knowledge. It builds on the [recommended architecture](../02-architecture/recommended-architecture.md), the [contracts](../02-architecture/contracts-and-interfaces.md) and the decisions in the [decision record](00-decision-record.md). Items that still depend on an open decision are marked.
 
 ## Five separated layers

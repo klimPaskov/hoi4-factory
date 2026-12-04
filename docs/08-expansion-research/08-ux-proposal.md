@@ -1,5 +1,7 @@
 # UX proposal
 
+> Superseded (2026-12-04, D-222). Decisions taken from this report are in [decisions in force](../decisions/README.md). Current findings live in the per-area findings registers. Agents read those, not this report.
+
 Status: **Proposed for approval, design only (D-13)**. This document lists the important screens, the user journeys that connect them and the review interfaces. Every screen goes through the ADR-025 design loop ([GOAL-UI](../06-agent-handoffs/GOAL-UI.md) and the `ui-design-iteration` skill) before it is built, so this is a content and flow proposal, not a visual design. The guiding rule is the one the request sets: one coherent product, not a collection of disconnected tools.
 
 ## Principles
