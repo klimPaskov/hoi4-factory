@@ -46,6 +46,7 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-224](../3d.md#d-224) | 2026-12-04 | The 3D workflow trailer's thumbnail is option 2: the input picture of the robot, an arrow, and the same unit in the game, with the line "Picture in. Unit out." |
 | [D-226](../operations.md#d-226) | 2026-12-04 | The "ZIN development video" in the list of required videos is the tools showcase, the all-in-one ecosystem trailer, with ZIN shown as the example mod being built. There is no separate making-of video, so the earlier ZIN answer that no making-of is shown stands. |
 | [D-230](../operations.md#d-230) | 2026-12-04 | The Mac coordinator may run HOI4 Mod Setup's public install on the Mac, which adds the HOI4 tools and skills to the Claude configuration there, so a real agent session can be recorded for the all-in-one trailer. The recording shows the Claude desktop app. |
+| [D-231](../operations.md#d-231) | 2026-12-04 | The all-in-one ecosystem trailer is the flagship promotional film: a cinematic product launch film about the creation of a whole world. It shows only ZIN and its world, AOAZ, and no Atlantis or other demonstration mod. It dramatizes the ideal experience of building a mod with the workflow in Claude Code, with short prompts written for the trailer, and it is not a record of how ZIN was made. Several concepts, storyboards, visual previews, music directions and transitions come before final production. |
 
 ## Replaced or expired on this topic
 
