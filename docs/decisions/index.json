@@ -1224,6 +1224,46 @@
       "amended_by": []
     },
     {
+      "id": "D-215",
+      "ids": [
+        "D-215"
+      ],
+      "label": "D-215",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "releases-and-promotion",
+        "quality"
+      ],
+      "rule": "HOI4 Mod Setup gets a full refinement before its first stable release, 1.0.0: as few clicks as possible, nothing asked that the app can find itself, a visual and usability audit of the running app, image concepts for pages that are structurally wrong, far wider edge-case tests, screenshot and journey regression tests, a performance and code cleanup, and explicit acceptance criteria. 1.0.0 is tagged only when those criteria are met with evidence, never as a version bump. The app gets a stronger user-facing name that the maintainer chooses from a shortlist, while the logo, icon, repository name and technical identifiers stay. The web edition is held to the same standard, shows no control that cannot work in a browser, and stays in step with the desktop through a check in CI.",
+      "entry": "operations.md#d-215",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-216",
+      "ids": [
+        "D-216"
+      ],
+      "label": "D-216",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "releases-and-promotion",
+        "trailers-and-video"
+      ],
+      "rule": "The tutorial is filmed only after a fixed list of milestones is complete and verified as part of the whole public user experience, tracked in one consolidated checklist, and after a complete rehearsal of the tutorial on the public app, tools and install procedures. The AI companion trailer is wanted but not a prerequisite, and HOI4 Factory is outside this release.",
+      "entry": "operations.md#d-216",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
