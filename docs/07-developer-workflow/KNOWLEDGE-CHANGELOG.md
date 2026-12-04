@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.88, 2026-12-04, the ChatGPT subscription is for images only, every unit has sounds, questions go through the question tool
+
+- CLAUDE.md: the ChatGPT subscription is used for image generation only (D-234), every 3D unit has its sounds and no film claims what the files do not hold (D-233), and accumulated questions for the maintainer go through the interactive question tool in one batch.
+- Reason and evidence: on 2026-12-04 the ChatGPT account reached its usage limit while lanes also ran Codex on the same sign-in, and image generation stopped for about three hours. The same evening a trailer's narration named a unit's sounds while the model's files held none, and the first proposal was to change the line instead of the model. Open questions had been repeated as closing text over several turns.
+
 ## 0.2.87, 2026-12-04, a script checks a folder before it deletes it
 
 - CLAUDE.md: a script never deletes a folder whose path comes from an argument or a variable until it has checked that the resolved path lies under `.work/`, the scratchpad or its own worktree and is not the repository root.
