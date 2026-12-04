@@ -1080,6 +1080,27 @@
       "amended_by": []
     },
     {
+      "id": "D-200",
+      "ids": [
+        "D-200"
+      ],
+      "label": "D-200",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "releases-and-promotion",
+        "money-keys-privacy",
+        "issues-and-github"
+      ],
+      "rule": "Final-day push: the subscription ends on 5 Dec, so the reset allowance is used in full on 4 Dec on implemented, tested, merged work toward public release. Lanes run in parallel, land small merged PRs, keep resume notes current and never wait on the maintainer. Completed chats are archived.",
+      "entry": "operations.md#d-200",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
@@ -4122,6 +4143,24 @@
       ],
       "rule": "The kit gets a built-in learning system: a user file in the home folder, project lessons committed with the mod after a privacy scan, de-identified kit suggestions the user may file, a learned digest of up to about 1,050 tokens at session start, and project check rules. Agents keep project knowledge current and say so in one line. Deleting, promoting to the kit and learning from untrusted text need the user.",
       "entry": "kit.md#d-198",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-201",
+      "ids": [
+        "D-201"
+      ],
+      "label": "D-201",
+      "file": "kit.md",
+      "group": "Knowledge and generated copies",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "kit"
+      ],
+      "rule": "The kit's default is interactive: broad requests get research, several creative directions, meaningful decisions and previews, scaled to the request. Autonomy has three adjustable levels (interactive, balanced, autonomous). Previews are automatic and labelled by kind (concept, generated asset, rendered, verified in-game).",
+      "entry": "kit.md#d-201",
       "replaces": [],
       "amended_by": []
     },

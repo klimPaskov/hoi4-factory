@@ -38,6 +38,7 @@ The Agentic HOI4 Modding kit, its skills and wiki. These are the rules in force 
 | [D-170](../kit.md#d-170) | 2026-11-28 | Subagents use whatever model their task needs. New sessions, orchestrators and other helpers an agent starts never start on a higher model than the one the user's chat started on. Refines kit PR 204. |
 | [D-171](../kit.md#d-171) | 2026-11-28 | The brief, feature list and completion gate cover any big request on an existing mod too (a nation, a focus tree, an event chain), scaled to the request. Small edits stay light. Widens D-162. |
 | [D-198](../kit.md#d-198) | 2026-11-29 | The kit gets a built-in learning system: a user file in the home folder, project lessons committed with the mod after a privacy scan, de-identified kit suggestions the user may file, a learned digest of up to about 1,050 tokens at session start, and project check rules. Agents keep project knowledge current and say so in one line. Deleting, promoting to the kit and learning from untrusted text need the user. |
+| [D-201](../kit.md#d-201) | 2026-12-04 | The kit's default is interactive: broad requests get research, several creative directions, meaningful decisions and previews, scaled to the request. Autonomy has three adjustable levels (interactive, balanced, autonomous). Previews are automatic and labelled by kind (concept, generated asset, rendered, verified in-game). |
 
 ## Replaced or expired on this topic
 

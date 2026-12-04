@@ -57,6 +57,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-190](../operations.md#d-190) | 2026-11-29 | Weekly usage reached 80% on 29 Nov with six days left, so until the 5 December reset only the humanoid template work keeps running on the coordinator's side. The beast, demon, devil, goblin and clip-video lanes pause with resume notes. Narrows D-185. |
 | [D-197](../operations.md#d-197) | 2026-11-29 | With the weekly limit near (96%), work continues on the maintainer's Anthropic API key, up to $100, not on the subscription or its extra usage. Lanes keep their lean pace and the coordinator logs the spend. Narrows D-142 and D-190 for this week. |
 | [D-199](../operations.md#d-199) | 2026-11-29 | Sessions paused for lack of usage stay unarchived, so the maintainer can continue each one later. The coordinator archives a session only when its work is finished and the maintainer does not want it kept. |
+| [D-200](../operations.md#d-200) | 2026-12-04 | Final-day push: the subscription ends on 5 Dec, so the reset allowance is used in full on 4 Dec on implemented, tested, merged work toward public release. Lanes run in parallel, land small merged PRs, keep resume notes current and never wait on the maintainer. Completed chats are archived. |
 
 ## Replaced or expired on this topic
 
