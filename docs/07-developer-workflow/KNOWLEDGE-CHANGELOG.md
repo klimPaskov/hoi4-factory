@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.85, 2026-12-04, merge freezes and headless agent runs
+
+- CLAUDE.md: a merge freeze before a release goes to every lane with an open pull request in that repository, taken from `gh pr list`, and it names pushes and reruns as well as merges. A headless agent run takes no heavy slot, one runs per lane with 8 GB of RAM free, and the reserve counts never sum to more than the pool size.
+- Reason and evidence: on 2026-12-04 a lane that never got the freeze note merged a kit pull request and put the release pull request into conflict a second time, and other lanes pushed and reran checks during the freeze. The same day the reserves summed to five against four slots, and a plain take for an agent proof run timed out after 60 minutes.
+- Authority: D-90 and D-113. It widens no access, cost or scope.
+
 ## 0.2.84, 2026-12-04, trailer final cut lessons
 
 - Video standard: a new lessons section for the 3D workflow trailer final cut. Shots are rounded to whole frames. Old captures are checked as frame strips for jumps and game windows. Weapon shots are checked frame by frame (D-211). Death tiles start where the unit falls. Brackets move by transforms and stay in the frame. Review sheets are shown by their game-camera cells. The .srt compares rounded cue times. Referral codes are named as referrals.
