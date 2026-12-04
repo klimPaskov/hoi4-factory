@@ -138,6 +138,14 @@ CLAUDE.md rule: a job that reads large files in WSL releases them from the file 
 
 ## Verification and handoff
 
+### A CI queue that decided the release evening (2026-12-04)
+
+CLAUDE.md rule: push once per pull request, cancel superseded runs, and give pull request workflows a cancel-in-progress group. On the last working day before a release about fifteen lanes pushed to the kit, Setup, Agent Tools and the image tool at once. By 16:10 there were 73 runs queued and about 6 jobs running on the account, a job waited about 90 minutes to start, and GitHub reported no incident. The kit's pull request workflows had no concurrency rule, so each fix-up push left its older runs in the queue. One branch had 12 runs waiting for 6 pushes. The coordinator cancelled 20 runs on superseded head commits and told every lane to push once after local checks. Lanes had read "pending" as slow runners and waited, when a count of queued runs per repository showed the cause in a minute.
+
+### A watchdog that stopped the sessions' own tool server (2026-12-04)
+
+CLAUDE.md rule: a script that stops processes reads the command line and parent, skips headless modes and is tested with a stand-in. After HOI4 Mod Setup opened on the maintainer's desktop against D-220, the coordinator ran a watchdog that stopped any process named like the app unless its parent was the desktop shell. The installed binary is also the Meshy tool server that every session starts with `--run-verified-meshy-mcp`, a headless mode that returns before the app starts. In one minute the watchdog stopped eight of those starts in four sessions. A second fault hid behind it: the path test used `-match` with raw backslashes, which is not a valid pattern, so the script never told a development build from an installed copy. The fix skips headless modes, tests paths with `-like`, leaves a copy whose command line cannot be read, and was tested with a renamed copy of the command shell before it ran again.
+
 ### A window that passed its checklist was shown with visible faults (2026-12-04)
 
 CLAUDE.md rule: judge every preview beside a shipped example of the same kind, and a passed checklist is not acceptance. A scripted window built by a proof agent passed all four items of its preview check and a fresh review, and the coordinator passed it on after looking only at whether it was labelled and complete. It had ambiguous button labels, bars drawn over the panel frames, icons in mixed styles and ragged columns. The check counted parts that were present. Nobody had put the render beside a real window of the same kind. The preview gate now needs that comparison and a list of blocking defects.

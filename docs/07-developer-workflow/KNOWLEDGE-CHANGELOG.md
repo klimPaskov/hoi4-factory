@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.82, 2026-12-04, CI queue and process killers
+
+- CLAUDE.md: one push per pull request when the Actions queue is deep, superseded runs are cancelled, and pull request workflows cancel their older runs. A script that stops processes reads the command line and parent, skips headless modes and is tested with a stand-in.
+- Reason and evidence: on 2026-12-04 a queue of 73 runs with about 6 jobs running delayed every release pull request by about 90 minutes, and a watchdog stopped eight headless Meshy tool server starts. Both stories are in the engineering lessons.
+- Authority: D-90. It widens no access, cost or scope.
+
 ## 0.2.81, 2026-12-04, trailer first cut lessons
 
 - Video standard: a new lessons section for the 3D workflow trailer first cut. Game sounds are laid under silent old captures from each unit's own entity events, with a licence filter and the LFS store read by hash. Brackets are drawn on a measured unit box. Dark units in thumbnails are cut out and lit. Rails and subtitles stay outside the camera move. Labels are checked against the edit project's sources. Gated renders use a reserve. Fresh reviews cover every bar of both acts.
