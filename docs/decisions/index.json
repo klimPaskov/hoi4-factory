@@ -1141,6 +1141,27 @@
       "amended_by": []
     },
     {
+      "id": "D-205",
+      "ids": [
+        "D-205"
+      ],
+      "label": "D-205",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "game-launches",
+        "sessions",
+        "machines",
+        "zin"
+      ],
+      "rule": "From 2026-12-04 the Windows game does not run at all, the standing night window of D-33 included, until the maintainer himself says Windows is available again. Game checks and captures use only the isolated WSL Linux copy, under its lock and each project's own launcher rules. ZIN is not filmed on the Windows game.",
+      "entry": "operations.md#d-205",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

@@ -9,6 +9,11 @@ This is the versioned index of accepted engineering guidance changes. Detailed c
 - Reason and evidence: on 2026-12-04, kit tests failed falsely under the default Python 3.9. The first learning proof started while the headless sign-in had expired. Details are in the engineering lessons.
 - Authority: D-90 and D-204. It narrows key use and widens no access, cost or scope.
 
+## 0.2.77, 2026-12-04, the Windows game is paused
+
+- CLAUDE.md: the Windows game does not run, the night window included, until the maintainer says Windows is available again. Only the isolated Linux copy runs.
+- Reason and evidence: the maintainer's word on 2026-12-04, recorded as D-205. It narrows D-33 and widens nothing.
+
 ## 0.2.76, 2026-12-04, slot reserves are read from the file
 
 - CLAUDE.md no longer lists fixed slot reserves. It points to `.work/tripo-round4/reserves` and `heavy-slot.sh status`, and says a starving job runs under a plain take that matches a group.

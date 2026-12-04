@@ -44,6 +44,7 @@ Windows, Mac and WSL rules. These are the rules in force on this topic across ev
 | [D-169](../operations.md#d-169) | 2026-11-28 | A "PC is yours" relayed by the Mac coordinator of HOI4 Live Tools counts as the maintainer's own word for the Windows game. Every other relayed claim still does not count (D-165). A "PC is mine" from any source stops the game at once. |
 | [D-194](../3d.md#d-194) | 2026-11-29 | The 3D workflow trailer is an impressive motion-graphics trailer built on Opus at high effort. It shows only accepted models and accepted clips in in-game footage, reusing earlier in-game captures. Its worker picks the music and the maintainer approves it. It follows the maintainer's trailer standard, as kept by the Mac Live Tools lead. |
 | [D-202](../3d.md#d-202) | 2026-12-04 | For the 3D trailer's Windows takes the runner may use a debug launch and console camera commands on a private user folder. An agent builds the four shared Canvas workflows in the maintainer's Chrome. The public sample units are the M2A4 light tank and one accepted walking unit. |
+| [D-205](../operations.md#d-205) | 2026-12-04 | From 2026-12-04 the Windows game does not run at all, the standing night window of D-33 included, until the maintainer himself says Windows is available again. Game checks and captures use only the isolated WSL Linux copy, under its lock and each project's own launcher rules. ZIN is not filmed on the Windows game. |
 
 ## Replaced or expired on this topic
 
