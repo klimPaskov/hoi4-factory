@@ -39,6 +39,7 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-207](../3d.md#d-207) | 2026-12-04 | The 3D workflow trailer's Act 2 voice is the Gemini voice Sadaltager, the same voice as the Live Tools trailer. |
 | [D-209](../operations.md#d-209) | 2026-12-04 | The subscription ends at the start of 5 Dec, so 4 Dec evening is the last working time: by 23:00 local every lane has its work merged or pushed, its resume note current and nothing running. The video production project is backed up to the private GitHub repository `klimPaskov/agentic-video`, and nothing in it is public. |
 | [D-216](../operations.md#d-216) | 2026-12-04 | The tutorial is filmed only after a fixed list of milestones is complete and verified as part of the whole public user experience, tracked in one consolidated checklist, and after a complete rehearsal of the tutorial on the public app, tools and install procedures. The AI companion trailer is wanted but not a prerequisite, and HOI4 Factory is outside this release. |
+| [D-217](../3d.md#d-217) | 2026-12-04 | The 3D workflow trailer is titled "Custom 3D units for your HOI4 mod, from one picture". The ZIN forge works building uses its second texture, the one with the glowing forge door. |
 
 ## Replaced or expired on this topic
 

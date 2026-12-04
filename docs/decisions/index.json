@@ -7579,6 +7579,27 @@
       "amended_by": []
     },
     {
+      "id": "D-217",
+      "ids": [
+        "D-217"
+      ],
+      "label": "D-217",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "trailers-and-video",
+        "money-keys-privacy",
+        "3d-route",
+        "zin"
+      ],
+      "rule": "The 3D workflow trailer is titled \"Custom 3D units for your HOI4 mod, from one picture\". The ZIN forge works building uses its second texture, the one with the glowing forge door.",
+      "entry": "3d.md#d-217",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-128",
       "ids": [
         "D-128"
