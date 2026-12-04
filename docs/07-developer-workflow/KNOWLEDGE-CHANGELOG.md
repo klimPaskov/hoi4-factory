@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.81, 2026-12-04, trailer first cut lessons
+
+- Video standard: a new lessons section for the 3D workflow trailer first cut. Game sounds are laid under silent old captures from each unit's own entity events, with a licence filter and the LFS store read by hash. Brackets are drawn on a measured unit box. Dark units in thumbnails are cut out and lit. Rails and subtitles stay outside the camera move. Labels are checked against the edit project's sources. Gated renders use a reserve. Fresh reviews cover every bar of both acts.
+- Reason and evidence: the fresh reviews of the first cut and its thumbnails on 2026-12-04 found misplaced brackets, units cut by the frame, text over units and dark subjects at 320 px.
+- Authority: D-90 and D-144. It widens no access, cost or scope.
+
 ## 0.2.76, 2026-12-04, kit Python version and headless Claude runs
 
 - CLAUDE.md, External services: run the kit's Python through `sh .tools/py.sh`. Headless `claude -p` runs remove `ANTHROPIC_API_KEY` from the child's environment and check the sign-in with one short call first.

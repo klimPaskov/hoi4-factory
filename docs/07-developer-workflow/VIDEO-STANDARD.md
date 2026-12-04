@@ -64,3 +64,15 @@ The maintainer's Gemini voice for Act 2 and narrated cuts, from his own key in a
 - The WSL copy renders at about 3 fps with `llvmpipe`, which is too slow for trailer footage. `GALLIUM_DRIVER=d3d12` boots HOI4 1.20.1.0 to its menu but crashes it when the map loads ("D3D12: Removing Device", `dxgkio_create_allocation` -75), base game included. So trailer takes come from the Windows game in a D-33 window. Prove one take at 30 fps or better with sound before shooting a list.
 - Map a track's sections before cutting it. Measure the loudness per bar with `ffmpeg astats` after `aresample` to the source rate, because a chunk size counted at the wrong rate shifts every bar.
 - In HyperFrames, a flash or overlay animated with `fromTo` from a visible state shows at that state before its start time. Give such tweens `immediateRender: false` and hide the element in CSS.
+
+## Lessons from the 3D workflow trailer first cut (2026-12-04)
+
+- Old captures without sound get each unit's own game sounds laid in. Read the files each state plays from the mod's entity `.asset` events, place them at the frames the animation plays them, and keep only CC0, public domain or CC BY sounds. A shot whose sounds are CC BY-SA or unsourced is shown as a labelled render instead.
+- Chaos Redux keeps its sounds in Git LFS, so a checkout holds pointer files. Read the blob from `.git/lfs/objects/<oid[0:2]>/<oid[2:4]>/<oid>` and check its SHA-256 before using it.
+- Measure where each unit is before drawing brackets on it. Cut the unit out with a matte at several moments, keep the part that moves, draw the boxes on the frames and look at them before a render. A fixed box per clip misses units that walk or leap.
+- A dark unit on the dark map does not read at thumbnail size. Cut it out with a matte, lift it on its own, lighten the ground behind it and keep the rim soft. Check every option at 320 px wide.
+- Keep the step rail, subtitles and placeholder notes outside the scene's camera move, so they stay still while the picture drifts.
+- A subtitle leaves about a second after its voice line ends, not at the end of the scene.
+- Check the source of every on-screen label against the edit project's `SOURCES.md` before a render. A guessed name or an unverified check result is a fault.
+- A gated render can wait for hours in a full slot pool. Ask the coordinator for a reserve and take it with a plain take whose text matches the reserve.
+- Have a fresh reviewer look at frames from every bar of both acts. Layout faults such as text over units, units cut by the frame and mid-animation tiles do not show in numeric checks.
