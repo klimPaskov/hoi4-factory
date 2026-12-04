@@ -1460,6 +1460,26 @@
       "amended_by": []
     },
     {
+      "id": "D-230",
+      "ids": [
+        "D-230"
+      ],
+      "label": "D-230",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video",
+        "machines"
+      ],
+      "rule": "The Mac coordinator may run HOI4 Mod Setup's public install on the Mac, which adds the HOI4 tools and skills to the Claude configuration there, so a real agent session can be recorded for the all-in-one trailer. The recording shows the Claude desktop app.",
+      "entry": "operations.md#d-230",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

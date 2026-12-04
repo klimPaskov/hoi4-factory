@@ -45,6 +45,7 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-223](../operations.md#d-223) | 2026-12-04 | Publish-ready videos are the first priority of the remaining hours: the 3D workflow trailer, the ZIN trailer, the ZIN development video, the HOI4 Live Tools videos and the all-in-one ecosystem trailer. Video renders get slots and memory before other heavy jobs. The coordinator decides routine questions itself, shows the result, and asks only for what truly needs the maintainer. Execution comes before more planning and reporting. |
 | [D-224](../3d.md#d-224) | 2026-12-04 | The 3D workflow trailer's thumbnail is option 2: the input picture of the robot, an arrow, and the same unit in the game, with the line "Picture in. Unit out." |
 | [D-226](../operations.md#d-226) | 2026-12-04 | The "ZIN development video" in the list of required videos is the tools showcase, the all-in-one ecosystem trailer, with ZIN shown as the example mod being built. There is no separate making-of video, so the earlier ZIN answer that no making-of is shown stands. |
+| [D-230](../operations.md#d-230) | 2026-12-04 | The Mac coordinator may run HOI4 Mod Setup's public install on the Mac, which adds the HOI4 tools and skills to the Claude configuration there, so a real agent session can be recorded for the all-in-one trailer. The recording shows the Claude desktop app. |
 
 ## Replaced or expired on this topic
 
