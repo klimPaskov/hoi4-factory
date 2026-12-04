@@ -5,7 +5,7 @@ This is the versioned index of accepted engineering guidance changes. Detailed c
 ## 0.2.82, 2026-12-04, CI queue and process killers
 
 - CLAUDE.md: one push per pull request when the Actions queue is deep, superseded runs are cancelled, and pull request workflows cancel their older runs. A script that stops processes reads the command line and parent, skips headless modes and is tested with a stand-in.
-- Reason and evidence: on 2026-12-04 a queue of 73 runs with about 6 jobs running delayed every release pull request by about 90 minutes, and a watchdog stopped eight headless Meshy tool server starts. Both stories are in the engineering lessons.
+- Reason and evidence: on 2026-12-04 a queue of 73 runs behind the account's limit of five macOS jobs delayed every release pull request by about 90 minutes, and a watchdog stopped eight headless Meshy tool server starts. Both stories are in the engineering lessons.
 - Authority: D-90. It widens no access, cost or scope.
 
 ## 0.2.81, 2026-12-04, trailer first cut lessons
