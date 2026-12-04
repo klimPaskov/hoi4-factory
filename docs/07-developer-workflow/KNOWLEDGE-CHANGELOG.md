@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.87, 2026-12-04, a script checks a folder before it deletes it
+
+- CLAUDE.md: a script never deletes a folder whose path comes from an argument or a variable until it has checked that the resolved path lies under `.work/`, the scratchpad or its own worktree and is not the repository root.
+- Reason and evidence: on 2026-12-04 a prototype's empty output argument resolved to the repository root, and its `shutil.rmtree` emptied the four agent configuration folders before it stopped inside `.git`. Tracked files were restored from HEAD. Untracked files there were lost.
+- Authority: D-90. It widens no access, cost or scope.
+
 ## 0.2.86, 2026-12-04, release runs first in the CI queue, memory a lowered pool does not free
 
 - CLAUDE.md: before a release run reaches its macOS jobs, every lane cancels its queued runs that need not merge that day, and a CI hold is lifted only once the release's macOS jobs have started. A Docker image build or container run fills the WSL file cache like any large job in WSL. Lowering the heavy pool stops no running job, and `status` then hides the slots above the new size. Read the subject's decision page before asking the maintainer a question.
