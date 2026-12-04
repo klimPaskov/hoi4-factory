@@ -1203,6 +1203,27 @@
       "amended_by": []
     },
     {
+      "id": "D-213",
+      "ids": [
+        "D-213"
+      ],
+      "label": "D-213",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "releases-and-promotion",
+        "issues-and-github",
+        "machines"
+      ],
+      "rule": "The web edition of HOI4 Mod Setup shows a manual \"Fill in myself\" path only after the assistant has failed, and the normal path stays assistant-only. Setup 0.9.8 and a new kit package are released on the evening of 4 Dec without a further word from the maintainer, once their pull requests are merged, the pins are updated and the fresh-install test passes on Windows and Linux.",
+      "entry": "operations.md#d-213",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
@@ -7495,6 +7516,25 @@
       ],
       "rule": "Weapon handling is the top 3D priority. A unit with a weapon holds it by the grip with the hand closed around it, the right way round, uses it in its attacks with the business end moving toward the target, and the weapon never passes through the body, the ground or the other arm in any frame. Each of these is a check that blocks, and the approval set carries a weapon close-up sheet.",
       "entry": "3d.md#d-211",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-214",
+      "ids": [
+        "D-214"
+      ],
+      "label": "D-214",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "money-keys-privacy",
+        "3d-route"
+      ],
+      "rule": "Cog ship d keeps its model: the loose rope loops and the cream strip are removed and the creased lower sail stays. A unit that is wider than the division designer's preview camera, such as the devil and the dragon, keeps its size, and the tile may crop its wing tips.",
+      "entry": "3d.md#d-214",
       "replaces": [],
       "amended_by": []
     },
