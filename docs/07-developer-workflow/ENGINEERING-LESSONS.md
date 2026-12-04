@@ -96,6 +96,10 @@ CLAUDE.md rule: before an approved push to another repository, run that reposito
 
 CLAUDE.md rule: before merging a kit PR that moves, splits or rewrites files with Setup component markers, or changes the package manifest, run Setup's offline acceptance against the branch. On 2026-11-06 a context-budget PR moved text into skill references and left two files ending with a Setup component START marker and no END. Setup refuses such a file, so installs with the released Setup failed until a fix-forward PR landed.
 
+### An account name in a file listing (2026-12-04)
+
+CLAUDE.md rule: test an outside model service only from a container with a neutral user and neutral paths, and search what it can read for the account name first. A harness test gave an outside agent client a cleaned copy of a mod, with no name, address or user path in any file. The client listed the folder in long form, and the owner column of every line carried the machine's account name, so it went to the outside service 84 times. Cleaning the files was not enough, because the machine itself names its user. The lane stopped the client on that machine and recorded the remaining tests as not run. The same evening the owner ruled that the ChatGPT subscription serves image generation only (D-234), after agent runs on the same sign-in had helped use up its limit and stopped every picture for about three hours.
+
 ## Agent runtime rules (learned in S03)
 
 The rules in this section of CLAUDE.md came from the S03 stage and S04. Their reasons are in the rules themselves, apart from this one.

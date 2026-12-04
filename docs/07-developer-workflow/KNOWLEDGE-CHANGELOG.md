@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.89, 2026-12-04, outside model services are tested from a neutral container
+
+- CLAUDE.md: another vendor's model service or agent client is tested only from a container with a neutral user and neutral paths, after a search of what it can read for the account name.
+- Reason and evidence: on 2026-12-04 a harness test ran an outside agent client on a copy of a mod that held no name, address or user path. The client ran a long file listing, and the owner column of that listing sent the machine's account name to the outside service 84 times.
+
 ## 0.2.88, 2026-12-04, the ChatGPT subscription is for images only, every unit has sounds, questions go through the question tool
 
 - CLAUDE.md: the ChatGPT subscription is used for image generation only (D-234), every 3D unit has its sounds and no film claims what the files do not hold (D-233), and accumulated questions for the maintainer go through the interactive question tool in one batch.
