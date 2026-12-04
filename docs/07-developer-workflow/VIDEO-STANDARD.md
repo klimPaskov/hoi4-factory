@@ -40,7 +40,7 @@ Restrained, modern and legible over busy footage: one typeface family, a small c
 
 ## Voice
 
-The maintainer's Gemini voice for Act 2 and narrated cuts, from his own key in a private secrets file, never printed or logged. Act 1 has no voice. Offer 2 or 3 takes, and mark the video as containing a synthetic voice where the platform asks.
+The maintainer's Gemini voice for Act 2 and narrated cuts, from his own key in a private secrets file, never printed or logged. Act 1 has no voice. The voice never speaks the abbreviation "HOI4": a spoken line says "Hearts of Iron Four", while on-screen text and captions keep the written name. The key is kept on the Mac for the videos the maintainer named, so a new video asks him before its voice is generated, and its first cut ships with the lines as subtitles, marked voice pending. Offer 2 or 3 takes, and mark the video as containing a synthetic voice where the platform asks.
 
 ## Deliverables
 

@@ -2,6 +2,13 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.75, 2026-12-04, resume every paused lane, and voice rules
+
+- `coordinate-sessions`: a handover note lists every paused lane in every project, including lanes paused under older decisions, and a resume or full-pace word from the maintainer is checked against that whole list. A lane whose session is gone gets a new lead from its status files.
+- The video standard: a spoken line never uses the abbreviation of the game name, a new video asks the maintainer before its voice is generated, and its first cut ships with subtitles marked voice pending.
+- Reason and evidence: on 2026-12-04 the Agent Tools Rust rewrite stayed paused through the morning of a full-pace day, because the handover named only the 3D lanes and its sessions had been removed. The same day the 3D trailer reached its voice step with no key on the Windows machine.
+- Authority: D-90 and D-200. It widens no access, cost or scope.
+
 ## 0.2.74, 2026-11-29, decisions index and topic pages
 
 - New `scripts/decisions_index.py`. It reads the In force, Decisions and Replaced or expired tables of every file in `docs/decisions/` and generates `docs/decisions/index.json` (one record per row with ID, file, group, date, status, topics, rule, entry link, replaces and replaced-by), one page per topic under `docs/decisions/topics/` and the topic map in the decisions README. It also gives every dated Decisions row an anchor (`operations.md#d-33`) and a status mark with a link to what replaced or amended it. Row text is never changed.
