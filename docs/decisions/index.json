@@ -1522,6 +1522,26 @@
       "amended_by": []
     },
     {
+      "id": "D-234",
+      "ids": [
+        "D-234"
+      ],
+      "label": "D-234",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "money-keys-privacy",
+        "quality"
+      ],
+      "rule": "The ChatGPT subscription is for image generation only. No Codex run, benchmark, harness test or other agent work uses that sign-in.",
+      "entry": "operations.md#d-234",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
@@ -7893,6 +7913,25 @@
       ],
       "rule": "The 3D workflow trailer's thumbnail is option 2: the input picture of the robot, an arrow, and the same unit in the game, with the line \"Picture in. Unit out.\"",
       "entry": "3d.md#d-224",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-233",
+      "ids": [
+        "D-233"
+      ],
+      "label": "D-233",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-04",
+      "status": "in force",
+      "topics": [
+        "money-keys-privacy",
+        "3d-route"
+      ],
+      "rule": "Every model the 3D workflow delivers has its sounds. A unit whose files hold no sound is unfinished, whatever else passes.",
+      "entry": "3d.md#d-233",
       "replaces": [],
       "amended_by": []
     },

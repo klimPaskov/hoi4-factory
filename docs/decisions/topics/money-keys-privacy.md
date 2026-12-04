@@ -95,6 +95,8 @@ Spending, API keys, accounts and what stays private. These are the rules in forc
 | [D-219](../operations.md#d-219) | 2026-12-04 | Work continues at its normal pace past the end of 4 Dec, because the subscription may not stop at once. The stop times of D-209 no longer apply. Instead every lane keeps its work easy to continue at any moment: pushed, with an exact resume note. No feature freeze is in force yet. |
 | [D-224](../3d.md#d-224) | 2026-12-04 | The 3D workflow trailer's thumbnail is option 2: the input picture of the robot, an arrow, and the same unit in the game, with the line "Picture in. Unit out." |
 | [D-227](../operations.md#d-227) | 2026-12-04 | HOI4 Mod Setup keeps its name at 1.0. The two shortlists of new names are closed and no lane spends more time on a rename. |
+| [D-233](../3d.md#d-233) | 2026-12-04 | Every model the 3D workflow delivers has its sounds. A unit whose files hold no sound is unfinished, whatever else passes. |
+| [D-234](../operations.md#d-234) | 2026-12-04 | The ChatGPT subscription is for image generation only. No Codex run, benchmark, harness test or other agent work uses that sign-in. |
 
 ## Replaced or expired on this topic
 
