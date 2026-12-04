@@ -2,6 +2,13 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.76, 2026-12-04, kit Python version and headless Claude runs
+
+- CLAUDE.md, External services: run the kit's Python through `sh .tools/py.sh`. Headless `claude -p` runs remove `ANTHROPIC_API_KEY` from the child's environment and check the sign-in with one short call first.
+- Kit: the learning benchmark (`scripts/benchmark_learning.py`) enforces both itself, with tests.
+- Reason and evidence: on 2026-12-04, kit tests failed falsely under the default Python 3.9. The first learning proof started while the headless sign-in had expired. Details are in the engineering lessons.
+- Authority: D-90 and D-204. It narrows key use and widens no access, cost or scope.
+
 ## 0.2.75, 2026-12-04, resume every paused lane, and voice rules
 
 - `coordinate-sessions`: a handover note lists every paused lane in every project, including lanes paused under older decisions, and a resume or full-pace word from the maintainer is checked against that whole list. A lane whose session is gone gets a new lead from its status files.
