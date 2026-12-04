@@ -9,6 +9,12 @@ This is the versioned index of accepted engineering guidance changes. Detailed c
 - Reason and evidence: on 2026-12-04, kit tests failed falsely under the default Python 3.9. The first learning proof started while the headless sign-in had expired. Details are in the engineering lessons.
 - Authority: D-90 and D-204. It narrows key use and widens no access, cost or scope.
 
+## 0.2.76, 2026-12-04, slot reserves are read from the file
+
+- CLAUDE.md no longer lists fixed slot reserves. It points to `.work/tripo-round4/reserves` and `heavy-slot.sh status`, and says a starving job runs under a plain take that matches a group.
+- Reason and evidence: on 2026-12-04 the 3D trailer render waited two hours as a gated step while plain takes took every freed slot, and the Rust lead found the instructions promising a Rust reserve that the file had not held since D-173.
+- Authority: D-90. It widens no access, cost or scope.
+
 ## 0.2.75, 2026-12-04, resume every paused lane, and voice rules
 
 - `coordinate-sessions`: a handover note lists every paused lane in every project, including lanes paused under older decisions, and a resume or full-pace word from the maintainer is checked against that whole list. A lane whose session is gone gets a new lead from its status files.
