@@ -51,6 +51,7 @@ The Tripo 3D generation route and its referral link. These are the rules in forc
 | [D-250](../operations.md#d-250) | 2026-12-05 | A trailer is made as a product launch film, not a software showcase: an opening that sets its energy at once, an edit driven by the music, smooth type, no presentation cards, and a wide range of our 3D assets with no model repeated often. The 3D workflow trailer is rebuilt to this as revision 4. Tripo is shown at work and Meshy is not named in speech. A mount is shown only with its rider. The maintainer picks the narration voice from samples before a full narration is made. |
 | [D-254](../operations.md#d-254) | 2026-12-05 | The models of every kind the maintainer asked for are made now, through the kit's own 3D workflow and Tripo: artillery, a tank, a ship, a plane, a building, a prop, and the three lost models again. Finished models are kept in a library that no cleanup deletes. |
 | [D-259](../operations.md#d-259) | 2026-12-05 | Tripo's own MCP server becomes the primary way the 3D workflow reaches Tripo. Browser automation stays only as the fallback for what the MCP cannot do. Tools, skills, install steps and docs follow, set up through HOI4 Mod Setup. |
+| [D-260](../operations.md#d-260) | 2026-12-05 | The Tripo MCP integration of D-259 is done now and goes into the tutorial stack of 6 December: the kit, Setup 1.0.0, the skills and the docs. It is researched and tested in practice in full. The coordinator registers the server for this project and the maintainer signs in himself. |
 
 ## Replaced or expired on this topic
 

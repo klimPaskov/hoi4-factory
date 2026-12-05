@@ -23,6 +23,8 @@ Dates set on 5 December ([D-247](../decisions/operations.md#d-247)): the 3D work
 
 Live Tools videos ([D-257](../decisions/operations.md#d-257)): the trailer and short finished on 5 December were not accepted. They are redone with the Claude Code desktop app and the actual ZIN mod, filmed on the Mac, after the maintainer agrees to a treatment and storyboard. None of them is finished on the 5th.
 
+Tripo MCP ([D-259](../decisions/operations.md#d-259), [D-260](../decisions/operations.md#d-260)): Tripo's own MCP server becomes the primary Tripo route of the 3D workflow. It goes into the tutorial stack of 6 December, so the kit gets a new package tag and Setup 1.0.0 gains a step that connects it. Both wait for a live test.
+
 Pacing set on the evening of 5 December ([D-251](../decisions/operations.md#d-251)): the all-in-one film is paused and not attempted on the 5th, ZIN's content makers stop at their evening cutoff except asset generation, which continues at full pace ([D-258](../decisions/operations.md#d-258)), and otherwise only Live Tools runs overnight, so that allowance remains for the maintainer's ZIN fix list, the rehearsal and his filming.
 
 ## Software and workflow milestones

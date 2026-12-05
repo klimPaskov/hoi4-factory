@@ -101,6 +101,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-257](../operations.md#d-257) | 2026-12-05 | The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn. |
 | [D-258](../operations.md#d-258) | 2026-12-05 | ZIN's asset generation keeps running at full pace, in the evening and overnight. The pacing of D-251 does not pause it. |
 | [D-259](../operations.md#d-259) | 2026-12-05 | Tripo's own MCP server becomes the primary way the 3D workflow reaches Tripo. Browser automation stays only as the fallback for what the MCP cannot do. Tools, skills, install steps and docs follow, set up through HOI4 Mod Setup. |
+| [D-260](../operations.md#d-260) | 2026-12-05 | The Tripo MCP integration of D-259 is done now and goes into the tutorial stack of 6 December: the kit, Setup 1.0.0, the skills and the docs. It is researched and tested in practice in full. The coordinator registers the server for this project and the maintainer signs in himself. |
 
 ## Replaced or expired on this topic
 

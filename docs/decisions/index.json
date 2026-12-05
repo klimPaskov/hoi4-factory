@@ -1956,6 +1956,25 @@
       "amended_by": []
     },
     {
+      "id": "D-260",
+      "ids": [
+        "D-260"
+      ],
+      "label": "D-260",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "tripo"
+      ],
+      "rule": "The Tripo MCP integration of D-259 is done now and goes into the tutorial stack of 6 December: the kit, Setup 1.0.0, the skills and the docs. It is researched and tested in practice in full. The coordinator registers the server for this project and the maintainer signs in himself.",
+      "entry": "operations.md#d-260",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
