@@ -101,6 +101,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-253](../operations.md#d-253) | 2026-12-05 | The 3D workflow trailer shows the whole making of a 3D model, from nothing to the unit in the game, as one dramatized run. It need not be exact in every step, but every interface in it is shown one to one. |
 | [D-254](../operations.md#d-254) | 2026-12-05 | The models of every kind the maintainer asked for are made now, through the kit's own 3D workflow and Tripo: artillery, a tank, a ship, a plane, a building, a prop, and the three lost models again. Finished models are kept in a library that no cleanup deletes. |
 | [D-255](../operations.md#d-255) | 2026-12-05 | The narrator is the Gemini voice Algieba. It replaces Sadaltager for the Live Tools videos and the 3D workflow trailer. The 3D trailer's delivery is still picked from three samples. |
+| [D-256](../operations.md#d-256) | 2026-12-05 | The 3D workflow trailer is narrated by Algieba in the authoritative delivery, the second of the three samples. |
 
 ## Replaced or expired on this topic
 

@@ -1953,6 +1953,25 @@
       "amended_by": []
     },
     {
+      "id": "D-256",
+      "ids": [
+        "D-256"
+      ],
+      "label": "D-256",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video"
+      ],
+      "rule": "The 3D workflow trailer is narrated by Algieba in the authoritative delivery, the second of the three samples.",
+      "entry": "operations.md#d-256",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
