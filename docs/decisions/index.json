@@ -1937,6 +1937,25 @@
       "amended_by": []
     },
     {
+      "id": "D-259",
+      "ids": [
+        "D-259"
+      ],
+      "label": "D-259",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "tripo"
+      ],
+      "rule": "Tripo's own MCP server becomes the primary way the 3D workflow reaches Tripo. Browser automation stays only as the fallback for what the MCP cannot do. Tools, skills, install steps and docs follow, set up through HOI4 Mod Setup.",
+      "entry": "operations.md#d-259",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
