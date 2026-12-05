@@ -35,6 +35,7 @@ Schedule one recurring check-in in the coordinator with `CronCreate`, at an off 
 3. Lists open pull requests and the latest release in each project repository with `gh`.
 4. Rewrites the status snapshot, uploads it and points the page at it.
 5. Appends one line to `.work/overnight-summary.md`.
+6. Refreshes `.work/coordinator-notes/STATE.md`: milestones, lanes with ids and next reports, what waits for the maintainer, blockers, the parked list and the next free decision number, under 150 lines, every hour from `date`. A new coordinator reads the [knowledge map](../../../docs/07-developer-workflow/KNOWLEDGE-MAP.md), the private `INDEX.md` and `STATE.md`, not a whole day's log.
 
 ### Messages between sessions
 
@@ -44,7 +45,7 @@ Schedule one recurring check-in in the coordinator with `CronCreate`, at an off 
 
 ### Standing answers (D-90)
 
-Every answer, correction or standard the maintainer gives is written down before the coordinator ends that turn, so no lane asks it again. Record the decision (D-35), then put the rule where the next agent meets it: the kit's skills, tools and checks for modding and 3D work, this repository's CLAUDE.md, skills and pages such as the [video standard](../../../docs/07-developer-workflow/VIDEO-STANDARD.md) for engineering and videos. Briefs point to that page instead of retyping the rules. When usage runs out, each lane writes its resume note and stops, and paused lanes stay unarchived until the maintainer continues them (D-199). When a lane reports a repeated question or fault, ask it to fix the root in the shared kit or tool and report what changed (D-135).
+Every answer, correction or standard the maintainer gives is written down before the coordinator ends that turn, so no lane asks it again. A personal preference or quality bar gets one dated line with its source in `.work/coordinator-notes/OWNER-PREFERENCES.md`, and the line it replaces is marked superseded. What the other machine needs goes to its coordinator in one message. Record the decision (D-35), then put the rule where the next agent meets it: the kit's skills, tools and checks for modding and 3D work, this repository's CLAUDE.md, skills and pages such as the [video standard](../../../docs/07-developer-workflow/VIDEO-STANDARD.md) for engineering and videos. Briefs point to that page instead of retyping the rules. When usage runs out, each lane writes its resume note and stops, and paused lanes stay unarchived until the maintainer continues them (D-199). When a lane reports a repeated question or fault, ask it to fix the root in the shared kit or tool and report what changed (D-135).
 
 ### Handing over to a new coordinator
 

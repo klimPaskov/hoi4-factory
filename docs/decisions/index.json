@@ -1080,27 +1080,6 @@
       "amended_by": []
     },
     {
-      "id": "D-200",
-      "ids": [
-        "D-200"
-      ],
-      "label": "D-200",
-      "file": "operations.md",
-      "group": "Sessions and coordination",
-      "since": "2026-12-04",
-      "status": "in force",
-      "topics": [
-        "sessions",
-        "releases-and-promotion",
-        "money-keys-privacy",
-        "issues-and-github"
-      ],
-      "rule": "Final-day push: the subscription ends on 5 Dec, so the reset allowance is used in full on 4 Dec on implemented, tested, merged work toward public release. Lanes run in parallel, land small merged PRs, keep resume notes current and never wait on the maintainer. Completed chats are archived.",
-      "entry": "operations.md#d-200",
-      "replaces": [],
-      "amended_by": []
-    },
-    {
       "id": "D-203",
       "ids": [
         "D-203"
@@ -1158,27 +1137,6 @@
       ],
       "rule": "From 2026-12-04 the Windows game does not run at all, the standing night window of D-33 included, until the maintainer himself says Windows is available again. Game checks and captures use only the isolated WSL Linux copy, under its lock and each project's own launcher rules. ZIN is not filmed on the Windows game.",
       "entry": "operations.md#d-205",
-      "replaces": [],
-      "amended_by": []
-    },
-    {
-      "id": "D-209",
-      "ids": [
-        "D-209"
-      ],
-      "label": "D-209",
-      "file": "operations.md",
-      "group": "Sessions and coordination",
-      "since": "2026-12-04",
-      "status": "in force",
-      "topics": [
-        "sessions",
-        "trailers-and-video",
-        "money-keys-privacy",
-        "issues-and-github"
-      ],
-      "rule": "The subscription ends at the start of 5 Dec, so 4 Dec evening is the last working time: by 23:00 local every lane has its work merged or pushed, its resume note current and nothing running. The video production project is backed up to the private GitHub repository `klimPaskov/agentic-video`, and nothing in it is public.",
-      "entry": "operations.md#d-209",
       "replaces": [],
       "amended_by": []
     },
@@ -1754,27 +1712,6 @@
       "amended_by": []
     },
     {
-      "id": "D-246",
-      "ids": [
-        "D-246"
-      ],
-      "label": "D-246",
-      "file": "operations.md",
-      "group": "Sessions and coordination",
-      "since": "2026-12-05",
-      "status": "in force",
-      "topics": [
-        "sessions",
-        "trailers-and-video",
-        "machines",
-        "zin"
-      ],
-      "rule": "ZIN is never run on the Mac, and the Live Tools videos do not need it. This withdraws D-232.",
-      "entry": "operations.md#d-246",
-      "replaces": [],
-      "amended_by": []
-    },
-    {
       "id": "D-247",
       "ids": [
         "D-247"
@@ -1877,25 +1814,6 @@
       "amended_by": []
     },
     {
-      "id": "D-252",
-      "ids": [
-        "D-252"
-      ],
-      "label": "D-252",
-      "file": "operations.md",
-      "group": "Sessions and coordination",
-      "since": "2026-12-05",
-      "status": "in force",
-      "topics": [
-        "sessions",
-        "trailers-and-video"
-      ],
-      "rule": "The narration voice stays Sadaltager for the Live Tools videos and for the 3D workflow trailer. The 3D trailer gets a new delivery, picked by the maintainer from three samples. He sees a sheet of every candidate asset before the kit's test models enter the trailer. A small batch of new models (artillery, a tank, a ship, a plane) is made for it after the tutorial stack is out.",
-      "entry": "operations.md#d-252",
-      "replaces": [],
-      "amended_by": []
-    },
-    {
       "id": "D-253",
       "ids": [
         "D-253"
@@ -1949,7 +1867,10 @@
       ],
       "rule": "The narrator is the Gemini voice Algieba. It replaces Sadaltager for the Live Tools videos and the 3D workflow trailer. The 3D trailer's delivery is still picked from three samples.",
       "entry": "operations.md#d-255",
-      "replaces": [],
+      "replaces": [
+        "D-252",
+        "D-207"
+      ],
       "amended_by": []
     },
     {
@@ -1990,7 +1911,9 @@
       ],
       "rule": "The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn.",
       "entry": "operations.md#d-257",
-      "replaces": [],
+      "replaces": [
+        "D-246"
+      ],
       "amended_by": []
     },
     {
@@ -8250,26 +8173,6 @@
       "amended_by": []
     },
     {
-      "id": "D-207",
-      "ids": [
-        "D-207"
-      ],
-      "label": "D-207",
-      "file": "3d.md",
-      "group": "Surfaces, budget and review",
-      "since": "2026-12-04",
-      "status": "in force",
-      "topics": [
-        "trailers-and-video",
-        "money-keys-privacy",
-        "3d-route"
-      ],
-      "rule": "The 3D workflow trailer's Act 2 voice is the Gemini voice Sadaltager, the same voice as the Live Tools trailer.",
-      "entry": "3d.md#d-207",
-      "replaces": [],
-      "amended_by": []
-    },
-    {
       "id": "D-210",
       "ids": [
         "D-210"
@@ -8896,6 +8799,74 @@
       "partial": false
     },
     {
+      "id": "D-200",
+      "ids": [
+        "D-200"
+      ],
+      "label": "D-200",
+      "file": "operations.md",
+      "group": "",
+      "since": "",
+      "status": "expired",
+      "topics": [],
+      "rule": "D-236, 2026-12-05: work continues on a second account",
+      "entry": "operations.md#d-200",
+      "replaced_by": [],
+      "partial": false
+    },
+    {
+      "id": "D-209",
+      "ids": [
+        "D-209"
+      ],
+      "label": "D-209",
+      "file": "operations.md",
+      "group": "",
+      "since": "",
+      "status": "expired",
+      "topics": [],
+      "rule": "D-236, 2026-12-05: work continues on a second account",
+      "entry": "operations.md#d-209",
+      "replaced_by": [],
+      "partial": false
+    },
+    {
+      "id": "D-246",
+      "ids": [
+        "D-246"
+      ],
+      "label": "D-246",
+      "file": "operations.md",
+      "group": "",
+      "since": "",
+      "status": "replaced",
+      "topics": [],
+      "rule": "D-257, 2026-12-05: ZIN runs on the Mac for the Live Tools videos",
+      "entry": "operations.md#d-246",
+      "replaced_by": [
+        "D-257"
+      ],
+      "partial": false
+    },
+    {
+      "id": "D-252",
+      "ids": [
+        "D-252"
+      ],
+      "label": "D-252",
+      "file": "operations.md",
+      "group": "",
+      "since": "",
+      "status": "replaced",
+      "topics": [],
+      "rule": "D-255, 2026-12-05: the narrator is Algieba",
+      "entry": "operations.md#d-252",
+      "replaced_by": [
+        "D-255"
+      ],
+      "partial": false
+    },
+    {
       "id": "R-7",
       "ids": [
         "R-7"
@@ -9434,6 +9405,24 @@
       "rule": "Night of 2026-11-06 to 2026-11-07",
       "entry": "",
       "replaced_by": [],
+      "partial": false
+    },
+    {
+      "id": "D-207",
+      "ids": [
+        "D-207"
+      ],
+      "label": "D-207",
+      "file": "3d.md",
+      "group": "",
+      "since": "",
+      "status": "replaced",
+      "topics": [],
+      "rule": "D-255, 2026-12-05: the narrator is Algieba",
+      "entry": "3d.md#d-207",
+      "replaced_by": [
+        "D-255"
+      ],
       "partial": false
     },
     {

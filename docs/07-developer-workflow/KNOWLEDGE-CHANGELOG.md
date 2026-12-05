@@ -2,6 +2,14 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.99, 2026-12-05, one knowledge map, a preferences register and a state file
+
+- New [knowledge map](KNOWLEDGE-MAP.md): one home per kind of knowledge, how to look one subject up, and who keeps it current. CLAUDE.md's reading order starts there, and a private index on each machine adds the private homes.
+- CLAUDE.md and `coordinate-sessions`: every answer, correction or preference of the maintainer goes to its home before the turn ends, a personal preference to the private register with its date and source. The coordinator refreshes one short state file at every check-in instead of agents reading a whole day's log. Every written hour comes from `date`.
+- Decisions: D-200 and D-209 marked expired by D-236, D-207 and D-252 replaced by D-255, D-246 replaced by D-257.
+- Reason and evidence: on 2026-12-05 the maintainer had to repeat choices he had already made, a question reached him that a lane's notes already answered, hours written in notes were wrong twice in one day, and each machine saw only part of what had been decided.
+- Authority: D-90 and the maintainer's request of 2026-12-05. It widens no access, cost or scope.
+
 ## 0.2.98, 2026-12-05, finished 3D models go into a library that no cleanup deletes
 
 - CLAUDE.md: a model that passes is copied at once, with its source GLB, reference picture and Tripo model id, into `.work/3d-library/`. Cleanups never touch the library and never remove a work folder that still holds the only copy of unit files.

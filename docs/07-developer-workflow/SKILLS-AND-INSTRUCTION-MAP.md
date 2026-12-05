@@ -2,6 +2,8 @@
 
 Status: Proposed starter with static integrity checks. Owner: engineering guidance maintainer. Current documentation checked 2026-10-23. No client loading or model trigger trial has run in this planning environment.
 
+Where each kind of project knowledge lives is in the [knowledge map](KNOWLEDGE-MAP.md).
+
 ## One logical policy and one workflow body
 
 | Artifact | Authority and purpose | Owner |

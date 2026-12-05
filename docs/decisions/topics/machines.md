@@ -50,10 +50,10 @@ Windows, Mac and WSL rules. These are the rules in force on this topic across ev
 | [D-228](../operations.md#d-228) | 2026-12-04 | On the Mac, agents may start the game at any time. When something on the Mac needs the maintainer's own action, the game is closed first so that he can do it. This replaces the rule that the game is never started on the Mac. The Mac Live Tools coordinator names the session that runs it, one instance at a time. |
 | [D-230](../operations.md#d-230) | 2026-12-04 | The Mac coordinator may run HOI4 Mod Setup's public install on the Mac, which adds the HOI4 tools and skills to the Claude configuration there, so a real agent session can be recorded for the all-in-one trailer. The recording shows the Claude desktop app. |
 | [D-232](../operations.md#d-232) | 2026-12-04 | ZIN may be copied to the Mac and started there with HOI4 Live Tools, so the flagship trailer's beat of live testing in the game is captured where Live Tools is fully supported. |
-| [D-246](../operations.md#d-246) | 2026-12-05 | ZIN is never run on the Mac, and the Live Tools videos do not need it. This withdraws D-232. |
 | [D-248](../operations.md#d-248) | 2026-12-05 | No real ZIN game footage goes into a trailer until the maintainer has checked ZIN in the game. The order is: a Windows-ready build for his own test, his list of what to fix and improve, the fixes, then the full playtest and live-stream-ready version. Only that version is captured for the videos. |
 | [D-257](../operations.md#d-257) | 2026-12-05 | The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn. |
 
 ## Replaced or expired on this topic
 
 - D-13a (move to the Mac): replaced by D-25
+- [D-246](../operations.md#d-246): replaced by D-257, 2026-12-05: ZIN runs on the Mac for the Live Tools videos

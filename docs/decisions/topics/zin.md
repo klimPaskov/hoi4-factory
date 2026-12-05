@@ -47,7 +47,6 @@ Decisions governing the ZIN mod. These are the rules in force on this topic acro
 | [D-236](../operations.md#d-236) | 2026-12-05 | Work continues on a second account, with the weekly usage at zero again. It does not restart at full pace: the coordinator first cleans up stale files, finished worktrees and finished chats and makes every lane, the ZIN lead included, ready to continue, then stops. ZIN's asset production alone continues at full speed. The other lanes restart on the maintainer's word. |
 | [D-238](../operations.md#d-238) | 2026-12-05 | ZIN is filmed and demonstrated only after its interface and content pass a systematic review. The ZIN teaser and the flagship film are paused until then. The review goes window by window, each fix has a before and an after picture rendered offline with HOI4 Agent Tools, and one browsable review collects them. |
 | [D-245](../operations.md#d-245) | 2026-12-05 | The flagship film is the concept "The Chronicle of Aoaz" with the ending of the concept "Through the Window". The music of the ZIN films is The Ace of Swords, which the maintainer had already named. The ZIN teaser must hold game footage. |
-| [D-246](../operations.md#d-246) | 2026-12-05 | ZIN is never run on the Mac, and the Live Tools videos do not need it. This withdraws D-232. |
 | [D-247](../operations.md#d-247) | 2026-12-05 | Priorities for 5 and 6 December: the 3D workflow trailer and the Live Tools videos are finished on the 5th, and ideally ZIN, the ZIN trailer and the all-in-one film as well. By the 6th the ecosystem is ready for the tutorial to be filmed, with Setup 1.0.0 after a full audit run in containers. ZIN is made ready for release, and its videos say it is available on the Steam Workshop. The Gemini key may be used for narration voices. Sharp Search may be installed for Claude Code. |
 | [D-248](../operations.md#d-248) | 2026-12-05 | No real ZIN game footage goes into a trailer until the maintainer has checked ZIN in the game. The order is: a Windows-ready build for his own test, his list of what to fix and improve, the fixes, then the full playtest and live-stream-ready version. Only that version is captured for the videos. |
 | [D-249](../operations.md#d-249) | 2026-12-05 | Captures of 3D unit models in ZIN are allowed now: a model that is fine and loads in ZIN may be filmed there. The wait of D-248 covers ZIN's interface and the rest of the game, not its 3D units. |
@@ -56,4 +55,5 @@ Decisions governing the ZIN mod. These are the rules in force on this topic acro
 
 ## Replaced or expired on this topic
 
+- [D-246](../operations.md#d-246): replaced by D-257, 2026-12-05: ZIN runs on the Mac for the Live Tools videos
 - 3D-8: replaced by 3D-10
