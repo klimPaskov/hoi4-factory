@@ -1877,6 +1877,25 @@
       "amended_by": []
     },
     {
+      "id": "D-252",
+      "ids": [
+        "D-252"
+      ],
+      "label": "D-252",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video"
+      ],
+      "rule": "The narration voice stays Sadaltager for the Live Tools videos and for the 3D workflow trailer. The 3D trailer gets a new delivery, picked by the maintainer from three samples. He sees a sheet of every candidate asset before the kit's test models enter the trailer. A small batch of new models (artillery, a tank, a ship, a plane) is made for it after the tutorial stack is out.",
+      "entry": "operations.md#d-252",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
