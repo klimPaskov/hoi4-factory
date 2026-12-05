@@ -1678,6 +1678,25 @@
       "amended_by": []
     },
     {
+      "id": "D-242",
+      "ids": [
+        "D-242"
+      ],
+      "label": "D-242",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video"
+      ],
+      "rule": "The 3D workflow does not have to be complete before its trailer is final. The trailer must look clean, and it may promise a little more than the workflow does today so that it stays true as the workflow grows. A hand swap for weapon grips may be built under the freeze if it is the best approach.",
+      "entry": "operations.md#d-242",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
