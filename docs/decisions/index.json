@@ -1934,6 +1934,25 @@
       "amended_by": []
     },
     {
+      "id": "D-255",
+      "ids": [
+        "D-255"
+      ],
+      "label": "D-255",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video"
+      ],
+      "rule": "The narrator is the Gemini voice Algieba. It replaces Sadaltager for the Live Tools videos and the 3D workflow trailer. The 3D trailer's delivery is still picked from three samples.",
+      "entry": "operations.md#d-255",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
