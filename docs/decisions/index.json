@@ -1915,6 +1915,25 @@
       "amended_by": []
     },
     {
+      "id": "D-254",
+      "ids": [
+        "D-254"
+      ],
+      "label": "D-254",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "tripo"
+      ],
+      "rule": "The models of every kind the maintainer asked for are made now, through the kit's own 3D workflow and Tripo: artillery, a tank, a ship, a plane, a building, a prop, and the three lost models again. Finished models are kept in a library that no cleanup deletes.",
+      "entry": "operations.md#d-254",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

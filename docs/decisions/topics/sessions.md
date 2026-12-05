@@ -99,6 +99,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-251](../operations.md#d-251) | 2026-12-05 | The weekly allowance is paced to protect the next day. On the evening of 5 December only the maintainer's ZIN test build, the tutorial stack, the Live Tools videos and the 3D trailer's voice samples and storyboard keep running. The all-in-one film and ZIN's content makers pause, and nothing but Live Tools runs overnight. |
 | [D-252](../operations.md#d-252) | 2026-12-05 | The narration voice stays Sadaltager for the Live Tools videos and for the 3D workflow trailer. The 3D trailer gets a new delivery, picked by the maintainer from three samples. He sees a sheet of every candidate asset before the kit's test models enter the trailer. A small batch of new models (artillery, a tank, a ship, a plane) is made for it after the tutorial stack is out. |
 | [D-253](../operations.md#d-253) | 2026-12-05 | The 3D workflow trailer shows the whole making of a 3D model, from nothing to the unit in the game, as one dramatized run. It need not be exact in every step, but every interface in it is shown one to one. |
+| [D-254](../operations.md#d-254) | 2026-12-05 | The models of every kind the maintainer asked for are made now, through the kit's own 3D workflow and Tripo: artillery, a tank, a ship, a plane, a building, a prop, and the three lost models again. Finished models are kept in a library that no cleanup deletes. |
 
 ## Replaced or expired on this topic
 

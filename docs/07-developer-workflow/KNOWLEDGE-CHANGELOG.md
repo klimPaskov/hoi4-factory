@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.98, 2026-12-05, finished 3D models go into a library that no cleanup deletes
+
+- CLAUDE.md: a model that passes is copied at once, with its source GLB, reference picture and Tripo model id, into `.work/3d-library/`. Cleanups never touch the library and never remove a work folder that still holds the only copy of unit files.
+- Reason and evidence: on 2026-12-05 a survey for the 3D workflow trailer found that three models recorded as passed on 22 November existed nowhere: their lane work folders had been removed and no mod, kit branch or Git history held a copy.
+- Authority: D-254 and D-90. It widens no access, cost or scope.
+
 ## 0.2.97, 2026-12-05, a video is reviewed as motion and judged beside a launch trailer
 
 - CLAUDE.md: a video review gives the fresh reviewer consecutive full-rate frames of every animated title, interface move and cut on a beat, measures text position from frame to frame, and judges the whole trailer beside a professional product launch trailer. The maintainer picks a narration voice from samples first.
