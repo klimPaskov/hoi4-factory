@@ -50,6 +50,7 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-232](../operations.md#d-232) | 2026-12-04 | ZIN may be copied to the Mac and started there with HOI4 Live Tools, so the flagship trailer's beat of live testing in the game is captured where Live Tools is fully supported. |
 | [D-235](../operations.md#d-235) | 2026-12-04 | With weekly usage at 92% on the last working day before the subscription ends (D-209), the remaining usage goes to the videos and the releases only, and those lanes work until the limit or the end of the subscription stops them. Every other lane pauses with its work pushed and an exact RESUME. |
 | [D-242](../operations.md#d-242) | 2026-12-05 | The 3D workflow does not have to be complete before its trailer is final. The trailer must look clean, and it may promise a little more than the workflow does today so that it stays true as the workflow grows. A hand swap for weapon grips may be built under the freeze if it is the best approach. |
+| [D-243](../operations.md#d-243) | 2026-12-05 | No video lane records or edits footage of broken, unfinished or visually inconsistent content that will have to be replaced. Recording of a shot starts when the content it shows is polished, by agreement with the lane that builds it. Until then video work is storyboards, music, cinematography, transitions and other parts that do not depend on unfinished content. |
 
 ## Replaced or expired on this topic
 

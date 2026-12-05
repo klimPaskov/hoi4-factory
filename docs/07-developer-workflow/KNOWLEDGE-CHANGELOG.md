@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.93, 2026-12-05, a shot is recorded once, when its content is ready
+
+- CLAUDE.md: no video lane records or edits footage of unfinished content. Each video keeps a shot list with the content, its owner and its ready signal per shot, and works on footage-free parts until then.
+- Reason and evidence: by 2026-12-05 the ZIN teaser had been cut five times on captures of an interface that then went into a full review, and a Live Tools trailer draft stood on stand-in footage. The maintainer asked that recording start only when the content is polished.
+- Authority: D-243. It widens no access, cost or scope.
+
 ## 0.2.92, 2026-12-05, finish lists and stopping conditions for every lane, and a parked list
 
 - CLAUDE.md: every lane works from a finish list with one acceptance check per item, a failed review gets two rounds at most with one method, no check reruns on unchanged input, one lane owns each problem, waiting costs no turns, and reports carry results only. The coordinator keeps a parked list, and a decision that changes a roadmap row updates the row in the same commit.

@@ -1697,6 +1697,25 @@
       "amended_by": []
     },
     {
+      "id": "D-243",
+      "ids": [
+        "D-243"
+      ],
+      "label": "D-243",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video"
+      ],
+      "rule": "No video lane records or edits footage of broken, unfinished or visually inconsistent content that will have to be replaced. Recording of a shot starts when the content it shows is polished, by agreement with the lane that builds it. Until then video work is storyboards, music, cinematography, transitions and other parts that do not depend on unfinished content.",
+      "entry": "operations.md#d-243",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
