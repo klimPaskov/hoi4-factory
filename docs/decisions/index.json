@@ -1639,6 +1639,45 @@
       "amended_by": []
     },
     {
+      "id": "D-240",
+      "ids": [
+        "D-240"
+      ],
+      "label": "D-240",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "quality"
+      ],
+      "rule": "Work runs at a fast pace that lasts: finished deliverables, clear acceptance checks and stopping conditions, nothing verified twice without a change, and no endless refinement. Until the critical parts are done only the critical path runs, and a parked list keeps every smaller item so it can continue cleanly later. At 90% of the weekly allowance everything stops cleanly until the reset.",
+      "entry": "operations.md#d-240",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-241",
+      "ids": [
+        "D-241"
+      ],
+      "label": "D-241",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "usage-and-pacing",
+        "releases-and-promotion"
+      ],
+      "rule": "Live Tools: the eleven items stay a hard bar for the clean campaign film, the next pre-release waits for the film, and the two side streams stay paused. Coordinator chats stay on Fable with a fresh, small context. Codex stays in Setup as it is.",
+      "entry": "operations.md#d-241",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

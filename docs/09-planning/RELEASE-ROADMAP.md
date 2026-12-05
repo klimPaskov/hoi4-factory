@@ -23,7 +23,7 @@ Not part of the gate: the AI companion trailer, HOI4 Factory, Urushi integration
 
 | # | Milestone | State | True today | What is left | Lane |
 |---|---|---|---|---|---|
-| 1 | The app's stable 1.0.0 under its new user-facing name (D-215) | open | Latest release is 0.9.8 (4 Dec): diagnostics of a failed run, the Linux Node check before any file changes, the macOS disk image fix and screen fixes. The Update and repair page is in an open pull request with two failing acceptance jobs, and the 3D install step is in another. The first-run problems met on the Mac are in a Setup issue. The 1.0.0 acceptance checklist is in a pull request. A visual tour of 16 screens found 3 critical, 9 major and 18 minor faults. The first name shortlist was declined: the maintainer wants a shorter name of two words | Name chosen by the maintainer. Acceptance criteria written and met with evidence. Linux and macOS lines verified | setup-1-0, release-readiness |
+| 1 | The app's stable 1.0.0. It keeps its name, HOI4 Mod Setup ([D-227](../decisions/operations.md#d-227)) | open | Latest release is 0.9.8 (4 Dec): diagnostics of a failed run, the Linux Node check before any file changes, the macOS disk image fix and screen fixes. The Update and repair page is in an open pull request with two failing acceptance jobs, and the 3D install step is in another. The first-run problems met on the Mac are in a Setup issue. The 1.0.0 acceptance checklist is in a pull request. A visual tour of 16 screens found 3 critical, 9 major and 18 minor faults. The first name shortlist was declined: the maintainer wants a shorter name of two words | Name chosen by the maintainer. Acceptance criteria written and met with evidence. Linux and macOS lines verified | setup-1-0, release-readiness |
 | 2 | A polished, highly automated desktop app | open | No visual tour or click audit of the running app exists yet. Known faults in 0.9.7: 3D setup skipped without a Meshy key, a missing Linux Node found only after files changed, empty diagnostics | Visual tour, defect list, click audit, fixes, screenshot regression tests | setup-1-0 |
 | 3 | The web edition at realistic parity | open | Web newcomer fixes are in a pull request. A parity pull request is open with green checks and stays unmerged until its new screens have been looked at. Firefox and WebKit have not run on it. A manual path after an assistant error is approved (D-213). No desktop against web comparison exists | Parity table, no dead controls, browser tests, a parity check in CI | setup-web-parity |
 | 4 | A complete and stable agentic modding workflow | in progress | Kit work merged on 4 Dec: burn settle, learning system, Tripo API route, planning round with autonomy levels. Kit package `package-2026-12-04` is published and pins Agent Tools 4.22.0 and hoi4-imagegen 0.4.8. A batch of 15 reviewed branches landed on main after the tag. The Atlantis walk-through on Sonnet stopped at 3 of 13 features | The Atlantis benchmark on the released package. A second batch of reviewed branches. A package tag that carries both batches | kit-atlantis, kit-learning, kit-previews, kit-compat, ecosystem-audit |
@@ -57,7 +57,7 @@ The agentic video workflow (D-203) serves these five first. Its rendering base s
 ## Dependencies between projects
 
 - The kit package pins the tool releases, and Setup installs the kit. Order of a release: tools, then the kit package, then Setup (D-40).
-- The app's new name is needed by Setup 1.0.0, the web edition, the all-in-one trailer and the public descriptions of every tool. Nothing is renamed before the maintainer chooses.
+- The app keeps its name, HOI4 Mod Setup ([D-227](../decisions/operations.md#d-227)), so no release or public text waits for a rename.
 - The weapon checks in the kit are needed by ZIN's armed units, the 3D trailer and the sample units.
 - In-game proof depends on Live Tools and on the Linux copy of the game while the Windows game is paused (D-205).
 - Harness compatibility and context measurements both need a fresh install made by Setup, so they depend on the kit package and manifest being right.
@@ -65,7 +65,7 @@ The agentic video workflow (D-203) serves these five first. Its rendering base s
 
 ## Waiting for the maintainer
 
-- The app's user-facing name: a second shortlist of two-word names is being prepared.
+- The 3D workflow trailer: his verdict on revision 2, which he has not watched yet.
 - The Mac: the macOS install checklist, the Live Tools clean campaign run, footage capture.
 - Live Tools: whether the trailer's second act is reworked around mod testing now that testing is the main mode.
 - The flagship film and the ZIN trailer: paused until the ZIN interface review is done ([D-238](../decisions/operations.md#d-238)). Then his choice of concept and music, once the concept pack has passed its reviews.
