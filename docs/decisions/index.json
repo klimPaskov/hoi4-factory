@@ -2013,6 +2013,24 @@
       "amended_by": []
     },
     {
+      "id": "D-263",
+      "ids": [
+        "D-263"
+      ],
+      "label": "D-263",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions"
+      ],
+      "rule": "Coordinators hand over to fresh sessions. Every open requirement keeps a live owner, a new plan is compared with the one it replaces, claims are checked against their records, and the maintainer's decisions are brought to him early. No new framework.",
+      "entry": "operations.md#d-263",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

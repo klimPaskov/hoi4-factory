@@ -104,6 +104,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-260](../operations.md#d-260) | 2026-12-05 | The Tripo MCP integration of D-259 is done now and goes into the tutorial stack of 6 December: the kit, Setup 1.0.0, the skills and the docs. It is researched and tested in practice in full. The coordinator registers the server for this project and the maintainer signs in himself. |
 | [D-261](../operations.md#d-261) | 2026-12-05 | The Tripo MCP route is fully built, tested and the default for public users. Setup lets the user choose the route and says the website route is cheaper. The maintainer's own models use the MCP only as far as testing and building it needs, and stay on the website route while that is cheaper and better overall. |
 | [D-262](../operations.md#d-262) | 2026-12-05 | Methods are found by trying alternatives side by side, starting with the features the outside tool itself offers. A failing method is not repeated. Armed units get such a trial of Tripo's features now. |
+| [D-263](../operations.md#d-263) | 2026-12-05 | Coordinators hand over to fresh sessions. Every open requirement keeps a live owner, a new plan is compared with the one it replaces, claims are checked against their records, and the maintainer's decisions are brought to him early. No new framework. |
 
 ## Replaced or expired on this topic
 
