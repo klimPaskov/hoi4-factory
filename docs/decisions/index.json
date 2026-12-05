@@ -1836,6 +1836,27 @@
       "amended_by": []
     },
     {
+      "id": "D-250",
+      "ids": [
+        "D-250"
+      ],
+      "label": "D-250",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video",
+        "tripo",
+        "meshy"
+      ],
+      "rule": "A trailer is made as a product launch film, not a software showcase: an opening that sets its energy at once, an edit driven by the music, smooth type, no presentation cards, and a wide range of our 3D assets with no model repeated often. The 3D workflow trailer is rebuilt to this as revision 4. Tripo is shown at work and Meshy is not named in speech. A mount is shown only with its rider. The maintainer picks the narration voice from samples before a full narration is made.",
+      "entry": "operations.md#d-250",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
