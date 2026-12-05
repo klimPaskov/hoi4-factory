@@ -1735,6 +1735,25 @@
       "amended_by": []
     },
     {
+      "id": "D-245",
+      "ids": [
+        "D-245"
+      ],
+      "label": "D-245",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "zin"
+      ],
+      "rule": "The flagship film is the concept \"The Chronicle of Aoaz\" with the ending of the concept \"Through the Window\". The music of the ZIN films is The Ace of Swords, which the maintainer had already named. The ZIN teaser must hold game footage.",
+      "entry": "operations.md#d-245",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

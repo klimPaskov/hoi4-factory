@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.95, 2026-12-05, a lane's question is checked against the lane's own notes before it reaches the maintainer
+
+- CLAUDE.md: a question relayed from a lane is checked against the decisions and against that lane's RESUME and state files, a pick the maintainer gives a lane is recorded as a decision that day, and a recommendation that leaves the product out of its own video goes back to the lane.
+- Reason and evidence: on 2026-12-05 the coordinator asked the maintainer to choose film music that he had named earlier, because the answer stood only in the video lane's notes, and passed on a recommendation to keep a game mod's teaser free of game footage.
+- Authority: D-245 and D-90. It widens no access, cost or scope.
+
 ## 0.2.94, 2026-12-05, trailers choose what to show instead of waiting
 
 - CLAUDE.md: unfinished content does not make a trailer wait when a creative route exists. Trailers may use the best angles, polished sections, successful moments and staged or conceptual sequences. Staging stays out of evidence, and the public documentation states the limits.
