@@ -47,6 +47,7 @@ Decisions governing the ZIN mod. These are the rules in force on this topic acro
 | [D-236](../operations.md#d-236) | 2026-12-05 | Work continues on a second account, with the weekly usage at zero again. It does not restart at full pace: the coordinator first cleans up stale files, finished worktrees and finished chats and makes every lane, the ZIN lead included, ready to continue, then stops. ZIN's asset production alone continues at full speed. The other lanes restart on the maintainer's word. |
 | [D-238](../operations.md#d-238) | 2026-12-05 | ZIN is filmed and demonstrated only after its interface and content pass a systematic review. The ZIN teaser and the flagship film are paused until then. The review goes window by window, each fix has a before and an after picture rendered offline with HOI4 Agent Tools, and one browsable review collects them. |
 | [D-245](../operations.md#d-245) | 2026-12-05 | The flagship film is the concept "The Chronicle of Aoaz" with the ending of the concept "Through the Window". The music of the ZIN films is The Ace of Swords, which the maintainer had already named. The ZIN teaser must hold game footage. |
+| [D-246](../operations.md#d-246) | 2026-12-05 | ZIN is never run on the Mac, and the Live Tools videos do not need it. This withdraws D-232. |
 
 ## Replaced or expired on this topic
 

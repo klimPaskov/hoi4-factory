@@ -52,6 +52,7 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-242](../operations.md#d-242) | 2026-12-05 | The 3D workflow does not have to be complete before its trailer is final. The trailer must look clean, and it may promise a little more than the workflow does today so that it stays true as the workflow grows. A hand swap for weapon grips may be built under the freeze if it is the best approach. |
 | [D-243](../operations.md#d-243) | 2026-12-05 | No video lane records or edits footage of broken, unfinished or visually inconsistent content that will have to be replaced. Recording of a shot starts when the content it shows is polished, by agreement with the lane that builds it. Until then video work is storyboards, music, cinematography, transitions and other parts that do not depend on unfinished content. |
 | [D-244](../operations.md#d-244) | 2026-12-05 | Trailers are made creatively and selectively and do not wait for everything to be perfect. They show the idealized experience and future potential of the ecosystem: the best angles, the polished parts, the successful moments, and staged or conceptual sequences of intended behaviour where needed. Engineering evidence is never staged. |
+| [D-246](../operations.md#d-246) | 2026-12-05 | ZIN is never run on the Mac, and the Live Tools videos do not need it. This withdraws D-232. |
 
 ## Replaced or expired on this topic
 

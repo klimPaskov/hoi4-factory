@@ -1754,6 +1754,27 @@
       "amended_by": []
     },
     {
+      "id": "D-246",
+      "ids": [
+        "D-246"
+      ],
+      "label": "D-246",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video",
+        "machines",
+        "zin"
+      ],
+      "rule": "ZIN is never run on the Mac, and the Live Tools videos do not need it. This withdraws D-232.",
+      "entry": "operations.md#d-246",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

@@ -91,6 +91,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-243](../operations.md#d-243) | 2026-12-05 | No video lane records or edits footage of broken, unfinished or visually inconsistent content that will have to be replaced. Recording of a shot starts when the content it shows is polished, by agreement with the lane that builds it. Until then video work is storyboards, music, cinematography, transitions and other parts that do not depend on unfinished content. |
 | [D-244](../operations.md#d-244) | 2026-12-05 | Trailers are made creatively and selectively and do not wait for everything to be perfect. They show the idealized experience and future potential of the ecosystem: the best angles, the polished parts, the successful moments, and staged or conceptual sequences of intended behaviour where needed. Engineering evidence is never staged. |
 | [D-245](../operations.md#d-245) | 2026-12-05 | The flagship film is the concept "The Chronicle of Aoaz" with the ending of the concept "Through the Window". The music of the ZIN films is The Ace of Swords, which the maintainer had already named. The ZIN teaser must hold game footage. |
+| [D-246](../operations.md#d-246) | 2026-12-05 | ZIN is never run on the Mac, and the Live Tools videos do not need it. This withdraws D-232. |
 
 ## Replaced or expired on this topic
 

@@ -50,6 +50,7 @@ Windows, Mac and WSL rules. These are the rules in force on this topic across ev
 | [D-228](../operations.md#d-228) | 2026-12-04 | On the Mac, agents may start the game at any time. When something on the Mac needs the maintainer's own action, the game is closed first so that he can do it. This replaces the rule that the game is never started on the Mac. The Mac Live Tools coordinator names the session that runs it, one instance at a time. |
 | [D-230](../operations.md#d-230) | 2026-12-04 | The Mac coordinator may run HOI4 Mod Setup's public install on the Mac, which adds the HOI4 tools and skills to the Claude configuration there, so a real agent session can be recorded for the all-in-one trailer. The recording shows the Claude desktop app. |
 | [D-232](../operations.md#d-232) | 2026-12-04 | ZIN may be copied to the Mac and started there with HOI4 Live Tools, so the flagship trailer's beat of live testing in the game is captured where Live Tools is fully supported. |
+| [D-246](../operations.md#d-246) | 2026-12-05 | ZIN is never run on the Mac, and the Live Tools videos do not need it. This withdraws D-232. |
 
 ## Replaced or expired on this topic
 
