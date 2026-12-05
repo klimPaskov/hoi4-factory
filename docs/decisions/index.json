@@ -1602,6 +1602,25 @@
       "amended_by": []
     },
     {
+      "id": "D-238",
+      "ids": [
+        "D-238"
+      ],
+      "label": "D-238",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "zin"
+      ],
+      "rule": "ZIN is filmed and demonstrated only after its interface and content pass a systematic review. The ZIN teaser and the flagship film are paused until then. The review goes window by window, each fix has a before and an after picture rendered offline with HOI4 Agent Tools, and one browsable review collects them.",
+      "entry": "operations.md#d-238",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

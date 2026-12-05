@@ -83,6 +83,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-235](../operations.md#d-235) | 2026-12-04 | With weekly usage at 92% on the last working day before the subscription ends (D-209), the remaining usage goes to the videos and the releases only, and those lanes work until the limit or the end of the subscription stops them. Every other lane pauses with its work pushed and an exact RESUME. |
 | [D-236](../operations.md#d-236) | 2026-12-05 | Work continues on a second account, with the weekly usage at zero again. It does not restart at full pace: the coordinator first cleans up stale files, finished worktrees and finished chats and makes every lane, the ZIN lead included, ready to continue, then stops. ZIN's asset production alone continues at full speed. The other lanes restart on the maintainer's word. |
 | [D-237](../operations.md#d-237) | 2026-12-05 | The maintainer no longer uses Codex. Agents may delete what they need to in his Codex folder to free disk space, which lifts the part of D-208 that kept every lane away from his Codex data. D-234 stays: no Codex run uses the ChatGPT sign-in. |
+| [D-238](../operations.md#d-238) | 2026-12-05 | ZIN is filmed and demonstrated only after its interface and content pass a systematic review. The ZIN teaser and the flagship film are paused until then. The review goes window by window, each fix has a before and an after picture rendered offline with HOI4 Agent Tools, and one browsable review collects them. |
 
 ## Replaced or expired on this topic
 

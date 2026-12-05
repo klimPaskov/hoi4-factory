@@ -35,7 +35,7 @@ Generated. A decision may appear under several topics.
 |---|---|
 | [Approvals and autonomy](topics/approvals.md) | D-18, D-23, D-112, D-113, D-142, E1, W5-1 |
 | [Game launches](topics/game-launches.md) | D-16, D-17, D-18, D-23, D-29, D-30, D-33, D-113, D-151, D-157, D-159, D-165, D-168, D-169 and 2 more |
-| [Sessions and coordination](topics/sessions.md) | A3, D-31, D-32, D-34, D-35, D-42, D-48, D-53, D-54, D-82, D-88, D-90, D-92, D-95 and 59 more |
+| [Sessions and coordination](topics/sessions.md) | A3, D-31, D-32, D-34, D-35, D-42, D-48, D-53, D-54, D-82, D-88, D-90, D-92, D-95 and 60 more |
 | [Usage and pacing](topics/usage-and-pacing.md) | D-11, D-12b, D-12c, D-36, D-40, D-46, D-53, D-78, D-82, D-91, D-95, D-125, D-131, D-139 and 20 more |
 | [Heavy jobs and machine load](topics/heavy-jobs.md) | D-34, D-53, D-75, D-96, D-113, D-145, D-148, D-150, D-153, D-156, D-175, D-223 |
 | [Releases and promotion](topics/releases-and-promotion.md) | D-30, D-31, D-36, D-40, D-41, D-43, D-49, D-54, D-55, D-56, D-62, D-68, D-71, D-79 and 27 more |
@@ -46,7 +46,7 @@ Generated. A decision may appear under several topics.
 | [Tripo](topics/tripo.md) | 3D-10, 3D-12, 3D-15, D-36, D-46, D-55, D-56, D-57, D-58, D-59, D-60, D-62, D-65, D-67 and 25 more |
 | [Meshy](topics/meshy.md) | 3D-1, 3D-2, 3D-10, 3D-12, D-21, D-55, D-172, D-188, D-189, D-196, W5-1 |
 | [3D route and production](topics/3d-route.md) | 3D-1, 3D-2, 3D-3, 3D-4, 3D-5, 3D-6, 3D-10, 3D-11, 3D-12, 3D-13, 3D-14, 3D-15, D-29, D-36 and 84 more |
-| [ZIN](topics/zin.md) | 3D-1, 3D-2, 3D-6, 3D-10, D-29, D-30, D-36, D-55, D-56, D-60, D-62, D-74, D-75, D-104 and 19 more |
+| [ZIN](topics/zin.md) | 3D-1, 3D-2, 3D-6, 3D-10, D-29, D-30, D-36, D-55, D-56, D-60, D-62, D-74, D-75, D-104 and 20 more |
 | [Chaos Redux](topics/chaos-redux.md) | 3D-1, 3D-3, 3D-5, 3D-15, D3, D-56, D-65, D-76, D-84, D-89, D-94, D-206, M-6, P7 and 4 more |
 | [HOI4 Factory product](topics/factory-product.md) | A1, A2, A3, A4, A1-2, ADR-001, ADR-003, ADR-004, ADR-005, ADR-006, ADR-007, ADR-008, ADR-009, ADR-010 and 66 more |
 | [HOI4 Agent Tools](topics/agent-tools.md) | C1, C2, D-07, D-10, D-36, D-40, D-41, D-68, D-71, D-79, D-80, D-98, D-102, D-131 and 32 more |
