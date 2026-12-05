@@ -1817,6 +1817,25 @@
       "amended_by": []
     },
     {
+      "id": "D-249",
+      "ids": [
+        "D-249"
+      ],
+      "label": "D-249",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "zin"
+      ],
+      "rule": "Captures of 3D unit models in ZIN are allowed now: a model that is fine and loads in ZIN may be filmed there. The wait of D-248 covers ZIN's interface and the rest of the game, not its 3D units.",
+      "entry": "operations.md#d-249",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

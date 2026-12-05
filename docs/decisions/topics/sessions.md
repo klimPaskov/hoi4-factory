@@ -94,6 +94,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-246](../operations.md#d-246) | 2026-12-05 | ZIN is never run on the Mac, and the Live Tools videos do not need it. This withdraws D-232. |
 | [D-247](../operations.md#d-247) | 2026-12-05 | Priorities for 5 and 6 December: the 3D workflow trailer and the Live Tools videos are finished on the 5th, and ideally ZIN, the ZIN trailer and the all-in-one film as well. By the 6th the ecosystem is ready for the tutorial to be filmed, with Setup 1.0.0 after a full audit run in containers. ZIN is made ready for release, and its videos say it is available on the Steam Workshop. The Gemini key may be used for narration voices. Sharp Search may be installed for Claude Code. |
 | [D-248](../operations.md#d-248) | 2026-12-05 | No real ZIN game footage goes into a trailer until the maintainer has checked ZIN in the game. The order is: a Windows-ready build for his own test, his list of what to fix and improve, the fixes, then the full playtest and live-stream-ready version. Only that version is captured for the videos. |
+| [D-249](../operations.md#d-249) | 2026-12-05 | Captures of 3D unit models in ZIN are allowed now: a model that is fine and loads in ZIN may be filmed there. The wait of D-248 covers ZIN's interface and the rest of the game, not its 3D units. |
 
 ## Replaced or expired on this topic
 
