@@ -1716,6 +1716,25 @@
       "amended_by": []
     },
     {
+      "id": "D-244",
+      "ids": [
+        "D-244"
+      ],
+      "label": "D-244",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video"
+      ],
+      "rule": "Trailers are made creatively and selectively and do not wait for everything to be perfect. They show the idealized experience and future potential of the ecosystem: the best angles, the polished parts, the successful moments, and staged or conceptual sequences of intended behaviour where needed. Engineering evidence is never staged.",
+      "entry": "operations.md#d-244",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

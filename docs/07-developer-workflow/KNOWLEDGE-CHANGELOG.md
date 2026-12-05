@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.94, 2026-12-05, trailers choose what to show instead of waiting
+
+- CLAUDE.md: unfinished content does not make a trailer wait when a creative route exists. Trailers may use the best angles, polished sections, successful moments and staged or conceptual sequences. Staging stays out of evidence, and the public documentation states the limits.
+- Reason and evidence: on 2026-12-05 the maintainer saw trailer work held back by unfinished units, windows and workflows, and asked for creative, selective production of the idealized experience.
+- Authority: D-244. It concerns trailers only and widens no access or cost.
+
 ## 0.2.93, 2026-12-05, a shot is recorded once, when its content is ready
 
 - CLAUDE.md: no video lane records or edits footage of unfinished content. Each video keeps a shot list with the content, its owner and its ready signal per shot, and works on footage-free parts until then.
