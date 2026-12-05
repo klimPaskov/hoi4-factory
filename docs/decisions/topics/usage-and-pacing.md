@@ -46,6 +46,8 @@ Weekly usage, session limits, model and effort choices. These are the rules in f
 | [D-241](../operations.md#d-241) | 2026-12-05 | Live Tools: the eleven items stay a hard bar for the clean campaign film, the next pre-release waits for the film, and the two side streams stay paused. Coordinator chats stay on Fable with a fresh, small context. Codex stays in Setup as it is. |
 | [D-258](../operations.md#d-258) | 2026-12-05 | ZIN's asset generation keeps running at full pace, in the evening and overnight. The pacing of D-251 does not pause it. |
 | [D-270](../operations.md#d-270) | 2026-12-05 | HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos. Every other lane finishes the step in hand, pushes its work, writes its resume note and stops, and continues when Live Tools is finished and its videos are published. Only ZIN's asset work keeps running beside it. |
+| [D-270](../operations.md#d-270) | 2026-12-05 | HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos, and every other lane is parked until Live Tools is finished and its videos are published. Only ZIN asset work runs beside it. |
+| [D-273](../operations.md#d-273) | 2026-12-05 | Chaos Redux and Kaiserreich may be loaded together once to check the compatibility report in the game, on the isolated Linux copy, and on Windows through Live Tools when the Windows game is allowed, as long as the run uses little of the weekly usage. |
 
 ## Replaced or expired on this topic
 

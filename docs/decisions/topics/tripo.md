@@ -55,6 +55,7 @@ The Tripo 3D generation route and its referral link. These are the rules in forc
 | [D-261](../operations.md#d-261) | 2026-12-05 | The Tripo MCP route is fully built, tested and the default for public users. Setup lets the user choose the route and says the website route is cheaper. The maintainer's own models use the MCP only as far as testing and building it needs, and stay on the website route while that is cheaper and better overall. |
 | [D-262](../operations.md#d-262) | 2026-12-05 | Methods are found by trying alternatives side by side, starting with the features the outside tool itself offers. A failing method is not repeated. Armed units get such a trial of Tripo's features now. |
 | [D-265](../operations.md#d-265) | 2026-12-05 | The tutorial is filmed only when the whole roadmap gate is true, not on a fixed day. The rehearsal covers the 3D step on a clean install with the maintainer's own Tripo sign-in. The 3D workflow trailer shows Tripo on its website. |
+| [D-271](../operations.md#d-271) | 2026-12-05 | One lane on the Windows PC works on HOI4 Live Tools for Windows and Linux from the night of 5 December, beside the Mac. The Windows game may run for it until 09:00 on 6 December. One recording of the Tripo page for the 3D workflow trailer is made the same night, as the only exception to the park of D-270. |
 
 ## Replaced or expired on this topic
 

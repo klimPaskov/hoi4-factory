@@ -39,6 +39,7 @@ Quality bars, acceptance and benchmark rules. These are the rules in force on th
 | [D-234](../operations.md#d-234) | 2026-12-04 | The ChatGPT subscription is for image generation only. No Codex run, benchmark, harness test or other agent work uses that sign-in. |
 | [D-240](../operations.md#d-240) | 2026-12-05 | Work runs at a fast pace that lasts: finished deliverables, clear acceptance checks and stopping conditions, nothing verified twice without a change, and no endless refinement. Until the critical parts are done only the critical path runs, and a parked list keeps every smaller item so it can continue cleanly later. At 90% of the weekly allowance everything stops cleanly until the reset. |
 | [D-264](../operations.md#d-264) | 2026-12-05 | Setup 1.0.0: one session works the acceptance lines that had no owner overnight, and the maintainer decides in the morning, line by line, what ships as a stated limit. The macOS hand check runs with his own two security clicks and a session on the Mac for the other steps. |
+| [D-272](../operations.md#d-272) | 2026-12-05 | HOI4 Mod Setup 1.0.0 is cut only after both faults of the acceptance run are fixed: the conflict screen a returning Codex user meets on an untouched project, and the three modified files right after a new mod's first commit. |
 
 ## Replaced or expired on this topic
 

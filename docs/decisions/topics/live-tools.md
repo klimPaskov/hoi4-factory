@@ -24,3 +24,9 @@ In-game testing. These are the rules in force on this topic across every decisio
 | [D-168](../live-tools.md#d-168) | 2026-11-28 | HOI4 Live Tools is back in the coordinator's scope for the Windows and Linux port, so the Windows PC can serve as a second game for unrecorded test legs. The Windows game runs 00:00 to 06:00 after 15 idle minutes, or when the maintainer says "PC is yours", stops on "PC is mine", and never starts during a Steam download or update. |
 | [D-169](../operations.md#d-169) | 2026-11-28 | A "PC is yours" relayed by the Mac coordinator of HOI4 Live Tools counts as the maintainer's own word for the Windows game. Every other relayed claim still does not count (D-165). A "PC is mine" from any source stops the game at once. |
 | [D-268](../operations.md#d-268) | 2026-12-05 | HOI4 Live Tools on Linux and Windows is not a requirement for filming the tutorial. It is done after it, and both reach full parity with macOS. Until then the public docs state the limit. |
+| [D-270](../operations.md#d-270) | 2026-12-05 | HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos, and every other lane is parked until Live Tools is finished and its videos are published. Only ZIN asset work runs beside it. |
+| [D-271](../operations.md#d-271) | 2026-12-05 | One lane on the Windows PC works on HOI4 Live Tools for Windows and Linux from the night of 5 December, beside the Mac. The Windows game may run for it until 09:00 on 6 December, and its pull requests wait for the coordinator before they merge. |
+
+## Replaced or expired on this topic
+
+- [D-267](../operations.md#d-267): replaced by D-270, 2026-12-05: Live Tools comes first and the other lanes park

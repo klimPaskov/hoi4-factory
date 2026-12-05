@@ -55,6 +55,9 @@ Windows, Mac and WSL rules. These are the rules in force on this topic across ev
 | [D-264](../operations.md#d-264) | 2026-12-05 | Setup 1.0.0: one session works the acceptance lines that had no owner overnight, and the maintainer decides in the morning, line by line, what ships as a stated limit. The macOS hand check runs with his own two security clicks and a session on the Mac for the other steps. |
 | [D-268](../operations.md#d-268) | 2026-12-05 | HOI4 Live Tools on Linux and Windows is not a requirement for filming the tutorial. It is done after it, and both reach full parity with macOS. Until then the public docs state the limit. |
 | [D-268](../operations.md#d-268) | 2026-12-05 | HOI4 Live Tools on Linux and Windows is not a requirement for filming the tutorial. It is done after it, and both reach full parity with macOS. Until then the public docs state the limit. |
+| [D-271](../operations.md#d-271) | 2026-12-05 | One lane on the Windows PC works on HOI4 Live Tools for Windows and Linux from the night of 5 December, beside the Mac. The Windows game may run for it until 09:00 on 6 December. One recording of the Tripo page for the 3D workflow trailer is made the same night, as the only exception to the park of D-270. |
+| [D-271](../operations.md#d-271) | 2026-12-05 | One lane on the Windows PC works on HOI4 Live Tools for Windows and Linux from the night of 5 December, beside the Mac. The Windows game may run for it until 09:00 on 6 December, and its pull requests wait for the coordinator before they merge. |
+| [D-273](../operations.md#d-273) | 2026-12-05 | Chaos Redux and Kaiserreich may be loaded together once to check the compatibility report in the game, on the isolated Linux copy, and on Windows through Live Tools when the Windows game is allowed, as long as the run uses little of the weekly usage. |
 
 ## Replaced or expired on this topic
 

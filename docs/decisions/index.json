@@ -2150,6 +2150,106 @@
       "amended_by": []
     },
     {
+      "id": "D-271",
+      "ids": [
+        "D-271"
+      ],
+      "label": "D-271",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "game-launches",
+        "sessions",
+        "trailers-and-video",
+        "machines",
+        "tripo"
+      ],
+      "rule": "One lane on the Windows PC works on HOI4 Live Tools for Windows and Linux from the night of 5 December, beside the Mac. The Windows game may run for it until 09:00 on 6 December. One recording of the Tripo page for the 3D workflow trailer is made the same night, as the only exception to the park of D-270.",
+      "entry": "operations.md#d-271",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-272",
+      "ids": [
+        "D-272"
+      ],
+      "label": "D-272",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "quality"
+      ],
+      "rule": "HOI4 Mod Setup 1.0.0 is cut only after both faults of the acceptance run are fixed: the conflict screen a returning Codex user meets on an untouched project, and the three modified files right after a new mod's first commit.",
+      "entry": "operations.md#d-272",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-273",
+      "ids": [
+        "D-273"
+      ],
+      "label": "D-273",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "game-launches",
+        "sessions",
+        "usage-and-pacing",
+        "machines",
+        "chaos-redux"
+      ],
+      "rule": "Chaos Redux and Kaiserreich may be loaded together once to check the compatibility report in the game, on the isolated Linux copy, and on Windows through Live Tools when the Windows game is allowed, as long as the run uses little of the weekly usage.",
+      "entry": "operations.md#d-273",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-274",
+      "ids": [
+        "D-274"
+      ],
+      "label": "D-274",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "zin"
+      ],
+      "rule": "The mounted knight of the 3D work is ZIN's light cavalry lancer.",
+      "entry": "operations.md#d-274",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-275",
+      "ids": [
+        "D-275"
+      ],
+      "label": "D-275",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions"
+      ],
+      "rule": "The public docs list no limits for the harness table and the learning feature and present them as working. A user with a problem is sent to the Discord server, and HOI4 Mod Setup shows a link to it at the bottom of the window at all times.",
+      "entry": "operations.md#d-275",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
@@ -6079,6 +6179,51 @@
       ],
       "rule": "HOI4 Live Tools on Linux and Windows is not a requirement for filming the tutorial. It is done after it, and both reach full parity with macOS. Until then the public docs state the limit.",
       "entry": "operations.md#d-268",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-270",
+      "ids": [
+        "D-270"
+      ],
+      "label": "D-270",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "usage-and-pacing",
+        "trailers-and-video",
+        "zin",
+        "live-tools"
+      ],
+      "rule": "HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos, and every other lane is parked until Live Tools is finished and its videos are published. Only ZIN asset work runs beside it.",
+      "entry": "operations.md#d-270",
+      "replaces": [
+        "D-267"
+      ],
+      "amended_by": []
+    },
+    {
+      "id": "D-271",
+      "ids": [
+        "D-271"
+      ],
+      "label": "D-271",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "game-launches",
+        "sessions",
+        "issues-and-github",
+        "machines",
+        "live-tools"
+      ],
+      "rule": "One lane on the Windows PC works on HOI4 Live Tools for Windows and Linux from the night of 5 December, beside the Mac. The Windows game may run for it until 09:00 on 6 December, and its pull requests wait for the coordinator before they merge.",
+      "entry": "operations.md#d-271",
       "replaces": [],
       "amended_by": []
     },
