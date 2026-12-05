@@ -1975,6 +1975,25 @@
       "amended_by": []
     },
     {
+      "id": "D-261",
+      "ids": [
+        "D-261"
+      ],
+      "label": "D-261",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "tripo"
+      ],
+      "rule": "The Tripo MCP route is fully built, tested and the default for public users. Setup lets the user choose the route and says the website route is cheaper. The maintainer's own models use the MCP only as far as testing and building it needs, and stay on the website route while that is cheaper and better overall.",
+      "entry": "operations.md#d-261",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

@@ -102,6 +102,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-258](../operations.md#d-258) | 2026-12-05 | ZIN's asset generation keeps running at full pace, in the evening and overnight. The pacing of D-251 does not pause it. |
 | [D-259](../operations.md#d-259) | 2026-12-05 | Tripo's own MCP server becomes the primary way the 3D workflow reaches Tripo. Browser automation stays only as the fallback for what the MCP cannot do. Tools, skills, install steps and docs follow, set up through HOI4 Mod Setup. |
 | [D-260](../operations.md#d-260) | 2026-12-05 | The Tripo MCP integration of D-259 is done now and goes into the tutorial stack of 6 December: the kit, Setup 1.0.0, the skills and the docs. It is researched and tested in practice in full. The coordinator registers the server for this project and the maintainer signs in himself. |
+| [D-261](../operations.md#d-261) | 2026-12-05 | The Tripo MCP route is fully built, tested and the default for public users. Setup lets the user choose the route and says the website route is cheaper. The maintainer's own models use the MCP only as far as testing and building it needs, and stay on the website route while that is cheaper and better overall. |
 
 ## Replaced or expired on this topic
 

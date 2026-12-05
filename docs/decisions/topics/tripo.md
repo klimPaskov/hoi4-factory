@@ -52,6 +52,7 @@ The Tripo 3D generation route and its referral link. These are the rules in forc
 | [D-254](../operations.md#d-254) | 2026-12-05 | The models of every kind the maintainer asked for are made now, through the kit's own 3D workflow and Tripo: artillery, a tank, a ship, a plane, a building, a prop, and the three lost models again. Finished models are kept in a library that no cleanup deletes. |
 | [D-259](../operations.md#d-259) | 2026-12-05 | Tripo's own MCP server becomes the primary way the 3D workflow reaches Tripo. Browser automation stays only as the fallback for what the MCP cannot do. Tools, skills, install steps and docs follow, set up through HOI4 Mod Setup. |
 | [D-260](../operations.md#d-260) | 2026-12-05 | The Tripo MCP integration of D-259 is done now and goes into the tutorial stack of 6 December: the kit, Setup 1.0.0, the skills and the docs. It is researched and tested in practice in full. The coordinator registers the server for this project and the maintainer signs in himself. |
+| [D-261](../operations.md#d-261) | 2026-12-05 | The Tripo MCP route is fully built, tested and the default for public users. Setup lets the user choose the route and says the website route is cheaper. The maintainer's own models use the MCP only as far as testing and building it needs, and stay on the website route while that is cheaper and better overall. |
 
 ## Replaced or expired on this topic
 
