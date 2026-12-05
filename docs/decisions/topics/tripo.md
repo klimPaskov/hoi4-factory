@@ -54,6 +54,7 @@ The Tripo 3D generation route and its referral link. These are the rules in forc
 | [D-260](../operations.md#d-260) | 2026-12-05 | The Tripo MCP integration of D-259 is done now and goes into the tutorial stack of 6 December: the kit, Setup 1.0.0, the skills and the docs. It is researched and tested in practice in full. The coordinator registers the server for this project and the maintainer signs in himself. |
 | [D-261](../operations.md#d-261) | 2026-12-05 | The Tripo MCP route is fully built, tested and the default for public users. Setup lets the user choose the route and says the website route is cheaper. The maintainer's own models use the MCP only as far as testing and building it needs, and stay on the website route while that is cheaper and better overall. |
 | [D-262](../operations.md#d-262) | 2026-12-05 | Methods are found by trying alternatives side by side, starting with the features the outside tool itself offers. A failing method is not repeated. Armed units get such a trial of Tripo's features now. |
+| [D-265](../operations.md#d-265) | 2026-12-05 | The tutorial is filmed only when the whole roadmap gate is true, not on a fixed day. The rehearsal covers the 3D step on a clean install with the maintainer's own Tripo sign-in. The 3D workflow trailer shows Tripo on its website. |
 
 ## Replaced or expired on this topic
 

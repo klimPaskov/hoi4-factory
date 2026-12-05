@@ -2051,6 +2051,44 @@
       "amended_by": []
     },
     {
+      "id": "D-265",
+      "ids": [
+        "D-265"
+      ],
+      "label": "D-265",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video",
+        "tripo"
+      ],
+      "rule": "The tutorial is filmed only when the whole roadmap gate is true, not on a fixed day. The rehearsal covers the 3D step on a clean install with the maintainer's own Tripo sign-in. The 3D workflow trailer shows Tripo on its website.",
+      "entry": "operations.md#d-265",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-266",
+      "ids": [
+        "D-266"
+      ],
+      "label": "D-266",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions"
+      ],
+      "rule": "The Atlantis example shows map modding: the agent takes a map picture of the island from an open source and builds it as new land in the game's map. The Agent Tools fault that refuses a new landmass on the base map is fixed at once.",
+      "entry": "operations.md#d-266",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

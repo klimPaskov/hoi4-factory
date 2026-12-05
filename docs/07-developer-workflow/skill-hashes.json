@@ -62,15 +62,15 @@
     {
       "name": "coordinate-sessions",
       "source": "docs/07-developer-workflow/skill-workflows/coordinate-sessions/BODY.md",
-      "body_sha256": "5b330263f5e00747c032bd1cf6d8519eb01443cb83decfcf423fc6f95fbbba73",
+      "body_sha256": "67156f22be9906e68e150dd80cd9fac42742cb6fbeffed515e5d53244ed7a1b4",
       "generated": [
         {
           "path": ".claude/skills/coordinate-sessions/SKILL.md",
-          "sha256": "4ccdf4f8fe148b25bd73382065ce508cd55bb4d69863d72bd2c5b10567bd7cd0"
+          "sha256": "780e6e96876b108e0fe6850c5915ab61e1b98de43bbac3add7cf21c5bba25126"
         },
         {
           "path": ".codex/skills/coordinate-sessions/SKILL.md",
-          "sha256": "3f3f6025d4e9446caec81900bfe14a05c2bfdab4df3a3578cc4d8ff96a31ceaa"
+          "sha256": "61ed0a86a7937604d94b8759ef13a889d3b0455c4c5c1fdb397a920f0c9f3437"
         },
         {
           "path": ".codex/skills/coordinate-sessions/agents/openai.yaml",
@@ -78,7 +78,7 @@
         },
         {
           "path": ".agents/skills/coordinate-sessions/SKILL.md",
-          "sha256": "3f3f6025d4e9446caec81900bfe14a05c2bfdab4df3a3578cc4d8ff96a31ceaa"
+          "sha256": "61ed0a86a7937604d94b8759ef13a889d3b0455c4c5c1fdb397a920f0c9f3437"
         },
         {
           "path": ".agents/skills/coordinate-sessions/agents/openai.yaml",

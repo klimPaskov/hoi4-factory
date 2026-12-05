@@ -1,6 +1,6 @@
 # Release roadmap: the public ecosystem and the tutorial gate
 
-This is the one authoritative roadmap for the public release of the agentic HOI4 modding ecosystem (D-218). The coordinator keeps it. Every lead reads it at the start of a session and reports changes to the coordinator, who updates it. Decisions live in [decisions in force](../decisions/README.md), and this file points to them instead of repeating them. Last update: 2026-12-05 12:45.
+This is the one authoritative roadmap for the public release of the agentic HOI4 modding ecosystem (D-218). The coordinator keeps it. Every lead reads it at the start of a session and reports changes to the coordinator, who updates it. Decisions live in [decisions in force](../decisions/README.md), and this file points to them instead of repeating them. Last update of the milestone rows: 2026-12-05 12:45. They are being rewritten with a live owner for every row ([D-263](../decisions/operations.md#d-263)).
 
 A row is "verified" only when a run on the public install path proves it, and the lane's record names that run. An implementation that exists is not a state. States: verified, in progress (work running, not verified), open (nobody on it yet), blocked (needs the maintainer, another machine or a release).
 
@@ -24,6 +24,8 @@ Dates set on 5 December ([D-247](../decisions/operations.md#d-247)): the 3D work
 Live Tools videos ([D-257](../decisions/operations.md#d-257)): the trailer and short finished on 5 December were not accepted. They are redone with the Claude Code desktop app and the actual ZIN mod, filmed on the Mac, after the maintainer agrees to a treatment and storyboard. None of them is finished on the 5th.
 
 Tripo MCP ([D-259](../decisions/operations.md#d-259), [D-260](../decisions/operations.md#d-260)): Tripo's own MCP server becomes the primary Tripo route of the 3D workflow. It goes into the tutorial stack of 6 December, so the kit gets a new package tag and Setup 1.0.0 gains a step that connects it. Both wait for a live test.
+
+The gate decides the filming ([D-265](../decisions/operations.md#d-265)): on the evening of 5 December the maintainer set the short list of D-247 beside this gate and chose the gate. The tutorial is filmed when every line above is true, not on a fixed day. The rehearsal includes the 3D step on a clean install with his own Tripo sign-in. The Atlantis example builds its island from an imported map picture, which needs the Agent Tools fix for a new landmass on the base map first ([D-266](../decisions/operations.md#d-266)).
 
 Setup 1.0.0 acceptance ([D-264](../decisions/operations.md#d-264)): on the evening of 5 December about fourteen lines of the 1.0.0 acceptance checklist had no owner. One session works them overnight, and the maintainer decides in the morning, line by line, what ships as a stated limit. The macOS hand check needs his own two security clicks and runs on the Mac after the stream of 6 December unless he says otherwise.
 

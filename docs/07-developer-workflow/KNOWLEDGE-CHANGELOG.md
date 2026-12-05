@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.105, 2026-12-05, who can start a session
+
+- coordinate-sessions skill: a new line says that a coordinator started by another session cannot start lanes while the maintainer works over Remote Control, so it saves the brief to a file and a session he opened starts it, and that a fresh coordinator is opened by the maintainer himself.
+- Reason and evidence: on 2026-12-05 two session starts the maintainer had asked for were refused by the app for this reason, and each waited for a session he had opened.
+- Authority: D-90. It widens no access, cost or scope.
+
 ## 0.2.104, 2026-12-05, an unrun phase is the maintainer's to accept
 
 - CLAUDE.md, delegation: the line on checking claims now says that a phase with no record is reported to the maintainer as not run and only he accepts showing it. D-263's text and the lesson are corrected to the records: the two operations were parked in the plan file, not absent from it, and the newer readiness list was the maintainer's own choice, so the fault was that nobody showed him what it left out.
