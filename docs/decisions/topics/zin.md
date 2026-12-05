@@ -52,6 +52,7 @@ Decisions governing the ZIN mod. These are the rules in force on this topic acro
 | [D-249](../operations.md#d-249) | 2026-12-05 | Captures of 3D unit models in ZIN are allowed now: a model that is fine and loads in ZIN may be filmed there. The wait of D-248 covers ZIN's interface and the rest of the game, not its 3D units. |
 | [D-251](../operations.md#d-251) | 2026-12-05 | The weekly allowance is paced to protect the next day. On the evening of 5 December only the maintainer's ZIN test build, the tutorial stack, the Live Tools videos and the 3D trailer's voice samples and storyboard keep running. The all-in-one film and ZIN's content makers pause, and nothing but Live Tools runs overnight. |
 | [D-257](../operations.md#d-257) | 2026-12-05 | The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn. |
+| [D-258](../operations.md#d-258) | 2026-12-05 | ZIN's asset generation keeps running at full pace, in the evening and overnight. The pacing of D-251 does not pause it. |
 
 ## Replaced or expired on this topic
 

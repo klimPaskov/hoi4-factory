@@ -1917,6 +1917,26 @@
       "amended_by": []
     },
     {
+      "id": "D-258",
+      "ids": [
+        "D-258"
+      ],
+      "label": "D-258",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "usage-and-pacing",
+        "zin"
+      ],
+      "rule": "ZIN's asset generation keeps running at full pace, in the evening and overnight. The pacing of D-251 does not pause it.",
+      "entry": "operations.md#d-258",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

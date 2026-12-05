@@ -99,6 +99,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-255](../operations.md#d-255) | 2026-12-05 | The narrator is the Gemini voice Algieba. It replaces Sadaltager for the Live Tools videos and the 3D workflow trailer. The 3D trailer's delivery is still picked from three samples. |
 | [D-256](../operations.md#d-256) | 2026-12-05 | The 3D workflow trailer is narrated by Algieba in the authoritative delivery, the second of the three samples. |
 | [D-257](../operations.md#d-257) | 2026-12-05 | The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn. |
+| [D-258](../operations.md#d-258) | 2026-12-05 | ZIN's asset generation keeps running at full pace, in the evening and overnight. The pacing of D-251 does not pause it. |
 
 ## Replaced or expired on this topic
 
