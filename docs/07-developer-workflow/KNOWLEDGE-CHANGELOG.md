@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.101, 2026-12-05, methods are found by side-by-side trials
+
+- CLAUDE.md, verification: when a result fails, list the alternatives first, the tool's own features before our own repairs, try them side by side on one subject with one sheet and fixed criteria, and keep a feature register per outside tool. Decision D-262.
+- Reason and evidence: on 2026-12-05 the armed-unit grip had failed two reviews of one repair and a second repair of the same kind was built, while the generator's own tool list, read that day for another reason, showed rig kinds, part tools and a character mesh mode that no lane had ever tried on the fault.
+- Authority: D-262 and D-90. It widens no access, cost or scope.
+
 ## 0.2.100, 2026-12-05, a planned exclusive take is announced ahead
 
 - CLAUDE.md, slot rules: the session that plans an exclusive take for a fixed hour reads the slot list 15 minutes before and asks every holder to finish or release by then. A long job that can resume gives way to a build the maintainer waits for.

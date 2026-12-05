@@ -1994,6 +1994,25 @@
       "amended_by": []
     },
     {
+      "id": "D-262",
+      "ids": [
+        "D-262"
+      ],
+      "label": "D-262",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "tripo"
+      ],
+      "rule": "Methods are found by trying alternatives side by side, starting with the features the outside tool itself offers. A failing method is not repeated. Armed units get such a trial of Tripo's features now.",
+      "entry": "operations.md#d-262",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
