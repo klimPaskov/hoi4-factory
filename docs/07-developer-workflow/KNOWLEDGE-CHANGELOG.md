@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.100, 2026-12-05, a planned exclusive take is announced ahead
+
+- CLAUDE.md, slot rules: the session that plans an exclusive take for a fixed hour reads the slot list 15 minutes before and asks every holder to finish or release by then. A long job that can resume gives way to a build the maintainer waits for.
+- Reason and evidence: on 2026-12-05 a build planned for 18:40 waited about ten minutes on a browser audit that had held a slot for two hours and on a game session, because nobody had looked at the slot list before the hour.
+- Authority: D-90 and D-113. It widens no access, cost or scope.
+
 ## 0.2.99, 2026-12-05, one knowledge map, a preferences register and a state file
 
 - New [knowledge map](KNOWLEDGE-MAP.md): one home per kind of knowledge, how to look one subject up, and who keeps it current. CLAUDE.md's reading order starts there, and a private index on each machine adds the private homes.
