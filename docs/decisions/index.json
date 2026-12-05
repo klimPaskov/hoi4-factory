@@ -1896,6 +1896,25 @@
       "amended_by": []
     },
     {
+      "id": "D-253",
+      "ids": [
+        "D-253"
+      ],
+      "label": "D-253",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video"
+      ],
+      "rule": "The 3D workflow trailer shows the whole making of a 3D model, from nothing to the unit in the game, as one dramatized run. It need not be exact in every step, but every interface in it is shown one to one.",
+      "entry": "operations.md#d-253",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
