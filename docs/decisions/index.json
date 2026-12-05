@@ -1621,6 +1621,24 @@
       "amended_by": []
     },
     {
+      "id": "D-239",
+      "ids": [
+        "D-239"
+      ],
+      "label": "D-239",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions"
+      ],
+      "rule": "The Live Tools lane runs a programme of mathematical simulation, reverse engineering, strategy discovery and meta optimisation: independently written models of the game's calculations, checked against the current game, and a simulation and optimisation tool in Live Tools, land combat and division templates first. It improves the gameplay workflow and is not a new product.",
+      "entry": "operations.md#d-239",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
