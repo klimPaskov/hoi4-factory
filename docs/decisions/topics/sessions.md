@@ -81,6 +81,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-232](../operations.md#d-232) | 2026-12-04 | ZIN may be copied to the Mac and started there with HOI4 Live Tools, so the flagship trailer's beat of live testing in the game is captured where Live Tools is fully supported. |
 | [D-234](../operations.md#d-234) | 2026-12-04 | The ChatGPT subscription is for image generation only. No Codex run, benchmark, harness test or other agent work uses that sign-in. |
 | [D-235](../operations.md#d-235) | 2026-12-04 | With weekly usage at 92% on the last working day before the subscription ends (D-209), the remaining usage goes to the videos and the releases only, and those lanes work until the limit or the end of the subscription stops them. Every other lane pauses with its work pushed and an exact RESUME. |
+| [D-236](../operations.md#d-236) | 2026-12-05 | Work continues on a second account, with the weekly usage at zero again. It does not restart at full pace: the coordinator first cleans up stale files, finished worktrees and finished chats and makes every lane, the ZIN lead included, ready to continue, then stops. ZIN's asset production alone continues at full speed. The other lanes restart on the maintainer's word. |
 
 ## Replaced or expired on this topic
 

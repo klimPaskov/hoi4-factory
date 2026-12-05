@@ -1564,6 +1564,26 @@
       "amended_by": []
     },
     {
+      "id": "D-236",
+      "ids": [
+        "D-236"
+      ],
+      "label": "D-236",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "usage-and-pacing",
+        "zin"
+      ],
+      "rule": "Work continues on a second account, with the weekly usage at zero again. It does not restart at full pace: the coordinator first cleans up stale files, finished worktrees and finished chats and makes every lane, the ZIN lead included, ready to continue, then stops. ZIN's asset production alone continues at full speed. The other lanes restart on the maintainer's word.",
+      "entry": "operations.md#d-236",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
