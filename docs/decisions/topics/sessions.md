@@ -108,6 +108,9 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-264](../operations.md#d-264) | 2026-12-05 | Setup 1.0.0: one session works the acceptance lines that had no owner overnight, and the maintainer decides in the morning, line by line, what ships as a stated limit. The macOS hand check runs with his own two security clicks and a session on the Mac for the other steps. |
 | [D-265](../operations.md#d-265) | 2026-12-05 | The tutorial is filmed only when the whole roadmap gate is true, not on a fixed day. The rehearsal covers the 3D step on a clean install with the maintainer's own Tripo sign-in. The 3D workflow trailer shows Tripo on its website. |
 | [D-266](../operations.md#d-266) | 2026-12-05 | The Atlantis example shows map modding: the agent takes a map picture of the island from an open source and builds it as new land in the game's map. The Agent Tools fault that refuses a new landmass on the base map is fixed at once. |
+| [D-267](../operations.md#d-267) | 2026-12-05 | The important lanes run at full pace: the tutorial stack, the 3D workflow trailer with its models, the Live Tools videos and ZIN made ready. The other lanes wait or keep to few turns. The stop at 90 percent of the weekly usage stays. |
+| [D-268](../operations.md#d-268) | 2026-12-05 | HOI4 Live Tools on Linux and Windows is not a requirement for filming the tutorial. It is done after it, and both reach full parity with macOS. Until then the public docs state the limit. |
+| [D-269](../operations.md#d-269) | 2026-12-05 | The private status page of D-31 is no longer kept. The maintainer reads the coordinator's messages and question batches, and the coordinators keep their state files. |
 
 ## Replaced or expired on this topic
 

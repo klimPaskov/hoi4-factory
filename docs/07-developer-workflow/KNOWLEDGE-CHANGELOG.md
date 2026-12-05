@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.106, 2026-12-05, no status page, and a scheduled check-in proposes a card
+
+- coordinate-sessions skill: the status page section is replaced by a short note that the page is no longer kept (D-269), and the check-in, handover and stop steps name the state file instead. The check-in also says that a scheduled turn cannot start a session, so it proposes a card for the maintainer to start.
+- Reason and evidence: on 2026-12-05 the page's data had not changed since 13 November and the maintainer chose to drop it. The same evening two lanes could only be started by cards, because the app starts a session only in a turn the maintainer began.
+- Authority: D-269, D-90. It widens no access, cost or scope.
+
 ## 0.2.105, 2026-12-05, who can start a session
 
 - coordinate-sessions skill: a new line says that a coordinator started by another session cannot start lanes while the maintainer works over Remote Control, so it saves the brief to a file and a session he opened starts it, and that a fresh coordinator is opened by the maintainer himself.

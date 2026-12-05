@@ -1,6 +1,6 @@
 ---
 name: coordinate-sessions
-description: "Use only when the maintainer explicitly asks a session to coordinate large work that runs as many parallel sessions across the HOI4 projects. Run one coordinator that starts, answers, resumes and archives the work sessions, keep a private status page current through an hourly check-in, and hand over to a fresh coordinator when its context grows long."
+description: "Use only when the maintainer explicitly asks a session to coordinate large work that runs as many parallel sessions across the HOI4 projects. Run one coordinator that starts, answers, resumes and archives the work sessions, keep the state file and its open list current through an hourly check-in, and hand over to a fresh coordinator when its context grows long."
 ---
 
 # Coordinate sessions
@@ -19,12 +19,9 @@ Use this workflow only when the maintainer explicitly asks a session to coordina
 - **Model and effort.** A work session never inherits the coordinator's model and effort. Pass them on every start: Sonnet at medium or high effort for most work, Opus at medium effort only for design-heavy work or a new subsystem. Never above high effort (D-53). When the app's "New session" card starts the session without them, set them right after with `set_session_model` and `set_session_effort`, and lower any session found above high at a check-in. The coordinator cannot change its own effort, so ask the maintainer to set it in the model menu if it is above high.
 - **The maintainer** answers only true blockers: sign-ins and credentials, money, access rights, in-game checks and choices that are theirs. Ask them in batches.
 
-### Status page (D-31)
+### No status page (D-269)
 
-1. Make the page once, as a private claude.ai Artifact. Run the Artifact tool's quickstart with `intent: "other"`. It points to the Dashboard type, so create the page from that type and fill it through its own store.
-2. Keep the data as one JSON snapshot, `.work/status-page/status.json`, an array of rows with `section`, `name`, `repo`, `detail` and `state`. The sections are `maintainer` (needs the maintainer), `blocker`, `session` (every running session and what it is doing), `pr` (open pull requests per repository), `release` (latest release per project) and `health` (disk, memory and the time of the last update).
-3. Upload the file as an asset of the page and point the page's dataset at the new asset URL, pinned to the dataset's last version. The page itself only renders the rows, so a refresh never touches its code.
-4. Give the maintainer the link once. Keep it in the coordinator's private notes or memory, never in a public file.
+The private status page of D-31 is no longer kept. The maintainer follows the work through the coordinator's messages and its batches of questions, and the state file with its open list is the coordinators' own record. Do not make or refresh a page unless he asks for one again.
 
 ### Hourly check-in
 
@@ -33,7 +30,7 @@ Schedule one recurring check-in in the coordinator with `CronCreate`, at an off 
 1. Checks free disk on C:, free memory and usage (`get_usage`), and reports usage. Usage does not stop new sessions: the work may use the weekly limit until it runs out (D-125, which replaced D-39's 80% line).
 2. Reads each session's state with `list_sessions` and the end of its transcript with `list_events`. It sends one short resume message to each session a crash paused, staggering heavy jobs (Blender, the game, Rust builds) so only one runs at a time. It archives sessions that reported done.
 3. Lists open pull requests and the latest release in each project repository with `gh`.
-4. Rewrites the status snapshot, uploads it and points the page at it.
+4. Skips the status page, which is no longer kept (D-269). A scheduled check-in cannot start a session, so it proposes a card for the maintainer to start, or waits for a turn he began.
 5. Appends one line to `.work/overnight-summary.md`.
 6. Refreshes `.work/coordinator-notes/STATE.md`: milestones, lanes with ids and next reports, what waits for the maintainer, blockers, the open list (every unfinished requirement with its source, a live owner and the record that will close it), the parked list and the next free decision number, under 150 lines, every hour from `date`. A new coordinator reads the [knowledge map](../../../docs/07-developer-workflow/KNOWLEDGE-MAP.md), the private `INDEX.md` and `STATE.md`, not a whole day's log.
 7. Reads the open list, the parked list and the roadmap rows, and asks of every workstream: what did the maintainer ask for that nobody owns, what is stalled or past its two rounds, what is being done twice, and what will need him within a day. It opens the record behind one claim of each lane (a log, a capture, a test output, a diff) and compares it with the report. A row whose owner no longer exists gets a new owner or a parked line in the same check-in. Whatever needs the maintainer goes to him in one batch (D-263).
@@ -53,18 +50,18 @@ Every answer, correction or standard the maintainer gives is written down before
 A coordinator's context grows with every report. When each message starts to cost too much, or the desktop app struggles, hand over:
 
 1. Write `.work/coordinator-handoff-<date>.md` with how the maintainer wants the work done, the new coordinator's first tasks, a table of every session (ID, what it is doing, what comes next), credit limits, approved game windows, items waiting on the maintainer and the file locations. List every paused lane in every project, including lanes an earlier coordinator paused under an older decision, each with its status file. When the maintainer later says to resume the work or to run at full pace, go through that whole list and the earlier handover notes, and resume each lane or say why it stays paused. A lane whose session no longer exists gets a new lead started from its status files. Before writing the note, start one fresh session that audits the workstreams and writes its findings to one file: a requirement nobody owns, a parked item whose condition has come true, unfinished items of a finished lane, a newer readiness list that narrows an older one, a claim its record does not support, and duplicate, stalled or looping work. The coordinator that made the plans does not grade them. Carry every open finding into the open list with an owner.
-2. Start the new coordinator from that note. Its starting prompt is short and kept beside the state file: the role, the files to read (CLAUDE.md, the knowledge map, the private index, the state file and the note), the first-hour list, and nothing those files already say. In its first hour it checks the note's own claims against their records and tells every lane its session ID. It reads the note and CLAUDE.md, takes over the status page, schedules its own check-in and confirms the takeover to the old coordinator, which then archives itself. Before the old coordinator archives itself, it detaches its side sessions with `detach_session`, because archiving a session also archives its finished side sessions.
+2. Start the new coordinator from that note. Its starting prompt is short and kept beside the state file: the role, the files to read (CLAUDE.md, the knowledge map, the private index, the state file and the note), the first-hour list, and nothing those files already say. In its first hour it checks the note's own claims against their records and tells every lane its session ID. It reads the note and CLAUDE.md, schedules its own check-in and confirms the takeover to the old coordinator, which then archives itself. Before the old coordinator archives itself, it detaches its side sessions with `detach_session`, because archiving a session also archives its finished side sessions.
 3. The app cannot move a running session under a new parent. Either keep those sessions reporting by message, or restart each one at its next natural stopping point. To restart, the session commits and pushes its work, writes a handover note in the coordinator's shared notes folder and reports "handover ready". The coordinator starts a replacement from that note and archives the old session. A session that has a scheduled wake-up, such as an approved game window later that night, keeps running until that work is done.
 
 ## Outputs and evidence
 
-The live status page, one log line per check-in in `.work/overnight-summary.md`, handover notes for every restart and every coordinator change, and archived sessions once their work is merged or recorded.
+The state file refreshed at every check-in, one log line per check-in in `.work/overnight-summary.md`, handover notes for every restart and every coordinator change, and archived sessions once their work is merged or recorded.
 
 ## Stop and error paths
 
-- Stop coordinating when the maintainer says so, or when no session is left running. Delete the check-in schedule, refresh the status page one last time and leave a final line in the log.
+- Stop coordinating when the maintainer says so, or when no session is left running. Delete the check-in schedule, refresh the state file one last time and leave a final line in the log.
 - After a desktop app crash, wait until it is back, then send each paused session one resume message, heavy jobs first in a staggered order.
-- When a session reports a mistake outside its task, such as an unapproved game launch or an install into another project's mod, stop that action through the session, record it on the status page and in the log, and point the session back to the owning project's rules.
-- When a decision is the maintainer's, record it as a blocker on the status page and carry on with every part that does not depend on it.
+- When a session reports a mistake outside its task, such as an unapproved game launch or an install into another project's mod, stop that action through the session, record it in the state file and in the log, and point the session back to the owning project's rules.
+- When a decision is the maintainer's, record it as a blocker in the state file and carry on with every part that does not depend on it.
 - The handover opens with a short "Standing facts" list: every date, deadline and limit in force (when the subscription or a window ends, usage limits, freezes) with its decision number. After a context summary, read that list again before you ask the maintainer anything about pace, usage or time, and before you tell a lane how long it has. A summary can drop such a fact without a trace.
 - When the maintainer asks you to pass a handover word (such as "PC is yours") to a session for him, pass it only within the standing game windows of D-33. The Windows game still waits until he has stopped using the PC, at night from 00:00, while the isolated WSL copy may run at any time on a virtual display. Say both limits in the same message, and when unsure what he hands over, ask him first.

@@ -45,6 +45,7 @@ Weekly usage, session limits, model and effort choices. These are the rules in f
 | [D-236](../operations.md#d-236) | 2026-12-05 | Work continues on a second account, with the weekly usage at zero again. It does not restart at full pace: the coordinator first cleans up stale files, finished worktrees and finished chats and makes every lane, the ZIN lead included, ready to continue, then stops. ZIN's asset production alone continues at full speed. The other lanes restart on the maintainer's word. |
 | [D-241](../operations.md#d-241) | 2026-12-05 | Live Tools: the eleven items stay a hard bar for the clean campaign film, the next pre-release waits for the film, and the two side streams stay paused. Coordinator chats stay on Fable with a fresh, small context. Codex stays in Setup as it is. |
 | [D-258](../operations.md#d-258) | 2026-12-05 | ZIN's asset generation keeps running at full pace, in the evening and overnight. The pacing of D-251 does not pause it. |
+| [D-267](../operations.md#d-267) | 2026-12-05 | The important lanes run at full pace: the tutorial stack, the 3D workflow trailer with its models, the Live Tools videos and ZIN made ready. The other lanes wait or keep to few turns. The stop at 90 percent of the weekly usage stays. |
 
 ## Replaced or expired on this topic
 

@@ -2089,6 +2089,64 @@
       "amended_by": []
     },
     {
+      "id": "D-267",
+      "ids": [
+        "D-267"
+      ],
+      "label": "D-267",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "usage-and-pacing",
+        "trailers-and-video",
+        "zin"
+      ],
+      "rule": "The important lanes run at full pace: the tutorial stack, the 3D workflow trailer with its models, the Live Tools videos and ZIN made ready. The other lanes wait or keep to few turns. The stop at 90 percent of the weekly usage stays.",
+      "entry": "operations.md#d-267",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-268",
+      "ids": [
+        "D-268"
+      ],
+      "label": "D-268",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "machines"
+      ],
+      "rule": "HOI4 Live Tools on Linux and Windows is not a requirement for filming the tutorial. It is done after it, and both reach full parity with macOS. Until then the public docs state the limit.",
+      "entry": "operations.md#d-268",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-269",
+      "ids": [
+        "D-269"
+      ],
+      "label": "D-269",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions"
+      ],
+      "rule": "The private status page of D-31 is no longer kept. The maintainer reads the coordinator's messages and question batches, and the coordinators keep their state files.",
+      "entry": "operations.md#d-269",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
@@ -5999,6 +6057,25 @@
       ],
       "rule": "A \"PC is yours\" relayed by the Mac coordinator of HOI4 Live Tools counts as the maintainer's own word for the Windows game. Every other relayed claim still does not count (D-165). A \"PC is mine\" from any source stops the game at once.",
       "entry": "operations.md#d-169",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-268",
+      "ids": [
+        "D-268"
+      ],
+      "label": "D-268",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "machines",
+        "live-tools"
+      ],
+      "rule": "HOI4 Live Tools on Linux and Windows is not a requirement for filming the tutorial. It is done after it, and both reach full parity with macOS. Until then the public docs state the limit.",
+      "entry": "operations.md#d-268",
       "replaces": [],
       "amended_by": []
     },
