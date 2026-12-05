@@ -59,10 +59,11 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-256](../operations.md#d-256) | 2026-12-05 | The 3D workflow trailer is narrated by Algieba in the authoritative delivery, the second of the three samples. |
 | [D-257](../operations.md#d-257) | 2026-12-05 | The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn. |
 | [D-265](../operations.md#d-265) | 2026-12-05 | The tutorial is filmed only when the whole roadmap gate is true, not on a fixed day. The rehearsal covers the 3D step on a clean install with the maintainer's own Tripo sign-in. The 3D workflow trailer shows Tripo on its website. |
-| [D-267](../operations.md#d-267) | 2026-12-05 | The important lanes run at full pace: the tutorial stack, the 3D workflow trailer with its models, the Live Tools videos and ZIN made ready. The other lanes wait or keep to few turns. The stop at 90 percent of the weekly usage stays. |
+| [D-270](../operations.md#d-270) | 2026-12-05 | HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos. Every other lane finishes the step in hand, pushes its work, writes its resume note and stops, and continues when Live Tools is finished and its videos are published. Only ZIN's asset work keeps running beside it. |
 
 ## Replaced or expired on this topic
 
+- [D-267](../operations.md#d-267): replaced by D-270, 2026-12-05: Live Tools comes first and the other lanes park
 - [D-246](../operations.md#d-246): replaced by D-257, 2026-12-05: ZIN runs on the Mac for the Live Tools videos
 - [D-252](../operations.md#d-252): replaced by D-255, 2026-12-05: the narrator is Algieba
 - 3D-7: replaced by 3D-14

@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.107, 2026-12-05, no window from WSL on the desktop
+
+- CLAUDE.md, Windows section: a program with a window started in WSL opens on the Windows desktop through WSLg, so Blender's interface and any other window run only on a virtual display, one instance at a time inside a slot.
+- Reason and evidence: on 2026-12-05 a video lane started two Blender interfaces in WSL to capture them, and they opened on the maintainer's desktop while he worked.
+- Authority: D-90, D-220. It widens no access, cost or scope.
+
 ## 0.2.106, 2026-12-05, no status page, and a scheduled check-in proposes a card
 
 - coordinate-sessions skill: the status page section is replaced by a short note that the page is no longer kept (D-269), and the check-in, handover and stop steps name the state file instead. The check-in also says that a scheduled turn cannot start a session, so it proposes a card for the maintainer to start.

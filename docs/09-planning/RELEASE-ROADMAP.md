@@ -19,7 +19,7 @@ The maintainer films the "From Zero to Hero" tutorial when all of this is true (
 
 Not part of the gate: the AI companion trailer, HOI4 Factory, Urushi integration, other games. HOI4 Live Tools on Linux and Windows is not part of it either ([D-268](../decisions/operations.md#d-268)): it is done after the tutorial, at full parity with macOS, and until then the public docs state the limit.
 
-Pace from the evening of 5 December ([D-267](../decisions/operations.md#d-267)): the important lanes run at full pace, which are the tutorial stack, the 3D workflow trailer with its models, the Live Tools videos and ZIN made ready. The other lanes wait or keep to few turns.
+Order from the late evening of 5 December ([D-270](../decisions/operations.md#d-270)): HOI4 Live Tools comes first, and the remaining weekly usage goes to its development and its videos. Every other lane named in the tables below is parked with its work pushed and a resume note, and continues when Live Tools is finished and its videos are published. Only ZIN's asset work runs beside it. The rows keep their owners as the lanes to restart.
 
 Dates set on 5 December ([D-247](../decisions/operations.md#d-247)): the 3D workflow trailer and the Live Tools videos are finished on the 5th, ideally with ZIN, the ZIN trailer and the all-in-one film. On the 6th the ecosystem is ready for filming: Agent Tools 4.22.1, the kit package that pins it, Setup 1.0.0 after its full audit in containers, and one rehearsal from a clean install. ZIN is made ready for release on the 5th or 6th.
 

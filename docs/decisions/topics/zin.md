@@ -53,9 +53,10 @@ Decisions governing the ZIN mod. These are the rules in force on this topic acro
 | [D-251](../operations.md#d-251) | 2026-12-05 | The weekly allowance is paced to protect the next day. On the evening of 5 December only the maintainer's ZIN test build, the tutorial stack, the Live Tools videos and the 3D trailer's voice samples and storyboard keep running. The all-in-one film and ZIN's content makers pause, and nothing but Live Tools runs overnight. |
 | [D-257](../operations.md#d-257) | 2026-12-05 | The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn. |
 | [D-258](../operations.md#d-258) | 2026-12-05 | ZIN's asset generation keeps running at full pace, in the evening and overnight. The pacing of D-251 does not pause it. |
-| [D-267](../operations.md#d-267) | 2026-12-05 | The important lanes run at full pace: the tutorial stack, the 3D workflow trailer with its models, the Live Tools videos and ZIN made ready. The other lanes wait or keep to few turns. The stop at 90 percent of the weekly usage stays. |
+| [D-270](../operations.md#d-270) | 2026-12-05 | HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos. Every other lane finishes the step in hand, pushes its work, writes its resume note and stops, and continues when Live Tools is finished and its videos are published. Only ZIN's asset work keeps running beside it. |
 
 ## Replaced or expired on this topic
 
+- [D-267](../operations.md#d-267): replaced by D-270, 2026-12-05: Live Tools comes first and the other lanes park
 - [D-246](../operations.md#d-246): replaced by D-257, 2026-12-05: ZIN runs on the Mac for the Live Tools videos
 - 3D-8: replaced by 3D-10

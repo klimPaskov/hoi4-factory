@@ -2089,27 +2089,6 @@
       "amended_by": []
     },
     {
-      "id": "D-267",
-      "ids": [
-        "D-267"
-      ],
-      "label": "D-267",
-      "file": "operations.md",
-      "group": "Sessions and coordination",
-      "since": "2026-12-05",
-      "status": "in force",
-      "topics": [
-        "sessions",
-        "usage-and-pacing",
-        "trailers-and-video",
-        "zin"
-      ],
-      "rule": "The important lanes run at full pace: the tutorial stack, the 3D workflow trailer with its models, the Live Tools videos and ZIN made ready. The other lanes wait or keep to few turns. The stop at 90 percent of the weekly usage stays.",
-      "entry": "operations.md#d-267",
-      "replaces": [],
-      "amended_by": []
-    },
-    {
       "id": "D-268",
       "ids": [
         "D-268"
@@ -2144,6 +2123,30 @@
       "rule": "The private status page of D-31 is no longer kept. The maintainer reads the coordinator's messages and question batches, and the coordinators keep their state files.",
       "entry": "operations.md#d-269",
       "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-270",
+      "ids": [
+        "D-270"
+      ],
+      "label": "D-270",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "usage-and-pacing",
+        "trailers-and-video",
+        "issues-and-github",
+        "zin"
+      ],
+      "rule": "HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos. Every other lane finishes the step in hand, pushes its work, writes its resume note and stops, and continues when Live Tools is finished and its videos are published. Only ZIN's asset work keeps running beside it.",
+      "entry": "operations.md#d-270",
+      "replaces": [
+        "D-267"
+      ],
       "amended_by": []
     },
     {
@@ -8880,6 +8883,24 @@
       "entry": "operations.md#d-33",
       "replaces": [],
       "amended_by": []
+    },
+    {
+      "id": "D-267",
+      "ids": [
+        "D-267"
+      ],
+      "label": "D-267",
+      "file": "operations.md",
+      "group": "",
+      "since": "",
+      "status": "replaced",
+      "topics": [],
+      "rule": "D-270, 2026-12-05: Live Tools comes first and the other lanes park",
+      "entry": "operations.md#d-267",
+      "replaced_by": [
+        "D-270"
+      ],
+      "partial": false
     },
     {
       "id": "D-39",

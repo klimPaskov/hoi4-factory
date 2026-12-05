@@ -28,3 +28,8 @@ Tickets, merges, pushes and repository rules. These are the rules in force on th
 | [D-139](../operations.md#d-139) | 2026-11-23 | Pace the work so weekly usage lasts until its reset: the 3D push keeps going, and most Rust packets pause. Refines D-125. |
 | [D-178](../operations.md#d-178) | 2026-11-28 | The Rust packet lanes (P7, P6b, T1 to T4) pause so 3D gets the machine's memory. They hand over cleanly and resume when 3D types have passed or memory allows. The integrator stays for light reviews and merges. The maintainer reboots the PC after the 29 November game window. |
 | [D-213](../operations.md#d-213) | 2026-12-04 | The web edition of HOI4 Mod Setup shows a manual "Fill in myself" path only after the assistant has failed, and the normal path stays assistant-only. Setup 0.9.8 and a new kit package are released on the evening of 4 Dec without a further word from the maintainer, once their pull requests are merged, the pins are updated and the fresh-install test passes on Windows and Linux. |
+| [D-270](../operations.md#d-270) | 2026-12-05 | HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos. Every other lane finishes the step in hand, pushes its work, writes its resume note and stops, and continues when Live Tools is finished and its videos are published. Only ZIN's asset work keeps running beside it. |
+
+## Replaced or expired on this topic
+
+- [D-267](../operations.md#d-267): replaced by D-270, 2026-12-05: Live Tools comes first and the other lanes park
