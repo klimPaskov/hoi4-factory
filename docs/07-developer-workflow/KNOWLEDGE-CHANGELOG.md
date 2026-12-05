@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.91, 2026-12-05, a step that did not run is not a pass, and the command line has its own sign-in
+
+- CLAUDE.md: read a check's summary line as well as its exit code, report a step that did not run as not run, and make a check that cannot run a required step fail in CI. The command-line Claude Code program keeps its own sign-in, so after an account switch in the app the maintainer signs it in again before headless runs.
+- Reason and evidence: on 2026-12-05 a lane reported a full kit Validate pass with every step at exit code 0. The log's last line said that the quality step had not run, and the kit lane then found it had not run on CI or on Windows since an earlier merge. The same day a proof run could not start, because headless calls still used the account the app had been switched away from.
+- Authority: D-90. It widens no access, cost or scope.
+
 ## 0.2.90, 2026-12-04, a coordinator's handover opens with its standing facts
 
 - `coordinate-sessions`: the handover opens with a list of every date, deadline and limit in force, and the coordinator reads it again after a context summary before any question about pace or usage.
