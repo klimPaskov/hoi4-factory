@@ -1796,6 +1796,27 @@
       "amended_by": []
     },
     {
+      "id": "D-248",
+      "ids": [
+        "D-248"
+      ],
+      "label": "D-248",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video",
+        "machines",
+        "zin"
+      ],
+      "rule": "No real ZIN game footage goes into a trailer until the maintainer has checked ZIN in the game. The order is: a Windows-ready build for his own test, his list of what to fix and improve, the fixes, then the full playtest and live-stream-ready version. Only that version is captured for the videos.",
+      "entry": "operations.md#d-248",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
