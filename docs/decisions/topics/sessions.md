@@ -105,6 +105,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-261](../operations.md#d-261) | 2026-12-05 | The Tripo MCP route is fully built, tested and the default for public users. Setup lets the user choose the route and says the website route is cheaper. The maintainer's own models use the MCP only as far as testing and building it needs, and stay on the website route while that is cheaper and better overall. |
 | [D-262](../operations.md#d-262) | 2026-12-05 | Methods are found by trying alternatives side by side, starting with the features the outside tool itself offers. A failing method is not repeated. Armed units get such a trial of Tripo's features now. |
 | [D-263](../operations.md#d-263) | 2026-12-05 | Coordinators hand over to fresh sessions. Every open requirement keeps a live owner, a new plan is compared with the one it replaces, claims are checked against their records, and the maintainer's decisions are brought to him early. No new framework. |
+| [D-264](../operations.md#d-264) | 2026-12-05 | Setup 1.0.0: one session works the acceptance lines that had no owner overnight, and the maintainer decides in the morning, line by line, what ships as a stated limit. The macOS hand check runs with his own two security clicks and a session on the Mac for the other steps. |
 
 ## Replaced or expired on this topic
 

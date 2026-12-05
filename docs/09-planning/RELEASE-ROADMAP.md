@@ -25,6 +25,8 @@ Live Tools videos ([D-257](../decisions/operations.md#d-257)): the trailer and s
 
 Tripo MCP ([D-259](../decisions/operations.md#d-259), [D-260](../decisions/operations.md#d-260)): Tripo's own MCP server becomes the primary Tripo route of the 3D workflow. It goes into the tutorial stack of 6 December, so the kit gets a new package tag and Setup 1.0.0 gains a step that connects it. Both wait for a live test.
 
+Setup 1.0.0 acceptance ([D-264](../decisions/operations.md#d-264)): on the evening of 5 December about fourteen lines of the 1.0.0 acceptance checklist had no owner. One session works them overnight, and the maintainer decides in the morning, line by line, what ships as a stated limit. The macOS hand check needs his own two security clicks and runs on the Mac after the stream of 6 December unless he says otherwise.
+
 Pacing set on the evening of 5 December ([D-251](../decisions/operations.md#d-251)): the all-in-one film is paused and not attempted on the 5th, ZIN's content makers stop at their evening cutoff except asset generation, which continues at full pace ([D-258](../decisions/operations.md#d-258)), and otherwise only Live Tools runs overnight, so that allowance remains for the maintainer's ZIN fix list, the rehearsal and his filming.
 
 ## Software and workflow milestones

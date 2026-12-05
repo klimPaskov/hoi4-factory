@@ -2031,6 +2031,26 @@
       "amended_by": []
     },
     {
+      "id": "D-264",
+      "ids": [
+        "D-264"
+      ],
+      "label": "D-264",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "machines",
+        "quality"
+      ],
+      "rule": "Setup 1.0.0: one session works the acceptance lines that had no owner overnight, and the maintainer decides in the morning, line by line, what ships as a stated limit. The macOS hand check runs with his own two security clicks and a session on the Mac for the other steps.",
+      "entry": "operations.md#d-264",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

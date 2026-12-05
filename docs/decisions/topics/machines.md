@@ -52,6 +52,7 @@ Windows, Mac and WSL rules. These are the rules in force on this topic across ev
 | [D-232](../operations.md#d-232) | 2026-12-04 | ZIN may be copied to the Mac and started there with HOI4 Live Tools, so the flagship trailer's beat of live testing in the game is captured where Live Tools is fully supported. |
 | [D-248](../operations.md#d-248) | 2026-12-05 | No real ZIN game footage goes into a trailer until the maintainer has checked ZIN in the game. The order is: a Windows-ready build for his own test, his list of what to fix and improve, the fixes, then the full playtest and live-stream-ready version. Only that version is captured for the videos. |
 | [D-257](../operations.md#d-257) | 2026-12-05 | The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn. |
+| [D-264](../operations.md#d-264) | 2026-12-05 | Setup 1.0.0: one session works the acceptance lines that had no owner overnight, and the maintainer decides in the morning, line by line, what ships as a stated limit. The macOS hand check runs with his own two security clicks and a session on the Mac for the other steps. |
 
 ## Replaced or expired on this topic
 

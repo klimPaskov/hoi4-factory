@@ -2,11 +2,17 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.104, 2026-12-05, an unrun phase is the maintainer's to accept
+
+- CLAUDE.md, delegation: the line on checking claims now says that a phase with no record is reported to the maintainer as not run and only he accepts showing it. D-263's text and the lesson are corrected to the records: the two operations were parked in the plan file, not absent from it, and the newer readiness list was the maintainer's own choice, so the fault was that nobody showed him what it left out.
+- Reason and evidence: the workstream's own requirements audit compared the first wording with its records the same evening, and the maintainer had kept a public date with the list of unplayed phases in hand, which the first wording would have forbidden.
+- Authority: D-263, D-264 and D-90. It widens no access, cost or scope.
+
 ## 0.2.103, 2026-12-05, open requirements keep an owner, claims are checked against records
 
 - CLAUDE.md, delegation: three lines for coordinators. Every open requirement has a live owner and survives a finished lane, a replaced plan and a handover. A claim is checked against its record before it is relayed, and every phase is run end to end before anything is shown or filmed. Each check-in asks what is unowned, stalled, duplicated or about to need the maintainer. Decision D-263.
 - coordinate-sessions skill: the check-in gains that step, the state file gains the open list, and a handover starts with a fresh-session audit and a short starting prompt.
-- Reason and evidence: on 2026-12-05 a campaign plan prepared for a public demonstration lacked two operations an earlier instruction required, and the release roadmap of the same day named, as owners of open rows, lanes that had finished days before.
+- Reason and evidence: on 2026-12-05 a campaign plan prepared for a public demonstration held two operations an earlier instruction required only as parked entries outside its active part, and the release roadmap of the same day named, as owners of open rows, lanes that had finished days before.
 - Authority: D-263 and D-90. It widens no access, cost or scope.
 
 ## 0.2.102, 2026-12-05, Tripo has two routes
