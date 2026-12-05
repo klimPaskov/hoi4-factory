@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.102, 2026-12-05, Tripo has two routes
+
+- CLAUDE.md, external services: a new line on the two Tripo routes. The MCP is the public default, the website stays the route of the maintainer's own models under free-first, a unit keeps one route to its export, and every MCP call that spends credits is approved and logged like a website press. Decisions D-259 and D-261.
+- Reason and evidence: the live test of 2026-12-05 ran an animated orc, a static fort, a Smart Mesh model and an imported elephant through the MCP. By reference price the animated unit cost more than on the website, because presets are charged, the static model cost the same, and a Smart Mesh call gave one model where a website press gives four. The MCP runs needed no browser turn and no page reading.
+- Authority: D-259, D-261 and D-90. It widens no access, cost or scope: MCP spending stays under the approval rule of D-186.
+
 ## 0.2.101, 2026-12-05, methods are found by side-by-side trials
 
 - CLAUDE.md, verification: when a result fails, list the alternatives first, the tool's own features before our own repairs, try them side by side on one subject with one sheet and fixed criteria, and keep a feature register per outside tool. Decision D-262.
