@@ -82,6 +82,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-234](../operations.md#d-234) | 2026-12-04 | The ChatGPT subscription is for image generation only. No Codex run, benchmark, harness test or other agent work uses that sign-in. |
 | [D-235](../operations.md#d-235) | 2026-12-04 | With weekly usage at 92% on the last working day before the subscription ends (D-209), the remaining usage goes to the videos and the releases only, and those lanes work until the limit or the end of the subscription stops them. Every other lane pauses with its work pushed and an exact RESUME. |
 | [D-236](../operations.md#d-236) | 2026-12-05 | Work continues on a second account, with the weekly usage at zero again. It does not restart at full pace: the coordinator first cleans up stale files, finished worktrees and finished chats and makes every lane, the ZIN lead included, ready to continue, then stops. ZIN's asset production alone continues at full speed. The other lanes restart on the maintainer's word. |
+| [D-237](../operations.md#d-237) | 2026-12-05 | The maintainer no longer uses Codex. Agents may delete what they need to in his Codex folder to free disk space, which lifts the part of D-208 that kept every lane away from his Codex data. D-234 stays: no Codex run uses the ChatGPT sign-in. |
 
 ## Replaced or expired on this topic
 

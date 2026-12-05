@@ -1584,6 +1584,24 @@
       "amended_by": []
     },
     {
+      "id": "D-237",
+      "ids": [
+        "D-237"
+      ],
+      "label": "D-237",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions"
+      ],
+      "rule": "The maintainer no longer uses Codex. Agents may delete what they need to in his Codex folder to free disk space, which lifts the part of D-208 that kept every lane away from his Codex data. D-234 stays: no Codex run uses the ChatGPT sign-in.",
+      "entry": "operations.md#d-237",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
