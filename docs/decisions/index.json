@@ -1857,6 +1857,26 @@
       "amended_by": []
     },
     {
+      "id": "D-251",
+      "ids": [
+        "D-251"
+      ],
+      "label": "D-251",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video",
+        "zin"
+      ],
+      "rule": "The weekly allowance is paced to protect the next day. On the evening of 5 December only the maintainer's ZIN test build, the tutorial stack, the Live Tools videos and the 3D trailer's voice samples and storyboard keep running. The all-in-one film and ZIN's content makers pause, and nothing but Live Tools runs overnight.",
+      "entry": "operations.md#d-251",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

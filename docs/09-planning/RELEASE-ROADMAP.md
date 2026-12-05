@@ -21,6 +21,8 @@ Not part of the gate: the AI companion trailer, HOI4 Factory, Urushi integration
 
 Dates set on 5 December ([D-247](../decisions/operations.md#d-247)): the 3D workflow trailer and the Live Tools videos are finished on the 5th, ideally with ZIN, the ZIN trailer and the all-in-one film. On the 6th the ecosystem is ready for filming: Agent Tools 4.22.1, the kit package that pins it, Setup 1.0.0 after its full audit in containers, and one rehearsal from a clean install. ZIN is made ready for release on the 5th or 6th.
 
+Pacing set on the evening of 5 December ([D-251](../decisions/operations.md#d-251)): the all-in-one film is paused and not attempted on the 5th, ZIN's content makers stop at their evening cutoff, and only Live Tools runs overnight, so that allowance remains for the maintainer's ZIN fix list, the rehearsal and his filming.
+
 ## Software and workflow milestones
 
 | # | Milestone | State | True today | What is left | Lane |
