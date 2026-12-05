@@ -48,6 +48,7 @@ Decisions governing the ZIN mod. These are the rules in force on this topic acro
 | [D-238](../operations.md#d-238) | 2026-12-05 | ZIN is filmed and demonstrated only after its interface and content pass a systematic review. The ZIN teaser and the flagship film are paused until then. The review goes window by window, each fix has a before and an after picture rendered offline with HOI4 Agent Tools, and one browsable review collects them. |
 | [D-245](../operations.md#d-245) | 2026-12-05 | The flagship film is the concept "The Chronicle of Aoaz" with the ending of the concept "Through the Window". The music of the ZIN films is The Ace of Swords, which the maintainer had already named. The ZIN teaser must hold game footage. |
 | [D-246](../operations.md#d-246) | 2026-12-05 | ZIN is never run on the Mac, and the Live Tools videos do not need it. This withdraws D-232. |
+| [D-247](../operations.md#d-247) | 2026-12-05 | Priorities for 5 and 6 December: the 3D workflow trailer and the Live Tools videos are finished on the 5th, and ideally ZIN, the ZIN trailer and the all-in-one film as well. By the 6th the ecosystem is ready for the tutorial to be filmed, with Setup 1.0.0 after a full audit run in containers. ZIN is made ready for release, and its videos say it is available on the Steam Workshop. The Gemini key may be used for narration voices. Sharp Search may be installed for Claude Code. |
 
 ## Replaced or expired on this topic
 

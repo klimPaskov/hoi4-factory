@@ -1775,6 +1775,27 @@
       "amended_by": []
     },
     {
+      "id": "D-247",
+      "ids": [
+        "D-247"
+      ],
+      "label": "D-247",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "releases-and-promotion",
+        "trailers-and-video",
+        "zin"
+      ],
+      "rule": "Priorities for 5 and 6 December: the 3D workflow trailer and the Live Tools videos are finished on the 5th, and ideally ZIN, the ZIN trailer and the all-in-one film as well. By the 6th the ecosystem is ready for the tutorial to be filmed, with Setup 1.0.0 after a full audit run in containers. ZIN is made ready for release, and its videos say it is available on the Steam Workshop. The Gemini key may be used for narration voices. Sharp Search may be installed for Claude Code.",
+      "entry": "operations.md#d-247",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

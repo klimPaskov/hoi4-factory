@@ -92,6 +92,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-244](../operations.md#d-244) | 2026-12-05 | Trailers are made creatively and selectively and do not wait for everything to be perfect. They show the idealized experience and future potential of the ecosystem: the best angles, the polished parts, the successful moments, and staged or conceptual sequences of intended behaviour where needed. Engineering evidence is never staged. |
 | [D-245](../operations.md#d-245) | 2026-12-05 | The flagship film is the concept "The Chronicle of Aoaz" with the ending of the concept "Through the Window". The music of the ZIN films is The Ace of Swords, which the maintainer had already named. The ZIN teaser must hold game footage. |
 | [D-246](../operations.md#d-246) | 2026-12-05 | ZIN is never run on the Mac, and the Live Tools videos do not need it. This withdraws D-232. |
+| [D-247](../operations.md#d-247) | 2026-12-05 | Priorities for 5 and 6 December: the 3D workflow trailer and the Live Tools videos are finished on the 5th, and ideally ZIN, the ZIN trailer and the all-in-one film as well. By the 6th the ecosystem is ready for the tutorial to be filmed, with Setup 1.0.0 after a full audit run in containers. ZIN is made ready for release, and its videos say it is available on the Steam Workshop. The Gemini key may be used for narration voices. Sharp Search may be installed for Claude Code. |
 
 ## Replaced or expired on this topic
 
