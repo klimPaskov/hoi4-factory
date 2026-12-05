@@ -1972,6 +1972,28 @@
       "amended_by": []
     },
     {
+      "id": "D-257",
+      "ids": [
+        "D-257"
+      ],
+      "label": "D-257",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-05",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video",
+        "money-keys-privacy",
+        "machines",
+        "zin"
+      ],
+      "rule": "The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn.",
+      "entry": "operations.md#d-257",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
