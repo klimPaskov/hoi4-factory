@@ -117,6 +117,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-273](../operations.md#d-273) | 2026-12-05 | Chaos Redux and Kaiserreich may be loaded together once to check the compatibility report in the game, on the isolated Linux copy, and on Windows through Live Tools when the Windows game is allowed, as long as the run uses little of the weekly usage. |
 | [D-274](../operations.md#d-274) | 2026-12-05 | The mounted knight of the 3D work is ZIN's light cavalry lancer. |
 | [D-275](../operations.md#d-275) | 2026-12-05 | The public docs list no limits for the harness table and the learning feature and present them as working. A user with a problem is sent to the Discord server, and HOI4 Mod Setup shows a link to it at the bottom of the window at all times. |
+| [D-276](../operations.md#d-276) | 2026-12-06 | Public documentation may state real limits. Trailers, videos and other promotional pieces show none. D-275 covers only its two rows and does not remove the limits other decisions state. |
 
 ## Replaced or expired on this topic
 

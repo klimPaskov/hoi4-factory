@@ -2250,6 +2250,26 @@
       "amended_by": []
     },
     {
+      "id": "D-276",
+      "ids": [
+        "D-276"
+      ],
+      "label": "D-276",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "releases-and-promotion",
+        "trailers-and-video"
+      ],
+      "rule": "Public documentation may state real limits. Trailers, videos and other promotional pieces show none. D-275 covers only its two rows and does not remove the limits other decisions state.",
+      "entry": "operations.md#d-276",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
@@ -6224,6 +6244,27 @@
       ],
       "rule": "One lane on the Windows PC works on HOI4 Live Tools for Windows and Linux from the night of 5 December, beside the Mac. The Windows game may run for it until 09:00 on 6 December, and its pull requests wait for the coordinator before they merge.",
       "entry": "operations.md#d-271",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-276",
+      "ids": [
+        "D-276"
+      ],
+      "label": "D-276",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "releases-and-promotion",
+        "trailers-and-video",
+        "machines",
+        "live-tools"
+      ],
+      "rule": "Public documentation may state real limits, such as the state of HOI4 Live Tools on Linux and Windows. Trailers, videos and other promotional pieces show none.",
+      "entry": "operations.md#d-276",
       "replaces": [],
       "amended_by": []
     },
