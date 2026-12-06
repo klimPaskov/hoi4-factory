@@ -67,13 +67,14 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-277](../operations.md#d-277) | 2026-12-06 | After the stream of 6 December the 3D models, the agentic 3D workflow and its publish-ready trailer come first. Work goes on until the weekly usage reaches about 99%. Setup 1.0.0 comes second on the PC in the next cycle, and the sessions of that cycle are started and initialized before the allowance ends. On the PC this ends the park of D-270, and HOI4 Live Tools stays with the Mac. |
 | [D-285](../operations.md#d-285) | 2026-12-06 | The stop at 99% of D-283 is lifted for the end of this week: work on the 3D trailer goes on until the allowance runs out. Every lane keeps its state on disk step by step, because the cut comes without warning. The rest of D-283 holds. |
 | [D-286](../3d.md#d-286) | 2026-12-06 | The 3D workflow trailer shows every model the project has made, ZIN models and imperfect ones included, each in the animation or static pose and at the distance that looks good. Only a model regarded as completely unacceptable stays out. |
-| [D-287](../3d.md#d-287) | 2026-12-06 | The workflow section of the 3D trailer runs about 25 seconds and keeps all six steps, as fast large close-ups cut together with 3D shots. |
+| [D-288](../3d.md#d-288) | 2026-12-06 | The workflow section of the 3D trailer is not shortened and may run longer if needed. All six steps stay. |
 
 ## Replaced or expired on this topic
 
 - [D-267](../operations.md#d-267): replaced by D-270, 2026-12-05: Live Tools comes first and the other lanes park
 - [D-246](../operations.md#d-246): replaced by D-257, 2026-12-05: ZIN runs on the Mac for the Live Tools videos
 - [D-252](../operations.md#d-252): replaced by D-255, 2026-12-05: the narrator is Algieba
+- [D-287](../3d.md#d-287): replaced by D-288
 - 3D-7: replaced by 3D-14
 - [D-207](../3d.md#d-207): replaced by D-255, 2026-12-05: the narrator is Algieba
 - 3D-7: replaced by 3D-14

@@ -8907,11 +8907,11 @@
       "amended_by": []
     },
     {
-      "id": "D-287",
+      "id": "D-288",
       "ids": [
-        "D-287"
+        "D-288"
       ],
-      "label": "D-287",
+      "label": "D-288",
       "file": "3d.md",
       "group": "Surfaces, budget and review",
       "since": "2026-12-06",
@@ -8921,9 +8921,11 @@
         "money-keys-privacy",
         "3d-route"
       ],
-      "rule": "The workflow section of the 3D trailer runs about 25 seconds and keeps all six steps, as fast large close-ups cut together with 3D shots.",
-      "entry": "3d.md#d-287",
-      "replaces": [],
+      "rule": "The workflow section of the 3D trailer is not shortened and may run longer if needed. All six steps stay.",
+      "entry": "3d.md#d-288",
+      "replaces": [
+        "D-287"
+      ],
       "amended_by": []
     },
     {
@@ -9940,6 +9942,24 @@
       "entry": "",
       "replaced_by": [],
       "partial": true
+    },
+    {
+      "id": "D-287",
+      "ids": [
+        "D-287"
+      ],
+      "label": "D-287",
+      "file": "3d.md",
+      "group": "",
+      "since": "",
+      "status": "replaced",
+      "topics": [],
+      "rule": "D-288",
+      "entry": "3d.md#d-287",
+      "replaced_by": [
+        "D-288"
+      ],
+      "partial": false
     },
     {
       "id": "3D-7",

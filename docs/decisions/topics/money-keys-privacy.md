@@ -98,11 +98,12 @@ Spending, API keys, accounts and what stays private. These are the rules in forc
 | [D-257](../operations.md#d-257) | 2026-12-05 | The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn. |
 | [D-281](../operations.md#d-281) | 2026-12-06 | The first agentic canvas is a local page in the public kit, built by extending its preview gallery. There is no Meshy balance, so no Meshy trial runs, and no agent opens a Rodin account. He holds no Tripo API key and will not buy one, so nothing is planned on the Tripo API. |
 | [D-286](../3d.md#d-286) | 2026-12-06 | The 3D workflow trailer shows every model the project has made, ZIN models and imperfect ones included, each in the animation or static pose and at the distance that looks good. Only a model regarded as completely unacceptable stays out. |
-| [D-287](../3d.md#d-287) | 2026-12-06 | The workflow section of the 3D trailer runs about 25 seconds and keeps all six steps, as fast large close-ups cut together with 3D shots. |
+| [D-288](../3d.md#d-288) | 2026-12-06 | The workflow section of the 3D trailer is not shortened and may run longer if needed. All six steps stay. |
 
 ## Replaced or expired on this topic
 
 - [D-246](../operations.md#d-246): replaced by D-257, 2026-12-05: ZIN runs on the Mac for the Live Tools videos
+- [D-287](../3d.md#d-287): replaced by D-288
 - 3D-7: replaced by 3D-14
 - 3D-8: replaced by 3D-10
 - 3D-3 (live authoring part): replaced by 3D-11
