@@ -8901,7 +8901,7 @@
         "3d-route",
         "zin"
       ],
-      "rule": "The 3D workflow trailer shows every model the project has made, ZIN models and imperfect ones included, each in the animation or static pose and at the distance that looks good.",
+      "rule": "The 3D workflow trailer shows every model the project has made, ZIN models and imperfect ones included, each in the animation or static pose and at the distance that looks good. Only a model regarded as completely unacceptable stays out.",
       "entry": "3d.md#d-286",
       "replaces": [],
       "amended_by": []
