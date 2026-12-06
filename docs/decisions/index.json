@@ -2330,6 +2330,25 @@
       "amended_by": []
     },
     {
+      "id": "D-281",
+      "ids": [
+        "D-281"
+      ],
+      "label": "D-281",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "meshy"
+      ],
+      "rule": "The first agentic canvas is a local page in the public kit, built by extending its preview gallery. There is no Meshy balance, so no Meshy trial runs, and no agent opens a Rodin account.",
+      "entry": "operations.md#d-281",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
