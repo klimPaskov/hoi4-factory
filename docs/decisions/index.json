@@ -2409,6 +2409,27 @@
       "amended_by": []
     },
     {
+      "id": "D-289",
+      "ids": [
+        "D-289"
+      ],
+      "label": "D-289",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "usage-and-pacing",
+        "trailers-and-video",
+        "money-keys-privacy"
+      ],
+      "rule": "If the trailer lane runs out of usage, its quality loop continues overnight on his Anthropic API key, capped at 80 dollars in total, until the 3D trailer is delivered or 09:00. One night only.",
+      "entry": "operations.md#d-289",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

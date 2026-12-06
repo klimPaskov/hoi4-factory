@@ -68,6 +68,7 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-285](../operations.md#d-285) | 2026-12-06 | The stop at 99% of D-283 is lifted for the end of this week: work on the 3D trailer goes on until the allowance runs out. Every lane keeps its state on disk step by step, because the cut comes without warning. The rest of D-283 holds. |
 | [D-286](../3d.md#d-286) | 2026-12-06 | The 3D workflow trailer shows every model the project has made, ZIN models and imperfect ones included, each in the animation or static pose and at the distance that looks good. Only a model regarded as completely unacceptable stays out. |
 | [D-288](../3d.md#d-288) | 2026-12-06 | The workflow section of the 3D trailer is not shortened and may run longer if needed. All six steps stay. |
+| [D-289](../operations.md#d-289) | 2026-12-06 | If the trailer lane runs out of usage, its quality loop continues overnight on his Anthropic API key, capped at 80 dollars in total, until the 3D trailer is delivered or 09:00. One night only. |
 
 ## Replaced or expired on this topic
 
