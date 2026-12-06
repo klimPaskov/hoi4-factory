@@ -96,6 +96,7 @@ Spending, API keys, accounts and what stays private. These are the rules in forc
 | [D-234](../operations.md#d-234) | 2026-12-04 | The ChatGPT subscription is for image generation only. No Codex run, benchmark, harness test or other agent work uses that sign-in. |
 | [D-235](../operations.md#d-235) | 2026-12-04 | With weekly usage at 92% on the last working day before the subscription ends (D-209), the remaining usage goes to the videos and the releases only, and those lanes work until the limit or the end of the subscription stops them. Every other lane pauses with its work pushed and an exact RESUME. |
 | [D-257](../operations.md#d-257) | 2026-12-05 | The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn. |
+| [D-281](../operations.md#d-281) | 2026-12-06 | The first agentic canvas is a local page in the public kit, built by extending its preview gallery. There is no Meshy balance, so no Meshy trial runs, and no agent opens a Rodin account. He holds no Tripo API key and will not buy one, so nothing is planned on the Tripo API. |
 
 ## Replaced or expired on this topic
 

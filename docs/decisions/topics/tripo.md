@@ -58,6 +58,7 @@ The Tripo 3D generation route and its referral link. These are the rules in forc
 | [D-271](../operations.md#d-271) | 2026-12-05 | One lane on the Windows PC works on HOI4 Live Tools for Windows and Linux from the night of 5 December, beside the Mac. The Windows game may run for it until 09:00 on 6 December. One recording of the Tripo page for the 3D workflow trailer is made the same night, as the only exception to the park of D-270. |
 | [D-278](../operations.md#d-278) | 2026-12-06 | Research before the next cycle goes deep on few things: Tripo with its MCP, other 3D tools and agentic canvases first, then the strongest candidates for the harness. Earlier findings are checked for whether they were acted on, and every result ends in a register status and an engineering change. |
 | [D-279](../operations.md#d-279) | 2026-12-06 | The 3D lanes may drive Tripo in the maintainer's Chrome at any time, also while he works at the PC. |
+| [D-281](../operations.md#d-281) | 2026-12-06 | The first agentic canvas is a local page in the public kit, built by extending its preview gallery. There is no Meshy balance, so no Meshy trial runs, and no agent opens a Rodin account. He holds no Tripo API key and will not buy one, so nothing is planned on the Tripo API. |
 
 ## Replaced or expired on this topic
 

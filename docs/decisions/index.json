@@ -2341,9 +2341,11 @@
       "status": "in force",
       "topics": [
         "sessions",
+        "money-keys-privacy",
+        "tripo",
         "meshy"
       ],
-      "rule": "The first agentic canvas is a local page in the public kit, built by extending its preview gallery. There is no Meshy balance, so no Meshy trial runs, and no agent opens a Rodin account.",
+      "rule": "The first agentic canvas is a local page in the public kit, built by extending its preview gallery. There is no Meshy balance, so no Meshy trial runs, and no agent opens a Rodin account. He holds no Tripo API key and will not buy one, so nothing is planned on the Tripo API.",
       "entry": "operations.md#d-281",
       "replaces": [],
       "amended_by": []
