@@ -2370,6 +2370,26 @@
       "amended_by": []
     },
     {
+      "id": "D-283",
+      "ids": [
+        "D-283"
+      ],
+      "label": "D-283",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "machines",
+        "zin"
+      ],
+      "rule": "Work stops cleanly at 99% of the week. When the maintainer has switched to another account and writes one message, the main coordinator starts all prepared work itself. The week's shares are ZIN 35, 3D 25, HOI4 Live Tools on the Mac 20, Setup and the rest 20.",
+      "entry": "operations.md#d-283",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
