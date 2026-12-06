@@ -2351,6 +2351,25 @@
       "amended_by": []
     },
     {
+      "id": "D-282",
+      "ids": [
+        "D-282"
+      ],
+      "label": "D-282",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "zin"
+      ],
+      "rule": "A build with known faults is not offered to the maintainer for review. The faults are fixed first. For ZIN the map, the interface and the realms come first, ahead of all other ZIN work.",
+      "entry": "operations.md#d-282",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"

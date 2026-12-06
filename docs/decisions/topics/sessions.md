@@ -122,6 +122,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-279](../operations.md#d-279) | 2026-12-06 | The 3D lanes may drive Tripo in the maintainer's Chrome at any time, also while he works at the PC. |
 | [D-280](../operations.md#d-280) | 2026-12-06 | The Windows game runs for agents at night again, in the standing window of D-33, from the next cycle. |
 | [D-281](../operations.md#d-281) | 2026-12-06 | The first agentic canvas is a local page in the public kit, built by extending its preview gallery. There is no Meshy balance, so no Meshy trial runs, and no agent opens a Rodin account. He holds no Tripo API key and will not buy one, so nothing is planned on the Tripo API. |
+| [D-282](../operations.md#d-282) | 2026-12-06 | A build with known faults is not offered to the maintainer for review. The faults are fixed first. For ZIN the map, the interface and the realms come first, ahead of all other ZIN work. |
 
 ## Replaced or expired on this topic
 

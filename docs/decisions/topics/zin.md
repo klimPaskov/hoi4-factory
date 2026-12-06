@@ -55,6 +55,7 @@ Decisions governing the ZIN mod. These are the rules in force on this topic acro
 | [D-270](../operations.md#d-270) | 2026-12-05 | HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos. Every other lane finishes the step in hand, pushes its work, writes its resume note and stops, and continues when Live Tools is finished and its videos are published. Only ZIN's asset work keeps running beside it. |
 | [D-270](../operations.md#d-270) | 2026-12-05 | HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos, and every other lane is parked until Live Tools is finished and its videos are published. Only ZIN asset work runs beside it. |
 | [D-274](../operations.md#d-274) | 2026-12-05 | The mounted knight of the 3D work is ZIN's light cavalry lancer. |
+| [D-282](../operations.md#d-282) | 2026-12-06 | A build with known faults is not offered to the maintainer for review. The faults are fixed first. For ZIN the map, the interface and the realms come first, ahead of all other ZIN work. |
 
 ## Replaced or expired on this topic
 
