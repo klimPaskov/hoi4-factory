@@ -8886,6 +8886,27 @@
       "amended_by": []
     },
     {
+      "id": "D-286",
+      "ids": [
+        "D-286"
+      ],
+      "label": "D-286",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "trailers-and-video",
+        "money-keys-privacy",
+        "3d-route",
+        "zin"
+      ],
+      "rule": "The 3D workflow trailer shows every model the project has made, ZIN models and imperfect ones included, each in the animation or static pose and at the distance that looks good.",
+      "entry": "3d.md#d-286",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-128",
       "ids": [
         "D-128"
