@@ -8907,6 +8907,26 @@
       "amended_by": []
     },
     {
+      "id": "D-287",
+      "ids": [
+        "D-287"
+      ],
+      "label": "D-287",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "trailers-and-video",
+        "money-keys-privacy",
+        "3d-route"
+      ],
+      "rule": "The workflow section of the 3D trailer runs about 25 seconds and keeps all six steps, as fast large close-ups cut together with 3D shots.",
+      "entry": "3d.md#d-287",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-128",
       "ids": [
         "D-128"

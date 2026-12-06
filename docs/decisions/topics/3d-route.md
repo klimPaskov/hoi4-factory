@@ -104,6 +104,7 @@ The kit's 3D route, models, animation and review rules. These are the rules in f
 | [D-224](../3d.md#d-224) | 2026-12-04 | The 3D workflow trailer's thumbnail is option 2: the input picture of the robot, an arrow, and the same unit in the game, with the line "Picture in. Unit out." |
 | [D-233](../3d.md#d-233) | 2026-12-04 | Every model the 3D workflow delivers has its sounds. A unit whose files hold no sound is unfinished, whatever else passes. |
 | [D-286](../3d.md#d-286) | 2026-12-06 | The 3D workflow trailer shows every model the project has made, ZIN models and imperfect ones included, each in the animation or static pose and at the distance that looks good. Only a model regarded as completely unacceptable stays out. |
+| [D-287](../3d.md#d-287) | 2026-12-06 | The workflow section of the 3D trailer runs about 25 seconds and keeps all six steps, as fast large close-ups cut together with 3D shots. |
 
 ## Replaced or expired on this topic
 
