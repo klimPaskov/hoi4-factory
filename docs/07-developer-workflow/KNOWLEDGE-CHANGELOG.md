@@ -2,6 +2,13 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.108, 2026-12-06, the Windows night window is back and Tripo in Chrome at any time
+
+- CLAUDE.md, Execution and safety: the Windows game runs for agents at night again, in the standing window of D-33 (D-280, which replaced D-205).
+- CLAUDE.md, External services, Tripo browser: the lanes may drive Tripo in the maintainer's Chrome at any time, also while he works at the PC (D-279).
+- Reason and evidence: the maintainer's answers of 2026-12-06, recorded as D-279 and D-280.
+- Authority: D-279, D-280. Both are maintainer decisions.
+
 ## 0.2.107, 2026-12-05, no window from WSL on the desktop
 
 - CLAUDE.md, Windows section: a program with a window started in WSL opens on the Windows desktop through WSLg, so Blender's interface and any other window run only on a virtual display, one instance at a time inside a slot.

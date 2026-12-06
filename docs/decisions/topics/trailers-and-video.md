@@ -64,6 +64,7 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-271](../operations.md#d-271) | 2026-12-05 | One lane on the Windows PC works on HOI4 Live Tools for Windows and Linux from the night of 5 December, beside the Mac. The Windows game may run for it until 09:00 on 6 December. One recording of the Tripo page for the 3D workflow trailer is made the same night, as the only exception to the park of D-270. |
 | [D-276](../operations.md#d-276) | 2026-12-06 | Public documentation may state real limits. Trailers, videos and other promotional pieces show none. D-275 covers only its two rows and does not remove the limits other decisions state. |
 | [D-276](../operations.md#d-276) | 2026-12-06 | Public documentation may state real limits, such as the state of HOI4 Live Tools on Linux and Windows. Trailers, videos and other promotional pieces show none. |
+| [D-277](../operations.md#d-277) | 2026-12-06 | After the stream of 6 December the 3D models, the agentic 3D workflow and its publish-ready trailer come first. Work goes on until the weekly usage reaches about 99%. Setup 1.0.0 comes second on the PC in the next cycle, and the sessions of that cycle are started and initialized before the allowance ends. On the PC this ends the park of D-270, and HOI4 Live Tools stays with the Mac. |
 
 ## Replaced or expired on this topic
 

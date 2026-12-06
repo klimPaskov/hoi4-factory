@@ -1120,27 +1120,6 @@
       "amended_by": []
     },
     {
-      "id": "D-205",
-      "ids": [
-        "D-205"
-      ],
-      "label": "D-205",
-      "file": "operations.md",
-      "group": "Sessions and coordination",
-      "since": "2026-12-04",
-      "status": "in force",
-      "topics": [
-        "game-launches",
-        "sessions",
-        "machines",
-        "zin"
-      ],
-      "rule": "From 2026-12-04 the Windows game does not run at all, the standing night window of D-33 included, until the maintainer himself says Windows is available again. Game checks and captures use only the isolated WSL Linux copy, under its lock and each project's own launcher rules. ZIN is not filmed on the Windows game.",
-      "entry": "operations.md#d-205",
-      "replaces": [],
-      "amended_by": []
-    },
-    {
       "id": "D-212",
       "ids": [
         "D-212"
@@ -2267,6 +2246,87 @@
       "rule": "Public documentation may state real limits. Trailers, videos and other promotional pieces show none. D-275 covers only its two rows and does not remove the limits other decisions state.",
       "entry": "operations.md#d-276",
       "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-277",
+      "ids": [
+        "D-277"
+      ],
+      "label": "D-277",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "usage-and-pacing",
+        "trailers-and-video",
+        "machines"
+      ],
+      "rule": "After the stream of 6 December the 3D models, the agentic 3D workflow and its publish-ready trailer come first. Work goes on until the weekly usage reaches about 99%. Setup 1.0.0 comes second on the PC in the next cycle, and the sessions of that cycle are started and initialized before the allowance ends. On the PC this ends the park of D-270, and HOI4 Live Tools stays with the Mac.",
+      "entry": "operations.md#d-277",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-278",
+      "ids": [
+        "D-278"
+      ],
+      "label": "D-278",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "tripo"
+      ],
+      "rule": "Research before the next cycle goes deep on few things: Tripo with its MCP, other 3D tools and agentic canvases first, then the strongest candidates for the harness. Earlier findings are checked for whether they were acted on, and every result ends in a register status and an engineering change.",
+      "entry": "operations.md#d-278",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-279",
+      "ids": [
+        "D-279"
+      ],
+      "label": "D-279",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "tripo"
+      ],
+      "rule": "The 3D lanes may drive Tripo in the maintainer's Chrome at any time, also while he works at the PC.",
+      "entry": "operations.md#d-279",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-280",
+      "ids": [
+        "D-280"
+      ],
+      "label": "D-280",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "game-launches",
+        "sessions",
+        "machines"
+      ],
+      "rule": "The Windows game runs for agents at night again, in the standing window of D-33, from the next cycle.",
+      "entry": "operations.md#d-280",
+      "replaces": [
+        "D-205"
+      ],
       "amended_by": []
     },
     {
@@ -9069,6 +9129,24 @@
       "entry": "operations.md#d-33",
       "replaces": [],
       "amended_by": []
+    },
+    {
+      "id": "D-205",
+      "ids": [
+        "D-205"
+      ],
+      "label": "D-205",
+      "file": "operations.md",
+      "group": "",
+      "since": "",
+      "status": "replaced",
+      "topics": [],
+      "rule": "D-280, 2026-12-06: the Windows game runs at night again",
+      "entry": "operations.md#d-205",
+      "replaced_by": [
+        "D-280"
+      ],
+      "partial": false
     },
     {
       "id": "D-267",
