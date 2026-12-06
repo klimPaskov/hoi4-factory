@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.109, 2026-12-06, where the Gemini key lives on the Windows PC
+
+- CLAUDE.md, External services, Model providers: narration voices use the maintainer's Gemini key, the Windows user variable `GEMINI_API_KEY` on the PC and his private secrets file on the Mac. An agent checks that a key's variable exists before it asks him for the key.
+- Reason and evidence: on 2026-12-06 the trailer's narration stalled a second time on a key that was only on the Mac, and he had to supply it again.
+
 ## 0.2.108, 2026-12-06, the Windows night window is back and Tripo in Chrome at any time
 
 - CLAUDE.md, Execution and safety: the Windows game runs for agents at night again, in the standing window of D-33 (D-280, which replaced D-205).
