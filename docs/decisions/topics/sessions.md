@@ -124,6 +124,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-281](../operations.md#d-281) | 2026-12-06 | The first agentic canvas is a local page in the public kit, built by extending its preview gallery. There is no Meshy balance, so no Meshy trial runs, and no agent opens a Rodin account. He holds no Tripo API key and will not buy one, so nothing is planned on the Tripo API. |
 | [D-282](../operations.md#d-282) | 2026-12-06 | A build with known faults is not offered to the maintainer for review. The faults are fixed first. For ZIN the map, the interface and the realms come first, ahead of all other ZIN work. |
 | [D-283](../operations.md#d-283) | 2026-12-06 | Work stops cleanly at 99% of the week. When the maintainer has switched to another account and writes one message, the main coordinator starts all prepared work itself. The week's shares are ZIN 35, 3D 25, HOI4 Live Tools on the Mac 20, Setup and the rest 20. |
+| [D-285](../operations.md#d-285) | 2026-12-06 | The stop at 99% of D-283 is lifted for the end of this week: work on the 3D trailer goes on until the allowance runs out. Every lane keeps its state on disk step by step, because the cut comes without warning. The rest of D-283 holds. |
 
 ## Replaced or expired on this topic
 

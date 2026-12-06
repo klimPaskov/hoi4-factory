@@ -18,6 +18,7 @@ HOI4 Mod Setup: its builds, install steps and image step. New decisions for this
 | D-73 | 2026-11-15 | The Setup session tags and publishes 0.9.5 by itself once the kit pin is in and the fresh-install test passes on Windows and Linux. Kit #127 merges after that. | [below](#d-73) |
 | D-97 | 2026-11-21 | Setup's audit check may pass only advisories on a short reviewed list in its repository, as Agent Tools does (D-80). The list starts with the dev-only picomatch advisory that has no fix. | [below](#d-97) |
 | D-180 | 2026-11-28 | HOI4 Mod Setup 1.0.0 is released only after an end-to-end test of every feature and every step in the app, with nothing broken. | [below](#d-180) |
+| D-284 | 2026-12-06 | Setup's component list carries no "Not recommended" label. A component that is not preselected is simply left unticked. | [below](#d-284) |
 
 ## Decisions
 
@@ -28,6 +29,7 @@ New entries go here in full, oldest first.
 | <a id="d-73"></a>D-73 | 2026-11-15 | Who tags and publishes Setup 0.9.5? | The Setup session, without asking the maintainer again, once the kit has pinned the week's tool releases and the fresh-install test passes on Windows and on Linux. Kit pull request 127 merges after 0.9.5 is published. Maintainer decision |
 | <a id="d-97"></a>D-97 | 2026-11-21 | Setup pull request 204 fails on the picomatch advisory GHSA-fc5q-39xc-vjpf, which has no fixed version. Does Setup wait for upstream? | No. Setup gets the same reviewed exception list as Agent Tools under D-80. Each entry names the advisory, the package, the reason and a review date, and stops counting once a fixed version is published. The audit of what users install stays strict with no exceptions. The list starts with this one advisory, which is reached only through development tools. Maintainer decision |
 | <a id="d-180"></a>D-180 | 2026-11-28 | What must happen before HOI4 Mod Setup 1.0.0? | A full end-to-end test of the real app: every feature and every step a user can take, each option and its combinations that matter (new mod and adopting an existing one, each client, each component, Git modes, images, 3D, Live Tools, review, install, Recovery and Undo, updates and uninstall), on Windows and Linux, and on macOS through the maintainer. Each step is checked by its result, not only that it ran, and every fault found is fixed and retested before 1.0.0. Nothing is skipped to make the release. Maintainer decision |
+| <a id="d-284"></a>D-284 | 2026-12-06 | Every capture of the component list in HOI4 Mod Setup shows the row of the 3D models workflow as "Not recommended", while the 3D trailer tells people to pick that row. Should the row read differently? | Yes. The "Not recommended" labels are too direct and are not needed, so Setup removes that wording from its component list. A component that is not preselected stays unticked and carries no warning label. This is about the component list in Setup. What the 3D documentation says of the cost of the Tripo API route (D-193) is unchanged. The trailer shows the real window and nothing drawn, and takes a new capture once the label is gone. |
 
 ## Replaced or expired
 

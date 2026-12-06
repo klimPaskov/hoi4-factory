@@ -2390,6 +2390,25 @@
       "amended_by": []
     },
     {
+      "id": "D-285",
+      "ids": [
+        "D-285"
+      ],
+      "label": "D-285",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video"
+      ],
+      "rule": "The stop at 99% of D-283 is lifted for the end of this week: work on the 3D trailer goes on until the allowance runs out. Every lane keeps its state on disk step by step, because the cut comes without warning. The rest of D-283 holds.",
+      "entry": "operations.md#d-285",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-153",
       "ids": [
         "D-153"
@@ -6121,6 +6140,24 @@
       ],
       "rule": "HOI4 Mod Setup 1.0.0 is released only after an end-to-end test of every feature and every step in the app, with nothing broken.",
       "entry": "setup.md#d-180",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-284",
+      "ids": [
+        "D-284"
+      ],
+      "label": "D-284",
+      "file": "setup.md",
+      "group": "",
+      "since": "2026-12-06",
+      "status": "in force",
+      "topics": [
+        "setup"
+      ],
+      "rule": "Setup's component list carries no \"Not recommended\" label. A component that is not preselected is simply left unticked.",
+      "entry": "setup.md#d-284",
       "replaces": [],
       "amended_by": []
     },
