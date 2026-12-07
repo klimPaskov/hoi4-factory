@@ -11,7 +11,7 @@ Use this workflow when the maintainer says a tool, or the whole modder workflow,
 
 ## Procedure
 
-1. **Scope.** List the promoted project and everything that installs it. For the whole workflow that is HOI4 Agent Tools, hoi4-imagegen, HOI4 Live Tools where Setup installs it, the pinned Meshy and Blender MCP servers, the kit and HOI4 Mod Setup. Record the list where the coordinator or the maintainer will see it.
+1. **Scope.** List the promoted project and everything that installs it. For the whole workflow that is HOI4 Agent Tools, hoi4-imagegen, HOI4 Live Tools where Setup installs it, the pinned Meshy and Blender MCP servers, the kit and HOI4 Agentic Setup. Record the list where the coordinator or the maintainer will see it.
 2. **Release the latest version.** In each tool repository merge the finished, green work, then release by that repository's own release guide. Respect a release owner where one exists, such as M-16 for Agent Tools. Pin the new versions in the kit once, run every step of the kit's Validate workflow locally, and run Setup's offline acceptance against the kit change before merging it, because Setup installs from kit `main`. Release Setup after its fresh-install test passes on Windows and Linux.
 3. **Clean the public text.** Read each promoted repository as a new modder would: the README, the docs index and how-to pages, the latest release notes, the gallery or screenshots, the repository description and topics, and Setup's own text for that tool. Make it:
    - current, so versions, commands and screenshots match the release

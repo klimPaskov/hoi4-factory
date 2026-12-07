@@ -10,7 +10,7 @@ The product runs in a browser against a Rust server, deployed from Docker images
 
 ## Required product behavior
 
-Use existing HOI4 Mod Setup as the substantive foundation for creating and importing projects. Preserve its verified planning rules, adapt its native services to server workspaces, and hand a validated workspace to agents and editors. A project starts as a new mod, an uploaded mod or a repository imported from a connected GitHub account. Existing source, assets, Git state and human instructions must survive onboarding unless an exact reviewed change authorizes modification.
+Use existing HOI4 Agentic Setup as the substantive foundation for creating and importing projects. Preserve its verified planning rules, adapt its native services to server workspaces, and hand a validated workspace to agents and editors. A project starts as a new mod, an uploaded mod or a repository imported from a connected GitHub account. Existing source, assets, Git state and human instructions must survive onboarding unless an exact reviewed change authorizes modification.
 
 Keep editable native mod files and their Git history as creative source truth, held in server workspaces. The factory may add operational state and rebuildable indexes, but users must be able to download the mod, push it to GitHub and continue outside the application. Approved canon, task state, source bytes, derived previews and learned suggestions have separate roles and lifetimes.
 

@@ -61,7 +61,7 @@ TOPICS = [
     ("factory-product", "HOI4 Factory product", "The hosted product, its architecture and stages.", None, r"", ("factory",)),
     ("agent-tools", "HOI4 Agent Tools", "The MCP server and the shared Rust engine.", None, r"", ("agent-tools",)),
     ("kit", "The kit", "The Agentic HOI4 Modding kit, its skills and wiki.", None, r"", ("kit",)),
-    ("setup", "HOI4 Mod Setup", "The installer app.", None, r"", ("setup",)),
+    ("setup", "HOI4 Agentic Setup", "The installer app.", None, r"", ("setup",)),
     ("live-tools", "HOI4 Live Tools", "In-game testing.", None, r"", ("live-tools",)),
     ("imagegen", "hoi4-imagegen", "Image generation for HOI4 assets.", None, r"", ("imagegen",)),
     ("quality", "Quality, tests and benchmarks", "Quality bars, acceptance and benchmark rules.",

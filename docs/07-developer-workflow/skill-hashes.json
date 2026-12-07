@@ -2,21 +2,21 @@
   "schema_version": 1,
   "version": "0.1.1",
   "generator": "scripts/sync_skills.py",
-  "metadata_sha256": "f5c5ab44e886b3fd43dc3aeb8fda80bc5fefc15c4d5396949399cd2c22d6ded1",
+  "metadata_sha256": "3d48893b5cd2de7132bd797014941e5a09848cf26014c422c6c4c2b4e1628f1f",
   "scope": "Only these repository projections. No personal installation.",
   "skills": [
     {
       "name": "audit-hoi4-integrations",
       "source": "docs/07-developer-workflow/skill-workflows/audit-hoi4-integrations/BODY.md",
-      "body_sha256": "a80b806792d4badb53d05d416bbb16495d50a31393fd47558373c510315e84e4",
+      "body_sha256": "bb4f93d0dcbb85e1f5db9b2366efc820a482d7c3a893e51417921e7939290af6",
       "generated": [
         {
           "path": ".claude/skills/audit-hoi4-integrations/SKILL.md",
-          "sha256": "34797882edd4d638a02af5745d9761e6ae2d2b502885f29a8ccb4052ab52b127"
+          "sha256": "220f857d3e156d3d80204ce503350a0b99f8bb419ec2b18ed63e90e50965d6e9"
         },
         {
           "path": ".codex/skills/audit-hoi4-integrations/SKILL.md",
-          "sha256": "b19d9948415bac0e4d85d8149a1d4f2fcf6f78195d0688ef55b17a4e8a3c2937"
+          "sha256": "a4705f9065d23067eb118f432440dabf40325d9b718a7e237cada04a6034c7cf"
         },
         {
           "path": ".codex/skills/audit-hoi4-integrations/agents/openai.yaml",
@@ -24,7 +24,7 @@
         },
         {
           "path": ".agents/skills/audit-hoi4-integrations/SKILL.md",
-          "sha256": "b19d9948415bac0e4d85d8149a1d4f2fcf6f78195d0688ef55b17a4e8a3c2937"
+          "sha256": "a4705f9065d23067eb118f432440dabf40325d9b718a7e237cada04a6034c7cf"
         },
         {
           "path": ".agents/skills/audit-hoi4-integrations/agents/openai.yaml",
@@ -62,15 +62,15 @@
     {
       "name": "coordinate-sessions",
       "source": "docs/07-developer-workflow/skill-workflows/coordinate-sessions/BODY.md",
-      "body_sha256": "304ed8b59467e0ada07e732203b42cc37fe30a89fd3805c86fe545360c228afc",
+      "body_sha256": "da9df3a3846fa3e89eee8bef5fa26ccffb7c083889c729df331811a300d25362",
       "generated": [
         {
           "path": ".claude/skills/coordinate-sessions/SKILL.md",
-          "sha256": "26df387e25a1b20101316ccfa6bbef7440f88ba735c863ce5edd1064743dd736"
+          "sha256": "e1a416106b8cb219719a72d7a813f527d2158d91b61b183633f6e4f8e04079d1"
         },
         {
           "path": ".codex/skills/coordinate-sessions/SKILL.md",
-          "sha256": "23ecf709e4f7d58dff8ae08118738821635f432799ec0260c0fac8dc8494b629"
+          "sha256": "43181add2f91d23e6375e7b18580b4a9164442c104be67a4c0d39a21d1ebcf41"
         },
         {
           "path": ".codex/skills/coordinate-sessions/agents/openai.yaml",
@@ -78,7 +78,7 @@
         },
         {
           "path": ".agents/skills/coordinate-sessions/SKILL.md",
-          "sha256": "23ecf709e4f7d58dff8ae08118738821635f432799ec0260c0fac8dc8494b629"
+          "sha256": "43181add2f91d23e6375e7b18580b4a9164442c104be67a4c0d39a21d1ebcf41"
         },
         {
           "path": ".agents/skills/coordinate-sessions/agents/openai.yaml",
@@ -116,15 +116,15 @@
     {
       "name": "prepare-promotion-release",
       "source": "docs/07-developer-workflow/skill-workflows/prepare-promotion-release/BODY.md",
-      "body_sha256": "75f03cb09da39a125e5cd8573e3e60067d9c513841c79dc4a74d0f2f9faeba28",
+      "body_sha256": "edfd63da6328e9b869cdbac257f7bfd200e19807258cb965f017bcd66566ffd9",
       "generated": [
         {
           "path": ".claude/skills/prepare-promotion-release/SKILL.md",
-          "sha256": "0f68d2e2d34b83dde97ecd6e22fa27ba9bd24367e3be6341dbaa899b03e49925"
+          "sha256": "9b33c0e874819648b217ba276a184cd3a62d7b6fc723643ab70ca4178ea3b712"
         },
         {
           "path": ".codex/skills/prepare-promotion-release/SKILL.md",
-          "sha256": "0f68d2e2d34b83dde97ecd6e22fa27ba9bd24367e3be6341dbaa899b03e49925"
+          "sha256": "9b33c0e874819648b217ba276a184cd3a62d7b6fc723643ab70ca4178ea3b712"
         },
         {
           "path": ".codex/skills/prepare-promotion-release/agents/openai.yaml",
@@ -132,7 +132,7 @@
         },
         {
           "path": ".agents/skills/prepare-promotion-release/SKILL.md",
-          "sha256": "0f68d2e2d34b83dde97ecd6e22fa27ba9bd24367e3be6341dbaa899b03e49925"
+          "sha256": "9b33c0e874819648b217ba276a184cd3a62d7b6fc723643ab70ca4178ea3b712"
         },
         {
           "path": ".agents/skills/prepare-promotion-release/agents/openai.yaml",
@@ -201,11 +201,11 @@
       "generated": [
         {
           "path": ".claude/skills/track-issues/SKILL.md",
-          "sha256": "87fcd7c62fe454902771299ef0f17de66a7e0e64efee2f626abf51f5798a44f6"
+          "sha256": "b3773bb1aa1e05350a8b35d859e607bc674b0390bf85a9fe7ba2b58ae362d4ce"
         },
         {
           "path": ".codex/skills/track-issues/SKILL.md",
-          "sha256": "87fcd7c62fe454902771299ef0f17de66a7e0e64efee2f626abf51f5798a44f6"
+          "sha256": "b3773bb1aa1e05350a8b35d859e607bc674b0390bf85a9fe7ba2b58ae362d4ce"
         },
         {
           "path": ".codex/skills/track-issues/agents/openai.yaml",
@@ -213,7 +213,7 @@
         },
         {
           "path": ".agents/skills/track-issues/SKILL.md",
-          "sha256": "87fcd7c62fe454902771299ef0f17de66a7e0e64efee2f626abf51f5798a44f6"
+          "sha256": "b3773bb1aa1e05350a8b35d859e607bc674b0390bf85a9fe7ba2b58ae362d4ce"
         },
         {
           "path": ".agents/skills/track-issues/agents/openai.yaml",

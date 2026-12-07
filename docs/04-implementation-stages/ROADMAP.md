@@ -35,7 +35,7 @@ Every stage contains six work packets with conceptual owners, deliverables, depe
 
 ## Smallest credible product
 
-The first useful demonstration is S04. Start with a small three-to-five-focus branch, one supported source profile, an owned branch in a server workspace and a bounded model task. Create one fresh mod and import one established synthetic fixture from a disposable GitHub repository through reused Mod Setup. Run a native model call, generate and approve a plan, apply a supported change, inspect source and visual evidence in the browser, commit owned changes, push the branch and open a pull request under a separate grant, then restore or continue externally.
+The first useful demonstration is S04. Start with a small three-to-five-focus branch, one supported source profile, an owned branch in a server workspace and a bounded model task. Create one fresh mod and import one established synthetic fixture from a disposable GitHub repository through reused Agentic Setup. Run a native model call, generate and approve a plan, apply a supported change, inspect source and visual evidence in the browser, commit owned changes, push the branch and open a pull request under a separate grant, then restore or continue externally.
 
 The visual-first path includes a supported direct node or scalar edit. The hybrid path combines a prompt and a human adjustment. The autonomous path completes with the browser closed. They use the same source preconditions, grants, evidence and history. “Equivalent” means equivalent accepted semantics and preservation, not identical generated prose or pixel positions.
 
@@ -53,7 +53,7 @@ S06 adds human collaborators and agent concurrency only after single-writer evid
 
 S03 was complete before this plan was written, so the tool profile, engine client and first Q-1 baseline it first assigned to S03 are S04 entry work (S04 gates 11 and 12).
 
-This section is the cross-stage plan written on 2026-11-01. It follows ADR-028 (D-07, A1, A1-1, FR-5 and Q-1) and the [expansion roadmap](../08-expansion-research/09-implementation-roadmap.md). Work in hoi4-agent-tools, HOI4 Mod Setup and `hoi4-imagegen-mcp` happens there, through feature branches and pull requests, and a stage depends on its merged and released result. Nothing here is built yet unless it says so.
+This section is the cross-stage plan written on 2026-11-01. It follows ADR-028 (D-07, A1, A1-1, FR-5 and Q-1) and the [expansion roadmap](../08-expansion-research/09-implementation-roadmap.md). Work in hoi4-agent-tools, HOI4 Agentic Setup and `hoi4-imagegen-mcp` happens there, through feature branches and pull requests, and a stage depends on its merged and released result. Nothing here is built yet unless it says so.
 
 ### Shared Rust engine
 
@@ -201,7 +201,7 @@ The maintainer's MCP decisions of 2026-11-01 are recorded in the [expansion deci
 
 The native Rust loop, Claude Code and Codex use the same tools and operations, so agents and people work on one state.
 
-- **One tool profile.** The server pins one hoi4-agent-tools release with its engine, and `hoi4-imagegen-mcp` from S06. The native loop calls them through the broker. HOI4 Mod Setup installs the same pinned versions and the kit for a local Claude Code or Codex session on a clone. Tool names, arguments and results are the same in both places.
+- **One tool profile.** The server pins one hoi4-agent-tools release with its engine, and `hoi4-imagegen-mcp` from S06. The native loop calls them through the broker. HOI4 Agentic Setup installs the same pinned versions and the kit for a local Claude Code or Codex session on a clone. Tool names, arguments and results are the same in both places.
 - **Local coding clients.** A person or a coding agent working on a clone pushes to GitHub. The server detects the external change (S04-G6), re-validates it with its own pinned tools and records the client's tool version in the evidence. S05 makes that change visible to the next native agent session.
 - **Same knowledge.** The native loop loads the kit's skills and approved rules as versioned product knowledge (A4), served by `hoi4.skill` and the MCP resources (M-1, M-2), the same text a local coding client reads.
 - **Hosted access for external agents.** A product MCP endpoint that lets an external coding agent work on the hosted workspace through the same proposals and grants stays in the [backlog](BACKLOG-AND-DEFERRED-SCOPE.md), read-only first.

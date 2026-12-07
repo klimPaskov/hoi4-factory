@@ -30,7 +30,7 @@ Run every check that only runs on macOS across the HOI4 tools, fix what can be f
 
 ## Checks
 
-### A. HOI4 Mod Setup, fresh install (the most important check)
+### A. HOI4 Agentic Setup, fresh install (the most important check)
 
 1. Download the latest macOS arm64 Setup release from GitHub Releases and verify it as Setup's release guide describes.
 2. Open it the way a modder would. Setup builds are not paid-signed (R-2), so record the "Open anyway" steps with screenshots and compare them with the guide linked from Setup's README. Fix the guide if it is wrong or missing steps.

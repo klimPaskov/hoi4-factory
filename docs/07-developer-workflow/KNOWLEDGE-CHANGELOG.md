@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.110, 2026-12-07, HOI4 Mod Setup is now called HOI4 Agentic Setup
+
+- CLAUDE.md, AGENTS.md and the audit-hoi4-integrations, coordinate-sessions, prepare-promotion-release and track-issues skills name the installer app HOI4 Agentic Setup (Agentic Setup for short). No rule changes. The repository and release URLs (`HOI4-Mod-Setup`), `hoi4-mod-setup.manifest.json`, `.hoi4-mod-setup/` and the `setup-adapter` crate ids keep the old name.
+- Authority: the maintainer's rename of the app. It widens no access, cost or scope.
+
 ## 0.2.109, 2026-12-06, where the Gemini key lives on the Windows PC
 
 - CLAUDE.md, External services, Model providers: narration voices use the maintainer's Gemini key, the Windows user variable `GEMINI_API_KEY` on the PC and his private secrets file on the Mac. An agent checks that a key's variable exists before it asks him for the key.
