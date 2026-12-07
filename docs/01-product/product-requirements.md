@@ -6,7 +6,7 @@ Status: **Proposed product baseline for architecture review**. Requirements base
 
 Build a public hosted HOI4 modding workspace, used in a browser, where a contributor can describe a change, inspect or edit a preview, let a native agent produce a bounded proposal, review evidence, and retain an ordinary editable mod repository that can be downloaded or pushed to GitHub at any time. Claude Code is the primary future development tool. It is not an end-user runtime dependency.
 
-The existing Mod Setup application is the onboarding foundation. Its source-derived plan, validation and transaction semantics must be reused through an adapter. The first valuable outcome is a small focus-tree change on a newly created or imported project, available through visual, hybrid and autonomous interaction, with scoped authorization, source review, a branch commit, a GitHub pull request and restore.
+The existing Agentic Setup application is the onboarding foundation. Its source-derived plan, validation and transaction semantics must be reused through an adapter. The first valuable outcome is a small focus-tree change on a newly created or imported project, available through visual, hybrid and autonomous interaction, with scoped authorization, source review, a branch commit, a GitHub pull request and restore.
 
 ## Priorities
 
@@ -21,8 +21,8 @@ Each requirement has an acceptance ID. The [acceptance matrix](../05-verificatio
 | REQ-001 | **Independent native product.** End users use the hosted factory in a browser without Claude Code, Codex or another coding CLI, and the service invokes none. | [SPEC-002](../03-subsystem-specs/002-native-runtime-and-models.md) | S03 |
 | REQ-002 | **Provider capability negotiation.** Anthropic and OpenAI API profiles and any server-reachable OpenAI-compatible endpoint declare and probe streaming, tools, structured output, images, context and cancellation. | [SPEC-002](../03-subsystem-specs/002-native-runtime-and-models.md) | S03 |
 | REQ-003 | **Authentication, cost and fallback.** User API keys and GitHub tokens stay in the server secret store and out of artifacts, subscription access is not assumed, per-user budgets and the monthly operator allowance stop new work, and fallback respects data destinations and funding source. | [SPEC-002](../03-subsystem-specs/002-native-runtime-and-models.md) | S03 |
-| REQ-004 | **Create through Mod Setup.** Reuse actual new-mod planning, validation, generated files and apply flow. | [SPEC-001](../03-subsystem-specs/001-onboarding-and-mod-setup.md) | S02 |
-| REQ-005 | **Import through Mod Setup.** Reuse inspection and preparation of an existing mod, including valid and partial setups. | [SPEC-001](../03-subsystem-specs/001-onboarding-and-mod-setup.md) | S02 |
+| REQ-004 | **Create through Agentic Setup.** Reuse actual new-mod planning, validation, generated files and apply flow. | [SPEC-001](../03-subsystem-specs/001-onboarding-and-mod-setup.md) | S02 |
+| REQ-005 | **Import through Agentic Setup.** Reuse inspection and preparation of an existing mod, including valid and partial setups. | [SPEC-001](../03-subsystem-specs/001-onboarding-and-mod-setup.md) | S02 |
 | REQ-006 | **Preserve existing content.** Keep source, binary assets, Git history and existing instruction files of uploaded and GitHub-imported mods unless an exact reviewed change authorizes replacement. | [SPEC-001](../03-subsystem-specs/001-onboarding-and-mod-setup.md) | S02 |
 | REQ-007 | **Validated workspace handoff.** Pass resolved server workspace roots, version closure, game reference build, capabilities, setup receipt and unresolved checks into the editor and native agent. | [SPEC-001](../03-subsystem-specs/001-onboarding-and-mod-setup.md) | S02 |
 | REQ-008 | **Intent and approved canon.** Capture lore and constraints with ownership, approval and links to resulting tasks and changes. | [SPEC-004](../03-subsystem-specs/004-context-memory-and-runtime-learning.md) | S05 |

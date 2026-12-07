@@ -8,7 +8,7 @@ Status: **Proposed, revised by [maintainer decisions of 2026-10-24](maintainer-d
 flowchart TD
     Browser["Browser client, React and TypeScript"] --> Server["Rust web server and host"]
     Server --> Accounts["Accounts, roles and tenant isolation"]
-    Server --> Setup["Mod Setup adapter"]
+    Server --> Setup["Agentic Setup adapter"]
     Server --> Agent["Rust agent crate"]
     Agent --> Providers["Model APIs and reachable endpoints"]
     Agent --> Broker["Host tool broker"]

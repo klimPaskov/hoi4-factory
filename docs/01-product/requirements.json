@@ -31,7 +31,7 @@
   },
   {
     "id": "REQ-004",
-    "title": "Create through Mod Setup",
+    "title": "Create through Agentic Setup",
     "requirement": "Reuse actual new-mod planning, validation, generated files and apply flow.",
     "spec": "SPEC-001",
     "spec_file": "../03-subsystem-specs/001-onboarding-and-mod-setup.md",
@@ -41,7 +41,7 @@
   },
   {
     "id": "REQ-005",
-    "title": "Import through Mod Setup",
+    "title": "Import through Agentic Setup",
     "requirement": "Reuse inspection and preparation of an existing mod, including valid and partial setups.",
     "spec": "SPEC-001",
     "spec_file": "../03-subsystem-specs/001-onboarding-and-mod-setup.md",

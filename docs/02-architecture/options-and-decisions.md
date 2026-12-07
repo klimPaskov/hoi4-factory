@@ -6,23 +6,23 @@ Read [candidate comparison](../00-research/03-candidate-comparison.md), [existin
 
 ## Decision criteria
 
-The most important criteria are reuse of Mod Setup, independent model access, source integrity, recoverable effects, clear UI/source synchronization and a manageable deployment. Library API availability is necessary but insufficient. A runtime's transcript store, permission dialog or successful test file does not automatically meet the product's workspace requirements.
+The most important criteria are reuse of Agentic Setup, independent model access, source integrity, recoverable effects, clear UI/source synchronization and a manageable deployment. Library API availability is necessary but insufficient. A runtime's transcript store, permission dialog or successful test file does not automatically meet the product's workspace requirements.
 
 The comparison below is an engineering judgment based on inspected interfaces. “Lower” or “higher” describes relative integration scope. It is not a measured cost or benchmark.
 
 ## Selected direction: Rust server, Rust agent and browser client
 
-The Rust server owns workspace identity, grants, receipts, Git, GitHub and recovery. A Rust agent crate in the same Cargo workspace runs the model loop and requests every effect through the host tool broker. A React and TypeScript browser client presents projections and submits typed requests. The service ships as Docker images, uses PostgreSQL for operational state, an object store or volume for artifacts, and persistent volumes for Git repositories and the read-only game reference. Mod Setup's portable core runs on the server, as ADR-001 requires. The [recommended architecture](recommended-architecture.md) describes the components.
+The Rust server owns workspace identity, grants, receipts, Git, GitHub and recovery. A Rust agent crate in the same Cargo workspace runs the model loop and requests every effect through the host tool broker. A React and TypeScript browser client presents projections and submits typed requests. The service ships as Docker images, uses PostgreSQL for operational state, an object store or volume for artifacts, and persistent volumes for Git repositories and the read-only game reference. Agentic Setup's portable core runs on the server, as ADR-001 requires. The [recommended architecture](recommended-architecture.md) describes the components.
 
 This direction keeps the strongest property of Candidate A, direct Rust reuse of Setup with a narrow runtime boundary, and removes its Node worker. It inherits the costs of the small custom loop described below. Those costs are accepted by ADR-011 and measured in S01.
 
 ## Candidate A (research record): Tauri host with a narrow Pi adapter
 
-Use a Tauri desktop shell and React/TypeScript UI, a Rust workspace service that reuses Mod Setup's portable planning core plus extracted or adapted desktop scanner and transaction services, and a packaged Node worker embedding Pi libraries. Keep the host's SQLite state, approvals and filesystem transaction journal authoritative. Reuse existing HOI4 Agent Tools behind versioned adapters.
+Use a Tauri desktop shell and React/TypeScript UI, a Rust workspace service that reuses Agentic Setup's portable planning core plus extracted or adapted desktop scanner and transaction services, and a packaged Node worker embedding Pi libraries. Keep the host's SQLite state, approvals and filesystem transaction journal authoritative. Reuse existing HOI4 Agent Tools behind versioned adapters.
 
 Pi `pi-ai` and `pi-agent-core` are the initial runtime boundary. Evaluate `pi-durable` separately for conversation execution persistence. It must either be a subordinate projection with an explicit bridge or supply one well-defined authority boundary. Two independently authoritative task stores are unacceptable.
 
-Source evidence: [Pi embedding and durable tool handling](https://github.com/earendil-works/pi/blob/8a2ebd38549c3521a02db0e5d758a24320e97f94/packages/durable/src/harness/tool.ts), [Mod Setup audited revision](https://github.com/klimPaskov/HOI4-Mod-Setup/tree/4488a418cad56a158273cb66c4ce7794696b7ed1) and [Tauri external-binary documentation](https://v2.tauri.app/develop/sidecar/). The packaging path is documented, with no packaged prototype run here.
+Source evidence: [Pi embedding and durable tool handling](https://github.com/earendil-works/pi/blob/8a2ebd38549c3521a02db0e5d758a24320e97f94/packages/durable/src/harness/tool.ts), [Agentic Setup audited revision](https://github.com/klimPaskov/HOI4-Mod-Setup/tree/4488a418cad56a158273cb66c4ce7794696b7ed1) and [Tauri external-binary documentation](https://v2.tauri.app/develop/sidecar/). The packaging path is documented, with no packaged prototype run here.
 
 Strengths are direct reuse of Rust onboarding, a narrow runtime API and a clear trusted mutation boundary. Costs are a Rust/Node process boundary, signed binaries per supported platform, protocol evolution and two-language debugging. Node worker isolation must be designed and tested. Tauri's frontend capabilities do not sandbox every arbitrary sidecar operation.
 
@@ -38,7 +38,7 @@ Strengths are a richer embedded session system and a broadly TypeScript applicat
 
 | Dimension | Candidate A | Candidate B |
 |---|---|---|
-| Mod Setup reuse | Portable core and existing desktop services in host | Same core and desktop services behind Rust interface |
+| Agentic Setup reuse | Portable core and existing desktop services in host | Same core and desktop services behind Rust interface |
 | Agent integration | Small Pi library boundary | Richer OpenCode embedded host |
 | Initial durable authority | Product host, optional subordinate Pi durability | Product host plus explicit OpenCode database |
 | UI isolation | Tauri capabilities plus host checks | Electron context isolation, renderer sandbox and host checks |
@@ -62,7 +62,7 @@ Strengths are a richer embedded session system and a broadly TypeScript applicat
 
 | ADR | Proposed decision | Why | Reversal trigger |
 |---|---|---|---|
-| ADR-001 | Reuse Mod Setup's portable planning core and adapt desktop scanner and transaction services | Existing new/import workflow is a required asset | Recovery experiment cannot preserve the fixture at a supportable pin |
+| ADR-001 | Reuse Agentic Setup's portable planning core and adapt desktop scanner and transaction services | Existing new/import workflow is a required asset | Recovery experiment cannot preserve the fixture at a supportable pin |
 | ADR-002 | Superseded by ADR-011 and ADR-012. Previously preferred Candidate A | Narrow runtime replacement boundary and direct onboarding reuse | Not applicable |
 | ADR-003 | Host owns grants and mutation receipts | Runtime hooks and transcript stores do not enforce all product invariants | A tested runtime supplies the same contract without split authority |
 | ADR-004 | Git source plus a transactional operations database plus hashed artifacts. PostgreSQL on the server since ADR-012 | Different authority and lifetime requirements | Measured needs require a different store, with an explicit migration design |

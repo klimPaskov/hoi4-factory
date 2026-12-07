@@ -2,7 +2,7 @@
 
 ## Trigger and inputs
 
-Use this workflow only when the maintainer explicitly asks a session to coordinate, and only for large work that runs as many parallel Claude Code sessions across the HOI4 projects (HOI4 Factory, HOI4 Agent Tools, the kit, HOI4 Mod Setup, HOI4 Live Tools, hoi4-imagegen and the mods). Ordinary work, even work with a few subagents, uses `delegate-parallel-work` instead (D-32). Inputs are the maintainer's request, the latest coordinator handover note in `.work/` if one exists, the [instructions](../../../../CLAUDE.md) and the decision records.
+Use this workflow only when the maintainer explicitly asks a session to coordinate, and only for large work that runs as many parallel Claude Code sessions across the HOI4 projects (HOI4 Factory, HOI4 Agent Tools, the kit, HOI4 Agentic Setup, HOI4 Live Tools, hoi4-imagegen and the mods). Ordinary work, even work with a few subagents, uses `delegate-parallel-work` instead (D-32). Inputs are the maintainer's request, the latest coordinator handover note in `.work/` if one exists, the [instructions](../../../../CLAUDE.md) and the decision records.
 
 ## Procedure
 
