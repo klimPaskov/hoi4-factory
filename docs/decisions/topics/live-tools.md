@@ -32,6 +32,7 @@ In-game testing. These are the rules in force on this topic across every decisio
 | [D-297](../live-tools.md#d-297) | 2026-12-09 | In HOI4 Live Tools the last traces of the retired outside option go too: code that still derives from it is rewritten independently, and then its notices and licence file are removed. |
 | [D-298](../live-tools.md#d-298) | 2026-12-09 | The engine layer of HOI4 Live Tools moves to its own repository, the engine knowledge registry stays private and grows from the bindings, and a script extender waits until after the public release. |
 | [D-300](../live-tools.md#d-300) | 2026-12-09 | The engine repository is named hoi4-engine-bridge and is public from its first commit, a script extender will be our own and always optional, and the tick profiler is the first developer aid. |
+| [D-307](../live-tools.md#d-307) | 2026-12-09 | The campaign calculation engine becomes a project after the public release, save editing is explored for test setups, and an interface for comparing AI players is explored with public competitions in view. |
 
 ## Replaced or expired on this topic
 

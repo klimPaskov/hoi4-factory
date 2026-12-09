@@ -5473,6 +5473,25 @@
       "amended_by": []
     },
     {
+      "id": "D-306",
+      "ids": [
+        "D-306"
+      ],
+      "label": "D-306",
+      "file": "agent-tools.md",
+      "group": "Private plugin, releases and sessions",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "releases-and-promotion",
+        "agent-tools"
+      ],
+      "rule": "The engine inside HOI4 Agent Tools is named and versioned in place as the shared SDK, with a ready CI check for modders, a patch report and a small package format for our own mods.",
+      "entry": "agent-tools.md#d-306",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-152",
       "ids": [
         "D-152"
@@ -6883,6 +6902,25 @@
       ],
       "rule": "The engine repository is named hoi4-engine-bridge and is public from its first commit, a script extender will be our own and always optional, and the tick profiler is the first developer aid.",
       "entry": "live-tools.md#d-300",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-307",
+      "ids": [
+        "D-307"
+      ],
+      "label": "D-307",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "releases-and-promotion",
+        "live-tools"
+      ],
+      "rule": "The campaign calculation engine becomes a project after the public release, save editing is explored for test setups, and an interface for comparing AI players is explored with public competitions in view.",
+      "entry": "live-tools.md#d-307",
       "replaces": [],
       "amended_by": []
     },
