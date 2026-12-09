@@ -22,13 +22,13 @@ Not part of the gate: the AI companion trailer, HOI4 Factory, other games. HOI4 
 
 ### Urushi readiness
 
-Urushi is the application the tutorial is recorded and edited in ([D-293](../decisions/operations.md#d-293)). Its coordinator owns these gates and reports each with its test evidence. State of 9 December: the audit has started.
+Urushi is the application the tutorial is recorded and edited in ([D-293](../decisions/operations.md#d-293)). Its coordinator owns these gates and reports each with its test evidence. State of 9 December, evening: gate A is reached.
 
 | Gate | Meaning | State |
 |---|---|---|
-| A | Existing application audited and recovered, working build shown | in progress |
-| B | Recording ready: screen, webcam and audio, recoverable, one short real recording with the maintainer | not started |
-| C | Editing ready: a real sample imported, edited, captioned, mixed and exported | not started |
+| A | Existing application audited and recovered, working build shown | reached 9 December: audit, roadmap and test matrix written, the packaged build passes 9 of 10 native smoke tests. Never yet run on Windows with real devices |
+| B | Recording ready on the Windows PC ([D-296](../decisions/operations.md#d-296)): screen, webcam and audio, recoverable, one short real recording with the maintainer | in progress, nothing proven yet |
+| C | Editing ready: a real sample imported, edited, captioned, mixed and exported | in progress |
 | D | Production ready: a representative video with Shorts and metadata | not started |
 | E | Publishing ready: official connections and safe test uploads. A separate gate from recording and editing | not started |
 | F | Tutorial dress rehearsal of capture, editing, export and publishing preparation | not started |
