@@ -6081,6 +6081,24 @@
       "amended_by": []
     },
     {
+      "id": "D-303",
+      "ids": [
+        "D-303"
+      ],
+      "label": "D-303",
+      "file": "kit.md",
+      "group": "Agents, art and other projects",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "kit"
+      ],
+      "rule": "A substantial new mechanic is shown first as a playable prototype page, then as the rendered game window, and is held to a depth check. One land-combat calculator is explored.",
+      "entry": "kit.md#d-303",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "R-2",
       "ids": [
         "R-2"
