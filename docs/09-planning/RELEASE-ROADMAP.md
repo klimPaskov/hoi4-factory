@@ -15,9 +15,23 @@ The maintainer films the "From Zero to Hero" tutorial when all of this is true (
 - [ ] The planned HOI4 Live Tools videos are finished.
 - [ ] The all-in-one ecosystem trailer is finished.
 - [ ] The whole tutorial workflow has been rehearsed from a clean environment on the public app, tools and install procedures.
+- [ ] Urushi is ready for the filming: its recording, editing and dress rehearsal gates are passed ([D-293](../decisions/operations.md#d-293)).
 - [ ] Remaining blockers are resolved, and accepted limits are stated in the public docs.
 
-Not part of the gate: the AI companion trailer, HOI4 Factory, Urushi integration, other games. HOI4 Live Tools on Linux and Windows is not part of it either ([D-268](../decisions/operations.md#d-268)): it is done after the tutorial, at full parity with macOS, and until then the public docs state the limit.
+Not part of the gate: the AI companion trailer, HOI4 Factory, other games. HOI4 Live Tools on Linux and Windows is not part of it either ([D-268](../decisions/operations.md#d-268)): it is done after the tutorial, at full parity with macOS, and until then the public docs state the limit.
+
+### Urushi readiness
+
+Urushi is the application the tutorial is recorded and edited in ([D-293](../decisions/operations.md#d-293)). Its coordinator owns these gates and reports each with its test evidence. State of 9 December: the audit has started.
+
+| Gate | Meaning | State |
+|---|---|---|
+| A | Existing application audited and recovered, working build shown | in progress |
+| B | Recording ready: screen, webcam and audio, recoverable, one short real recording with the maintainer | not started |
+| C | Editing ready: a real sample imported, edited, captioned, mixed and exported | not started |
+| D | Production ready: a representative video with Shorts and metadata | not started |
+| E | Publishing ready: official connections and safe test uploads. A separate gate from recording and editing | not started |
+| F | Tutorial dress rehearsal of capture, editing, export and publishing preparation | not started |
 
 Order from the late evening of 5 December ([D-270](../decisions/operations.md#d-270)): HOI4 Live Tools comes first, and the remaining weekly usage goes to its development and its videos. Every other lane named in the tables below is parked with its work pushed and a resume note, and continues when Live Tools is finished and its videos are published. Only ZIN's asset work runs beside it. The rows keep their owners as the lanes to restart.
 

@@ -2837,6 +2837,40 @@
       "amended_by": []
     },
     {
+      "id": "D-292",
+      "ids": [
+        "D-292"
+      ],
+      "label": "D-292",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [],
+      "rule": "The ecosystem consultation runs in stages and is not permission to implement. New project implementation pauses until final approval, except the separately authorized scopes.",
+      "entry": "operations.md#d-292",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-293",
+      "ids": [
+        "D-293"
+      ],
+      "label": "D-293",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "sessions"
+      ],
+      "rule": "Urushi development resumes as a parallel workstream under its own coordinator. It is a critical dependency of the tutorial filming, and one milestone register shows both.",
+      "entry": "operations.md#d-293",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
@@ -4420,6 +4454,25 @@
       ],
       "rule": "Platform-owned IDs and automatic prefixes are rejected. Native files keep the author's IDs. See kit.",
       "entry": "../08-expansion-research/00-decision-record.md",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-291",
+      "ids": [
+        "D-291"
+      ],
+      "label": "D-291",
+      "file": "factory.md",
+      "group": "Quality bar and workflow proposals",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "factory-product",
+        "quality"
+      ],
+      "rule": "Current tools first, HOI4 Factory later. Factory is the experimental long-term destination, and any work on it is separately approved with readiness gates.",
+      "entry": "factory.md#d-291",
       "replaces": [],
       "amended_by": []
     },

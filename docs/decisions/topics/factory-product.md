@@ -83,6 +83,7 @@ The hosted product, its architecture and stages. These are the rules in force on
 | [D-66](../factory.md#d-66) | 2026-11-14 | The S04 server also gets a read-only route that lists a mod's focus trees. The focus editor shows an edit at once and confirms it when the tool's check finishes. |
 | [D-72](../factory.md#d-72) | 2026-11-15 | S04 closes without gate 1, which is marked unavailable with its reason. Gate 10's benchmark half closes on the first clean nightly with the fixed warm-up. |
 | [D-79 (see agent-tools)](../agent-tools.md#d-79) | 2026-11-17 | S04 gate 10's benchmark half closes on the clean hand run of 2026-11-16 08:53, not on a nightly. See agent-tools. |
+| [D-291](../factory.md#d-291) | 2026-12-09 | Current tools first, HOI4 Factory later. Factory is the experimental long-term destination, and any work on it is separately approved with readiness gates. |
 | [ADR-001](../../02-architecture/options-and-decisions.md) | Before 2026-10-24 | Reuse Mod Setup's portable planning core, adapted to server workspaces. Launcher integration is dropped. |
 | [ADR-003](../../02-architecture/options-and-decisions.md) | Before 2026-10-24 | The host owns grants and mutation receipts. The host is now the Rust server. |
 | [ADR-004](../../02-architecture/options-and-decisions.md) | Before 2026-10-24 | Git source plus a transactional operations database plus hashed artifacts. PostgreSQL holds operational state on the server. |

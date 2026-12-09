@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.111, 2026-12-09, current tools first and the consultation
+
+- CLAUDE.md, Purpose and authority: the current tools come first and HOI4 Factory is the experimental long-term destination (D-291). The ecosystem consultation is not permission to implement (D-292).
+- Release roadmap: Urushi readiness joins the tutorial gate, with its six gates (D-293).
+- Reason and evidence: the maintainer's consultation kickoff and Urushi order of 2026-12-09.
+
 ## 0.2.110, 2026-12-09, one live game testing route
 
 - CLAUDE.md, Execution and safety: use HOI4 Live Tools for live game testing, in every project (D-290).

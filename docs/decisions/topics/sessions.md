@@ -126,6 +126,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-283](../operations.md#d-283) | 2026-12-06 | Work stops cleanly at 99% of the week. When the maintainer has switched to another account and writes one message, the main coordinator starts all prepared work itself. The week's shares are ZIN 35, 3D 25, HOI4 Live Tools on the Mac 20, Setup and the rest 20. |
 | [D-285](../operations.md#d-285) | 2026-12-06 | The stop at 99% of D-283 is lifted for the end of this week: work on the 3D trailer goes on until the allowance runs out. Every lane keeps its state on disk step by step, because the cut comes without warning. The rest of D-283 holds. |
 | [D-289](../operations.md#d-289) | 2026-12-06 | If the trailer lane runs out of usage, its quality loop continues overnight on his Anthropic API key, capped at 80 dollars in total, until the 3D trailer is delivered or 09:00. One night only. |
+| [D-293](../operations.md#d-293) | 2026-12-09 | Urushi development resumes as a parallel workstream under its own coordinator. It is a critical dependency of the tutorial filming, and one milestone register shows both. |
 
 ## Replaced or expired on this topic
 

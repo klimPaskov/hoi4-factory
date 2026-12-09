@@ -4,7 +4,7 @@ CLAUDE.md is the canonical instruction file. AGENTS.md is a byte-identical copy 
 
 ## Purpose and authority
 
-Build HOI4 Factory, a free, open-source hosted web app where people and AI agents build Hearts of Iron IV mods. It reuses HOI4 Agentic Setup and the existing domain tools, keeps native mod files and Git as the source of truth, and runs its own Rust agent loop. Claude Code is the primary development client. It is not a runtime dependency of the product.
+Build HOI4 Factory, a free, open-source hosted web app where people and AI agents build Hearts of Iron IV mods. It reuses HOI4 Agentic Setup and the existing domain tools, keeps native mod files and Git as the source of truth, and runs its own Rust agent loop. Claude Code is the primary development client. It is not a runtime dependency of the product. The current tools come first (D-291): HOI4 Factory is the experimental long-term destination, work on it is separately approved, and the tools, the MCP servers and HOI4 Agentic Setup are made reliable and stay usable on their own. The ecosystem consultation of D-292 is not permission to implement, so start no new project from an idea it lists.
 
 The users are hobbyist modders. Prefer simple, low-friction features over enterprise practice. Do not add MFA, lockouts, extra sign-up steps, compliance programs or enterprise integrations unless the maintainer asks. Protect what matters at this scale: mod source and data, isolation between accounts, secrets, cost, and the core flows. The [production readiness checklist](docs/05-verification/PRODUCTION-READINESS-CHECKLIST.md) is a menu, not a requirements list.
 
