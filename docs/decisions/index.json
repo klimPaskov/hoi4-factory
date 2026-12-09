@@ -2909,6 +2909,25 @@
       "amended_by": []
     },
     {
+      "id": "D-299",
+      "ids": [
+        "D-299"
+      ],
+      "label": "D-299",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "trailers-and-video"
+      ],
+      "rule": "The coordinator runs the consultation briefs in order without waiting for each one, and the video brief goes to the video coordinator.",
+      "entry": "operations.md#d-299",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
@@ -6739,6 +6758,25 @@
       ],
       "rule": "In HOI4 Live Tools the last traces of the retired outside option go too: code that still derives from it is rewritten independently, and then its notices and licence file are removed.",
       "entry": "live-tools.md#d-297",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-298",
+      "ids": [
+        "D-298"
+      ],
+      "label": "D-298",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "releases-and-promotion",
+        "live-tools"
+      ],
+      "rule": "The engine layer of HOI4 Live Tools moves to its own repository, the engine knowledge registry stays private and grows from the bindings, and a script extender waits until after the public release.",
+      "entry": "live-tools.md#d-298",
       "replaces": [],
       "amended_by": []
     },

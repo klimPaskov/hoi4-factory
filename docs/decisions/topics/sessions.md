@@ -127,6 +127,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-285](../operations.md#d-285) | 2026-12-06 | The stop at 99% of D-283 is lifted for the end of this week: work on the 3D trailer goes on until the allowance runs out. Every lane keeps its state on disk step by step, because the cut comes without warning. The rest of D-283 holds. |
 | [D-289](../operations.md#d-289) | 2026-12-06 | If the trailer lane runs out of usage, its quality loop continues overnight on his Anthropic API key, capped at 80 dollars in total, until the 3D trailer is delivered or 09:00. One night only. |
 | [D-293](../operations.md#d-293) | 2026-12-09 | Urushi development resumes as a parallel workstream under its own coordinator. It is a critical dependency of the tutorial filming, and one milestone register shows both. |
+| [D-299](../operations.md#d-299) | 2026-12-09 | The coordinator runs the consultation briefs in order without waiting for each one, and the video brief goes to the video coordinator. |
 
 ## Replaced or expired on this topic
 

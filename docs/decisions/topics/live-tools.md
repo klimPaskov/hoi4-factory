@@ -30,6 +30,7 @@ In-game testing. These are the rules in force on this topic across every decisio
 | [D-290](../live-tools.md#d-290) | 2026-12-09 | HOI4 Live Tools is the one live game testing solution in every project. No other live-testing integration is installed, offered, recommended or kept as a fallback. |
 | [D-295](../live-tools.md#d-295) | 2026-12-09 | Every tool stays open source and free. Decompiled game material is never published and is used privately to build the tools. The maintainer has settled the legal question of native work himself, and agents do not raise it again. |
 | [D-297](../live-tools.md#d-297) | 2026-12-09 | In HOI4 Live Tools the last traces of the retired outside option go too: code that still derives from it is rewritten independently, and then its notices and licence file are removed. |
+| [D-298](../live-tools.md#d-298) | 2026-12-09 | The engine layer of HOI4 Live Tools moves to its own repository, the engine knowledge registry stays private and grows from the bindings, and a script extender waits until after the public release. |
 
 ## Replaced or expired on this topic
 

@@ -70,6 +70,7 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-288](../3d.md#d-288) | 2026-12-06 | The workflow section of the 3D trailer is not shortened and may run longer if needed. All six steps stay. |
 | [D-289](../operations.md#d-289) | 2026-12-06 | If the trailer lane runs out of usage, its quality loop continues overnight on his Anthropic API key, capped at 80 dollars in total, until the 3D trailer is delivered or 09:00. One night only. |
 | [D-294](../operations.md#d-294) | 2026-12-09 | When lanes compete, three things come first: the install and workflow chain, Live Tools with its native bridge on the Mac, and ZIN. The Live Tools ports to Windows and Linux are not a priority now. The 3D trailer is published. |
+| [D-299](../operations.md#d-299) | 2026-12-09 | The coordinator runs the consultation briefs in order without waiting for each one, and the video brief goes to the video coordinator. |
 
 ## Replaced or expired on this topic
 
