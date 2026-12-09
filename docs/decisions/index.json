@@ -6598,6 +6598,24 @@
       "amended_by": []
     },
     {
+      "id": "D-290",
+      "ids": [
+        "D-290"
+      ],
+      "label": "D-290",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "live-tools"
+      ],
+      "rule": "HOI4 Live Tools is the one live game testing solution in every project. No other live-testing integration is installed, offered, recommended or kept as a fallback.",
+      "entry": "live-tools.md#d-290",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "FR-2",
       "ids": [
         "FR-2"

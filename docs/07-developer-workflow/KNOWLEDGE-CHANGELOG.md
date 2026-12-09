@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.110, 2026-12-09, one live game testing route
+
+- CLAUDE.md, Execution and safety: use HOI4 Live Tools for live game testing, in every project (D-290).
+- Reason and evidence: the maintainer's cleanup order of 2026-12-09, recorded as D-290.
+
 ## 0.2.110, 2026-12-07, HOI4 Mod Setup is now called HOI4 Agentic Setup
 
 - CLAUDE.md, AGENTS.md and the audit-hoi4-integrations, coordinate-sessions, prepare-promotion-release and track-issues skills name the installer app HOI4 Agentic Setup (Agentic Setup for short). No rule changes. The repository and release URLs (`HOI4-Mod-Setup`), `hoi4-mod-setup.manifest.json`, `.hoi4-mod-setup/` and the `setup-adapter` crate ids keep the old name.

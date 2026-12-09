@@ -27,6 +27,7 @@ In-game testing. These are the rules in force on this topic across every decisio
 | [D-270](../operations.md#d-270) | 2026-12-05 | HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos, and every other lane is parked until Live Tools is finished and its videos are published. Only ZIN asset work runs beside it. |
 | [D-271](../operations.md#d-271) | 2026-12-05 | One lane on the Windows PC works on HOI4 Live Tools for Windows and Linux from the night of 5 December, beside the Mac. The Windows game may run for it until 09:00 on 6 December, and its pull requests wait for the coordinator before they merge. |
 | [D-276](../operations.md#d-276) | 2026-12-06 | Public documentation may state real limits, such as the state of HOI4 Live Tools on Linux and Windows. Trailers, videos and other promotional pieces show none. |
+| [D-290](../live-tools.md#d-290) | 2026-12-09 | HOI4 Live Tools is the one live game testing solution in every project. No other live-testing integration is installed, offered, recommended or kept as a fallback. |
 
 ## Replaced or expired on this topic
 
