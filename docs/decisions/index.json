@@ -2871,6 +2871,44 @@
       "amended_by": []
     },
     {
+      "id": "D-294",
+      "ids": [
+        "D-294"
+      ],
+      "label": "D-294",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "trailers-and-video",
+        "machines",
+        "zin"
+      ],
+      "rule": "When lanes compete, three things come first: the install and workflow chain, Live Tools with its native bridge on the Mac, and ZIN. The Live Tools ports to Windows and Linux are not a priority now. The 3D trailer is published.",
+      "entry": "operations.md#d-294",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-296",
+      "ids": [
+        "D-296"
+      ],
+      "label": "D-296",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "machines"
+      ],
+      "rule": "The tutorial is filmed on the Windows PC, so Urushi records on Windows first. Setup stays the one front door and the same for everyone. New outside costs are asked case by case.",
+      "entry": "operations.md#d-296",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
@@ -6665,6 +6703,42 @@
       ],
       "rule": "HOI4 Live Tools is the one live game testing solution in every project. No other live-testing integration is installed, offered, recommended or kept as a fallback.",
       "entry": "live-tools.md#d-290",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-295",
+      "ids": [
+        "D-295"
+      ],
+      "label": "D-295",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "live-tools"
+      ],
+      "rule": "Every tool stays open source and free. Decompiled game material is never published and is used privately to build the tools. The maintainer has settled the legal question of native work himself, and agents do not raise it again.",
+      "entry": "live-tools.md#d-295",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-297",
+      "ids": [
+        "D-297"
+      ],
+      "label": "D-297",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "live-tools"
+      ],
+      "rule": "In HOI4 Live Tools the last traces of the retired outside option go too: code that still derives from it is rewritten independently, and then its notices and licence file are removed.",
+      "entry": "live-tools.md#d-297",
       "replaces": [],
       "amended_by": []
     },

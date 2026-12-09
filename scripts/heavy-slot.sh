@@ -201,7 +201,14 @@ machine_ok() {
     echo "$HEAVY_MACHINE_FAKE"; return 1
   fi
   free_kb=$(df -k "$dir" | tail -1 | awk '{print $4}')
-  if [ "$free_kb" -lt 31457280 ]; then echo "disk: under 30 GB free"; return 1; fi
+  # The disk line is 30 GB. A number of GB in .work/tripo-round4/disk-line-gb (10 to 100) replaces it while the
+  # file exists, for a night the maintainer allows it. Remove the file to get the 30 GB line back.
+  disk_gb=30
+  if [ -f "$dir/disk-line-gb" ]; then
+    n=$(tr -cd '0-9' < "$dir/disk-line-gb")
+    if [ -n "$n" ] && [ "$n" -ge 10 ] && [ "$n" -le 100 ]; then disk_gb=$n; fi
+  fi
+  if [ "$free_kb" -lt $((disk_gb * 1048576)) ]; then echo "disk: under $disk_gb GB free"; return 1; fi
   case "$(uname -s)" in
     MINGW*|MSYS*|CYGWIN*)
       line=$(powershell -NoProfile -Command '$os = Get-CimInstance Win32_OperatingSystem; $pf = Get-CimInstance Win32_PerfFormattedData_PerfOS_Memory; "{0:N1} {1:N1}" -f ($os.FreePhysicalMemory/1MB), ($pf.CommittedBytes/1GB)' | tr -d '\r' | tr ',' '.')
