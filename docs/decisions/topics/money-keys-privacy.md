@@ -100,6 +100,7 @@ Spending, API keys, accounts and what stays private. These are the rules in forc
 | [D-286](../3d.md#d-286) | 2026-12-06 | The 3D workflow trailer shows every model the project has made, ZIN models and imperfect ones included, each in the animation or static pose and at the distance that looks good. Only a model regarded as completely unacceptable stays out. |
 | [D-288](../3d.md#d-288) | 2026-12-06 | The workflow section of the 3D trailer is not shortened and may run longer if needed. All six steps stay. |
 | [D-289](../operations.md#d-289) | 2026-12-06 | If the trailer lane runs out of usage, its quality loop continues overnight on his Anthropic API key, capped at 80 dollars in total, until the 3D trailer is delivered or 09:00. One night only. |
+| [D-315](../3d.md#d-315) | 2026-12-09 | Tripo credits for the maintainer own models may be spent without asking him first when a press is truly needed. Free steps still come first, and every press is logged with its amount. |
 
 ## Replaced or expired on this topic
 

@@ -105,6 +105,7 @@ The kit's 3D route, models, animation and review rules. These are the rules in f
 | [D-233](../3d.md#d-233) | 2026-12-04 | Every model the 3D workflow delivers has its sounds. A unit whose files hold no sound is unfinished, whatever else passes. |
 | [D-286](../3d.md#d-286) | 2026-12-06 | The 3D workflow trailer shows every model the project has made, ZIN models and imperfect ones included, each in the animation or static pose and at the distance that looks good. Only a model regarded as completely unacceptable stays out. |
 | [D-288](../3d.md#d-288) | 2026-12-06 | The workflow section of the 3D trailer is not shortened and may run longer if needed. All six steps stay. |
+| [D-315](../3d.md#d-315) | 2026-12-09 | Tripo credits for the maintainer own models may be spent without asking him first when a press is truly needed. Free steps still come first, and every press is logged with its amount. |
 
 ## Replaced or expired on this topic
 

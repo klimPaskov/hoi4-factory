@@ -9469,6 +9469,27 @@
       "amended_by": []
     },
     {
+      "id": "D-315",
+      "ids": [
+        "D-315"
+      ],
+      "label": "D-315",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "approvals",
+        "money-keys-privacy",
+        "tripo",
+        "3d-route"
+      ],
+      "rule": "Tripo credits for the maintainer own models may be spent without asking him first when a press is truly needed. Free steps still come first, and every press is logged with its amount.",
+      "entry": "3d.md#d-315",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-45",
       "ids": [
         "D-45"
