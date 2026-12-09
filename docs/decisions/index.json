@@ -6925,6 +6925,26 @@
       "amended_by": []
     },
     {
+      "id": "D-308",
+      "ids": [
+        "D-308"
+      ],
+      "label": "D-308",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "machines",
+        "zin",
+        "live-tools"
+      ],
+      "rule": "The Linux port of the native bridge moves up right after the ZIN playtest of 13 December, so that mod campaign runs on the Linux copy get the full tools. The Windows port stays a low priority.",
+      "entry": "live-tools.md#d-308",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "FR-2",
       "ids": [
         "FR-2"

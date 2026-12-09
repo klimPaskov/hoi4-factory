@@ -63,6 +63,7 @@ Windows, Mac and WSL rules. These are the rules in force on this topic across ev
 | [D-283](../operations.md#d-283) | 2026-12-06 | Work stops cleanly at 99% of the week. When the maintainer has switched to another account and writes one message, the main coordinator starts all prepared work itself. The week's shares are ZIN 35, 3D 25, HOI4 Live Tools on the Mac 20, Setup and the rest 20. |
 | [D-294](../operations.md#d-294) | 2026-12-09 | When lanes compete, three things come first: the install and workflow chain, Live Tools with its native bridge on the Mac, and ZIN. The Live Tools ports to Windows and Linux are not a priority now. The 3D trailer is published. |
 | [D-296](../operations.md#d-296) | 2026-12-09 | The tutorial is filmed on the Windows PC, so Urushi records on Windows first. Setup stays the one front door and the same for everyone. New outside costs are asked case by case. |
+| [D-308](../live-tools.md#d-308) | 2026-12-09 | The Linux port of the native bridge moves up right after the ZIN playtest of 13 December, so that mod campaign runs on the Linux copy get the full tools. The Windows port stays a low priority. |
 
 ## Replaced or expired on this topic
 

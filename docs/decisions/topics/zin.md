@@ -59,6 +59,7 @@ Decisions governing the ZIN mod. These are the rules in force on this topic acro
 | [D-283](../operations.md#d-283) | 2026-12-06 | Work stops cleanly at 99% of the week. When the maintainer has switched to another account and writes one message, the main coordinator starts all prepared work itself. The week's shares are ZIN 35, 3D 25, HOI4 Live Tools on the Mac 20, Setup and the rest 20. |
 | [D-286](../3d.md#d-286) | 2026-12-06 | The 3D workflow trailer shows every model the project has made, ZIN models and imperfect ones included, each in the animation or static pose and at the distance that looks good. Only a model regarded as completely unacceptable stays out. |
 | [D-294](../operations.md#d-294) | 2026-12-09 | When lanes compete, three things come first: the install and workflow chain, Live Tools with its native bridge on the Mac, and ZIN. The Live Tools ports to Windows and Linux are not a priority now. The 3D trailer is published. |
+| [D-308](../live-tools.md#d-308) | 2026-12-09 | The Linux port of the native bridge moves up right after the ZIN playtest of 13 December, so that mod campaign runs on the Linux copy get the full tools. The Windows port stays a low priority. |
 
 ## Replaced or expired on this topic
 
