@@ -6781,6 +6781,24 @@
       "amended_by": []
     },
     {
+      "id": "D-300",
+      "ids": [
+        "D-300"
+      ],
+      "label": "D-300",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "live-tools"
+      ],
+      "rule": "The engine repository is named hoi4-engine-bridge and is public from its first commit, a script extender will be our own and always optional, and the tick profiler is the first developer aid.",
+      "entry": "live-tools.md#d-300",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "FR-2",
       "ids": [
         "FR-2"
