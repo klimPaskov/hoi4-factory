@@ -71,6 +71,7 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-289](../operations.md#d-289) | 2026-12-06 | If the trailer lane runs out of usage, its quality loop continues overnight on his Anthropic API key, capped at 80 dollars in total, until the 3D trailer is delivered or 09:00. One night only. |
 | [D-294](../operations.md#d-294) | 2026-12-09 | When lanes compete, three things come first: the install and workflow chain, Live Tools with its native bridge on the Mac, and ZIN. The Live Tools ports to Windows and Linux are not a priority now. The 3D trailer is published. |
 | [D-299](../operations.md#d-299) | 2026-12-09 | The coordinator runs the consultation briefs in order without waiting for each one, and the video brief goes to the video coordinator. |
+| [D-311](../operations.md#d-311) | 2026-12-09 | One workflow serves every user, the channel aims at about one strong video a month with a fair AI campaign as its flagship, the AI mod waits for the release, and both proof mods become public samples. |
 
 ## Replaced or expired on this topic
 

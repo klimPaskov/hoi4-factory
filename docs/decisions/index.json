@@ -2960,6 +2960,25 @@
       "amended_by": []
     },
     {
+      "id": "D-311",
+      "ids": [
+        "D-311"
+      ],
+      "label": "D-311",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "releases-and-promotion",
+        "trailers-and-video"
+      ],
+      "rule": "One workflow serves every user, the channel aims at about one strong video a month with a fair AI campaign as its flagship, the AI mod waits for the release, and both proof mods become public samples.",
+      "entry": "operations.md#d-311",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
