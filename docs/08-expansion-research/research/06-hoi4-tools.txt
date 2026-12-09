@@ -198,7 +198,7 @@ Central answer: **desktop only, on the user's own Windows machine, for anything 
 |---|---|---|
 | `hoi4_live/` Python package + `install.py` + `hoi4-live-tools.cmd` | Windows 10/11 only (`install.py` `check_platform` raises "installs on Windows only"; Linux and macOS code paths only provide paths and process discovery; on Linux window, capture and input classes raise "unavailable") | "Stable release" 1.1.0; mod-testing tools and play attempts; "no clean two-year run or full campaign has passed" |
 | `native/` Rust crate `hoi4-live-native` 0.1.0 | Linux x86_64 only | "Developer preview"; README: Windows and macOS adapters planned, not live-tested |
-| `third_party/clausewitz_mcp` | n/a | Unchanged MIT upstream source (smerss/Clausewitz-MCP), not in the installer payload |
+| a `third_party/` copy of the retired external live-testing source | n/a | Unchanged MIT upstream source, not in the installer payload |
 
 ### 3.2 MCP tools
 
@@ -241,7 +241,7 @@ Native: can observe and verify own-country research, focus, production and const
 
 - Config: config.json (`game_dir` and `user_dir` "auto", `mode` "campaign", `play_mode` "fair", lock path, window, capture, console, OCR, launch, timeouts). Env overrides HOI4_LIVE_GAME_DIR / USER_DIR / ARTIFACTS / MODE / CONFIG / CALL_LOG. There is no allowed-path list; the mod under test is whatever `dlc_load.json` enables. Stdio MCP only; the only listener is the dev helper `scripts/bridge.py` on 127.0.0.1:8765 (unauthenticated). [D]
 - Writes: artifacts/, telemetry mod, `dlc_load.json` (+ backups), `hoi4live_*` saves. [D]
-- Licences: Apache-2.0 project; MIT Clausewitz-MCP derived files (listed in native/PROVENANCE.md); PyPI deps numpy (BSD-3), Pillow (HPND), opencv (Apache-2.0, wheel bundles LGPL-2.1 FFmpeg); tests/fixtures/screens contain cropped vanilla UI screenshots (do not vendor). [D]
+- Licences: Apache-2.0 project; MIT derived files from the retired external live-testing source (listed in native/PROVENANCE.md); PyPI deps numpy (BSD-3), Pillow (HPND), opencv (Apache-2.0, wheel bundles LGPL-2.1 FFmpeg); tests/fixtures/screens contain cropped vanilla UI screenshots (do not vendor). [D]
 - Tests: ~806 Python test methods in 60 files, ~1,088 Rust `#[test]` + 28 ignored; CI runs compileall + unittest + protocol smoke on Windows/Linux/macOS and cargo fmt/clippy/test; CI never runs the game. [D]
 - Docs vs code mismatches [V]: default mode (docs/LEGACY_WINDOWS_USAGE.md line 302 says `test` default; config.json and config.py default to `campaign`, in which console/event/effect tools are refused and set_mode back to test is refused once campaign is latched [D]); tool count 43 vs 47; stale native `clock.rs` capability text about construction stages [D]; README says tested Linux build 1.19.3 while Python release was verified on 1.19.2 [D].
 
@@ -296,7 +296,7 @@ Reading note: line numbers and several details come from the delegated pass [D].
 - Instructions: CLAUDE.md (canonical, merged) and AGENTS.md projection from templates filled with mod name, prefix, game dir, Workshop dir.
 - Skills/agents: 32 skill directories under `.claude/skills/` and 23 agent files under `.claude/agents/` in the snapshot manifest (my count from expected_files; the delegated pass said 25 and 19), plus `.claude/settings.json`, agent-map; generated projections for `.agents`, `.codex`, `.cursor`, `.qoder`, `.opencode`; format 6 adds more clients.
 - MCP config: `.mcp.json`, `.codex/config.toml`, `.cursor/mcp.json`, `.qoder/mcp.json`, `opencode.json`. Never writes user/IDE/cloud settings.
-- Tools: in-project `.tools/sync/*.py`, `.tools/check.py`, `.tools/mcp/` bootstrap, `docs/`, `paradox_wiki/` (188 files, ~3.7 MB, manifest marks licence `not_found`), tool settings adapted from mod name/prefix. Outside the project: `hoi4-agent-tools@4.0.3` in the snapshot (pinned with sha512, installed into the user npm prefix by the Python bootstrap, Windows and Linux only); the snapshot's `live_testing` providers are `clausewitz_mcp` (native Linux 1.19.2), `hoi4_live_tools` v1.1.0 (Windows, experimental) and `none`.
+- Tools: in-project `.tools/sync/*.py`, `.tools/check.py`, `.tools/mcp/` bootstrap, `docs/`, `paradox_wiki/` (188 files, ~3.7 MB, manifest marks licence `not_found`), tool settings adapted from mod name/prefix. Outside the project: `hoi4-agent-tools@4.0.3` in the snapshot (pinned with sha512, installed into the user npm prefix by the Python bootstrap, Windows and Linux only); the snapshot's `live_testing` providers were an external option since retired (native Linux 1.19.2), `hoi4_live_tools` v1.1.0 (Windows, experimental) and `none`.
 - Descriptor/thumbnail generation if missing; managed `.gitignore` block (ignores .tmp/, .agents/, .codex/, .tools/, paradox_wiki/, AGENTS.md, .hoi4-mod-setup/backups/, cache/; CLAUDE.md and .claude/ stay tracked [D]). Git mode `initialize | preserve | skip` (default skip); initialize stages only managed paths with `fast-import`, commits as "HOI4 Mod Setup <hoi4-mod-setup@localhost>", never pushes. [D]
 - Upstream fetch: GitHub hosts only (api.github.com, raw.githubusercontent.com, github.com ref advertisement), no redirects, per-file sha256+size from a manifest in the same repo at the same resolved commit; no signature; limits 20,000 files / 1 GiB selection / 512 MiB per file. Pin a commit. [D]
 

@@ -8292,11 +8292,6 @@
           "size": 3379
         },
         {
-          "path": ".claude/skills/hoi4-live-playtest/references/clausewitz-mcp.md",
-          "sha256": "7a44848ea656734af2df232b3cb6b2e136138cba723403e93039948cf322c5fc",
-          "size": 960
-        },
-        {
           "path": ".claude/skills/hoi4-live-playtest/references/hoi4-live-tools.md",
           "sha256": "68c841ee22b32f911591848b1d1274256efe8d12b26de09926c9a344e50a568e",
           "size": 15745
@@ -11473,11 +11468,6 @@
           "size": 3379
         },
         {
-          "path": ".claude/skills/hoi4-live-playtest/references/clausewitz-mcp.md",
-          "sha256": "7a44848ea656734af2df232b3cb6b2e136138cba723403e93039948cf322c5fc",
-          "size": 960
-        },
-        {
           "path": ".claude/skills/hoi4-live-playtest/references/setup.md",
           "sha256": "fdb8b56b0a569a735042ff2341e867975bc01eb866a79a705637424674d8f48a",
           "size": 1509
@@ -14115,138 +14105,6 @@
           "alpha_verification": "Open the saved PNG and check its alpha channel before treating it as transparent.",
           "fallback_if_no_alpha": "Use a selected background-removal route and verify alpha; if none is configured, ask the maintainer for another route.",
           "fallback_if_no_edits": "Create or edit the image yourself and add it to the project."
-        }
-      }
-    ]
-  },
-  "live_testing": {
-    "default_provider": "clausewitz_mcp",
-    "providers": [
-      {
-        "id": "clausewitz_mcp",
-        "display_name": "Clausewitz MCP",
-        "description": "Direct state reads from native Linux Hearts of Iron IV 1.19.2.",
-        "requirements": [
-          "Linux native HOI4 1.19.2 only",
-          "Manual Linux, game and Clausewitz server setup",
-          "Native Linux host, Windows WSL or macOS SSH to Linux",
-          "Confirm the Linux game and server are ready in HOI4 Mod Setup before registration"
-        ],
-        "documentation_url": "https://github.com/smerss/Clausewitz-MCP",
-        "supported_platforms": [
-          "windows",
-          "macos",
-          "linux"
-        ],
-        "supported_coding_environments": [
-          "claude_code",
-          "codex",
-          "cursor",
-          "qoder",
-          "opencode"
-        ],
-        "experimental": false,
-        "route": {
-          "kind": "external_stdio",
-          "server_id": "clausewitz_linux",
-          "component_id": "workflow.live_testing",
-          "source_repository": "smerss/Clausewitz-MCP",
-          "source_revision": "97c85437081904d5ad07bae1623ec58d1c0a5b9e"
-        },
-        "guidance": [
-          "Use the connected clausewitz_linux server and its advertised tool list with qualified tool names.",
-          "Only Linux native HOI4 1.19.2 is supported; Linux connects directly, Windows uses WSL and macOS uses SSH to Linux.",
-          "Complete manual Linux/game/server setup and confirm the Linux game and server are ready in HOI4 Mod Setup before registration.",
-          "Read state directly from the game process; OCR and saving are not needed for these reads.",
-          "Check advertised capabilities before attempting actions; do not assume HOI4 Live Tools operation parity.",
-          "Clausewitz MCP by smerss is MIT licensed: https://github.com/smerss/Clausewitz-MCP."
-        ],
-        "supported_game_version": "1.19.2",
-        "attribution": {
-          "author": "smerss",
-          "url": "https://github.com/smerss/Clausewitz-MCP",
-          "license": "MIT",
-          "license_url": "https://github.com/smerss/Clausewitz-MCP/blob/97c85437081904d5ad07bae1623ec58d1c0a5b9e/LICENSE"
-        }
-      },
-      {
-        "id": "hoi4_live_tools",
-        "display_name": "HOI4 Live Tools (experimental)",
-        "description": "Windows game interface, console, log and save tools; slower and not thoroughly tested.",
-        "requirements": [
-          "Windows",
-          "Python 3.9 or newer",
-          "Installed Hearts of Iron IV"
-        ],
-        "documentation_url": "https://github.com/klimPaskov/HOI4-Live-Tools",
-        "supported_platforms": [
-          "windows"
-        ],
-        "supported_coding_environments": [
-          "claude_code",
-          "codex",
-          "cursor",
-          "qoder",
-          "opencode"
-        ],
-        "experimental": true,
-        "route": {
-          "kind": "local_install",
-          "server_id": "hoi4-live",
-          "component_id": "workflow.live_tools",
-          "source_repository": "klimPaskov/HOI4-Live-Tools",
-          "source_revision": "v1.1.0"
-        },
-        "guidance": [
-          "Use the connected hoi4-live server and its advertised tools with qualified tool names.",
-          "Windows is the verified platform; upstream macOS support is incomplete.",
-          "This provider is experimental, slower and not thoroughly tested.",
-          "Follow references/hoi4-live-tools.md for provider-specific operations and setup."
-        ],
-        "supported_game_version": "Not pinned; verify against your installed game",
-        "attribution": {
-          "author": "klimPaskov",
-          "url": "https://github.com/klimPaskov/HOI4-Live-Tools",
-          "license": "Apache-2.0",
-          "license_url": "https://github.com/klimPaskov/HOI4-Live-Tools/blob/v1.1.0/LICENSE"
-        }
-      },
-      {
-        "id": "none",
-        "display_name": "None",
-        "description": "Run the requested checks yourself and report observations.",
-        "requirements": [],
-        "documentation_url": "https://klimpaskov.github.io/Agentic-HOI4-Modding/",
-        "supported_platforms": [
-          "windows",
-          "macos",
-          "linux"
-        ],
-        "supported_coding_environments": [
-          "claude_code",
-          "codex",
-          "cursor",
-          "qoder",
-          "opencode"
-        ],
-        "experimental": false,
-        "route": {
-          "kind": "manual",
-          "server_id": null,
-          "component_id": null,
-          "source_repository": null,
-          "source_revision": null
-        },
-        "guidance": [
-          "Live testing is manual. Ask the user to run checks and supply observations.",
-          "Do not launch the game or automatically fall back to desktop control."
-        ],
-        "supported_game_version": "User managed",
-        "attribution": {
-          "author": "klimPaskov",
-          "url": "https://klimpaskov.github.io/Agentic-HOI4-Modding/",
-          "license": "Apache-2.0",
-          "license_url": null
         }
       }
     ]
