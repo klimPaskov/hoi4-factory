@@ -2891,6 +2891,24 @@
       "amended_by": []
     },
     {
+      "id": "D-296",
+      "ids": [
+        "D-296"
+      ],
+      "label": "D-296",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "machines"
+      ],
+      "rule": "The tutorial is filmed on the Windows PC, so Urushi records on Windows first. Setup stays the one front door and the same for everyone. New outside costs are asked case by case.",
+      "entry": "operations.md#d-296",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"

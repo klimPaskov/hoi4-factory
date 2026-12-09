@@ -42,7 +42,7 @@ Generated. A decision may appear under several topics.
 | [Trailers and video](topics/trailers-and-video.md) | 3D-1, 3D-14, 3D-15, D-46, D-49, D-55, D-56, D-57, D-62, D-74, D-92, D-116, D-121, D-133 and 45 more |
 | [Money, keys and private material](topics/money-keys-privacy.md) | 3D-10, 3D-11, 3D-13, 3D-14, D-01, D-11, D-21, D-29, D-44, D-58, D-93, D-94, D-99, D-100 and 78 more |
 | [Issues, pull requests and GitHub](topics/issues-and-github.md) | A2, ADR-014, ADR-018, B2, D-08, D-14, D-18, D-23, D-31, D-45, D-46, D-73, D-79, D-129 and 7 more |
-| [Machines and platforms](topics/machines.md) | ADR-013, ADR-026, D-13a, D-29, D-30, D-33, D-36, D-47, D-60, D-68, D-73, D-96, D-113, D-151 and 30 more |
+| [Machines and platforms](topics/machines.md) | ADR-013, ADR-026, D-13a, D-29, D-30, D-33, D-36, D-47, D-60, D-68, D-73, D-96, D-113, D-151 and 31 more |
 | [Tripo](topics/tripo.md) | 3D-10, 3D-12, 3D-15, D-36, D-46, D-55, D-56, D-57, D-58, D-59, D-60, D-62, D-65, D-67 and 36 more |
 | [Meshy](topics/meshy.md) | 3D-1, 3D-2, 3D-10, 3D-12, D-21, D-55, D-172, D-188, D-189, D-196, D-250, D-281, W5-1 |
 | [3D route and production](topics/3d-route.md) | 3D-1, 3D-2, 3D-3, 3D-4, 3D-5, 3D-6, 3D-10, 3D-11, 3D-12, 3D-13, 3D-14, 3D-15, D-29, D-36 and 85 more |
