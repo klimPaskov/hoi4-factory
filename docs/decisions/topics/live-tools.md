@@ -34,6 +34,7 @@ In-game testing. These are the rules in force on this topic across every decisio
 | [D-300](../live-tools.md#d-300) | 2026-12-09 | The engine repository is named hoi4-engine-bridge and is public from its first commit, a script extender will be our own and always optional, and the tick profiler is the first developer aid. |
 | [D-307](../live-tools.md#d-307) | 2026-12-09 | The campaign calculation engine becomes a project after the public release, save editing is explored for test setups, and an interface for comparing AI players is explored with public competitions in view. |
 | [D-308](../live-tools.md#d-308) | 2026-12-09 | The Linux port of the native bridge moves up right after the ZIN playtest of 13 December, so that mod campaign runs on the Linux copy get the full tools. The Windows port stays a low priority. |
+| [D-313](../live-tools.md#d-313) | 2026-12-09 | The IC Graphs project is adopted completely and becomes a project of the ecosystem. Its author agreed that the maintainer takes over its development, so its code may be used, changed and released freely. |
 
 ## Replaced or expired on this topic
 

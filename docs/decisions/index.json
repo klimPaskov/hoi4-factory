@@ -7020,6 +7020,25 @@
       "amended_by": []
     },
     {
+      "id": "D-313",
+      "ids": [
+        "D-313"
+      ],
+      "label": "D-313",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "releases-and-promotion",
+        "live-tools"
+      ],
+      "rule": "The IC Graphs project is adopted completely and becomes a project of the ecosystem. Its author agreed that the maintainer takes over its development, so its code may be used, changed and released freely.",
+      "entry": "live-tools.md#d-313",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "FR-2",
       "ids": [
         "FR-2"
