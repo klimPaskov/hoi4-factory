@@ -6725,6 +6725,24 @@
       "amended_by": []
     },
     {
+      "id": "D-297",
+      "ids": [
+        "D-297"
+      ],
+      "label": "D-297",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "live-tools"
+      ],
+      "rule": "In HOI4 Live Tools the last traces of the retired outside option go too: code that still derives from it is rewritten independently, and then its notices and licence file are removed.",
+      "entry": "live-tools.md#d-297",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "FR-2",
       "ids": [
         "FR-2"
