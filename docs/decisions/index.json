@@ -7057,6 +7057,24 @@
       "amended_by": []
     },
     {
+      "id": "D-316",
+      "ids": [
+        "D-316"
+      ],
+      "label": "D-316",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "live-tools"
+      ],
+      "rule": "The public AI campaign stream waits for a private campaign in which France, Barbarossa, Sealion and the other major operations all succeed with the real mechanisms, and it runs only on a Saturday or Sunday on the maintainer's word.",
+      "entry": "live-tools.md#d-316",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "FR-2",
       "ids": [
         "FR-2"
