@@ -30,6 +30,7 @@ Tickets, merges, pushes and repository rules. These are the rules in force on th
 | [D-213](../operations.md#d-213) | 2026-12-04 | The web edition of HOI4 Mod Setup shows a manual "Fill in myself" path only after the assistant has failed, and the normal path stays assistant-only. Setup 0.9.8 and a new kit package are released on the evening of 4 Dec without a further word from the maintainer, once their pull requests are merged, the pins are updated and the fresh-install test passes on Windows and Linux. |
 | [D-270](../operations.md#d-270) | 2026-12-05 | HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos. Every other lane finishes the step in hand, pushes its work, writes its resume note and stops, and continues when Live Tools is finished and its videos are published. Only ZIN's asset work keeps running beside it. |
 | [D-271](../operations.md#d-271) | 2026-12-05 | One lane on the Windows PC works on HOI4 Live Tools for Windows and Linux from the night of 5 December, beside the Mac. The Windows game may run for it until 09:00 on 6 December, and its pull requests wait for the coordinator before they merge. |
+| [D-309](../kit.md#d-309) | 2026-12-09 | A broad prompt asks the user at four checkpoints by default. The duplicate image code of the kit merges into the image tool, crash reading is a small item, and reusable mechanic libraries wait. |
 
 ## Replaced or expired on this topic
 

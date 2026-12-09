@@ -5492,6 +5492,25 @@
       "amended_by": []
     },
     {
+      "id": "D-310",
+      "ids": [
+        "D-310"
+      ],
+      "label": "D-310",
+      "file": "agent-tools.md",
+      "group": "Private plugin, releases and sessions",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "releases-and-promotion",
+        "agent-tools"
+      ],
+      "rule": "The campaign calculation engine is built in six stages, one at a time, each started only after the previous one matches the real game. It is also the core of any engine of our own, so no separate engine project starts.",
+      "entry": "agent-tools.md#d-310",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-152",
       "ids": [
         "D-152"
@@ -6152,6 +6171,25 @@
       ],
       "rule": "A substantial new mechanic is shown first as a playable prototype page, then as the rendered game window, and is held to a depth check. One land-combat calculator is explored.",
       "entry": "kit.md#d-303",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-309",
+      "ids": [
+        "D-309"
+      ],
+      "label": "D-309",
+      "file": "kit.md",
+      "group": "Agents, art and other projects",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "issues-and-github",
+        "kit"
+      ],
+      "rule": "A broad prompt asks the user at four checkpoints by default. The duplicate image code of the kit merges into the image tool, crash reading is a small item, and reusable mechanic libraries wait.",
+      "entry": "kit.md#d-309",
       "replaces": [],
       "amended_by": []
     },

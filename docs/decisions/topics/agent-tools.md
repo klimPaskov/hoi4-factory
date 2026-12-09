@@ -55,6 +55,7 @@ The MCP server and the shared Rust engine. These are the rules in force on this 
 | [D-304](../agent-tools.md#d-304) | 2026-12-09 | Map work first measures and fixes what exists, a map is playable only after a check in the game, and two new map inputs are explored afterwards. |
 | [D-305](../agent-tools.md#d-305) | 2026-12-09 | The long-term goal of the calculators is an engine that calculates whole campaigns. For now campaign industry graphs are the balancing tool. |
 | [D-306](../agent-tools.md#d-306) | 2026-12-09 | The engine inside HOI4 Agent Tools is named and versioned in place as the shared SDK, with a ready CI check for modders, a patch report and a small package format for our own mods. |
+| [D-310](../agent-tools.md#d-310) | 2026-12-09 | The campaign calculation engine is built in six stages, one at a time, each started only after the previous one matches the real game. It is also the core of any engine of our own, so no separate engine project starts. |
 
 ## Replaced or expired on this topic
 
