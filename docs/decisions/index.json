@@ -2979,6 +2979,24 @@
       "amended_by": []
     },
     {
+      "id": "D-312",
+      "ids": [
+        "D-312"
+      ],
+      "label": "D-312",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "releases-and-promotion"
+      ],
+      "rule": "The final portfolio of the ecosystem consultation is approved as written: finish and release what exists first, the Live Tools bridge and analytics in parallel, then the campaign calculation engine and our own optional script extender after the release. Four new items may start before the release.",
+      "entry": "operations.md#d-312",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
