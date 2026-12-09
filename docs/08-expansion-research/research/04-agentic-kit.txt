@@ -60,7 +60,7 @@ The pure HOI4 coding rules (sections 1-3) are only about 9.6 KB; most of the fil
 
 ### README.md (12.7 KB)
 
-Marketing plus install guide. Primary route is HOI4 Mod Setup; manual route is a 7-step copy list (template to CLAUDE.md, copy .claude/, .mcp.json, .tools/sync, .tools/mcp, docs/runtimes.md and the MCP integration doc; run bootstrap_hoi4_agent_tools.py). Contains the "How the files fit together" canonical-to-generated table, the model-tier list, a "Skill size" paragraph (20,000-token ceiling), the MCP server list (hoi4-agent-tools, HOI4 Live Tools, Meshy/Blender, image generation), and live-testing provider choice (Clausewitz MCP default, HOI4 Live Tools experimental/Windows only, or manual).
+Marketing plus install guide. Primary route is HOI4 Mod Setup; manual route is a 7-step copy list (template to CLAUDE.md, copy .claude/, .mcp.json, .tools/sync, .tools/mcp, docs/runtimes.md and the MCP integration doc; run bootstrap_hoi4_agent_tools.py). Contains the "How the files fit together" canonical-to-generated table, the model-tier list, a "Skill size" paragraph (20,000-token ceiling), the MCP server list (hoi4-agent-tools, HOI4 Live Tools, Meshy/Blender, image generation), and live-testing provider choice (an external option since retired, HOI4 Live Tools experimental/Windows only, or manual).
 
 ### RELEASING.md (6.8 KB)
 
@@ -126,7 +126,7 @@ Byte sizes below are SKILL.md only. Five skills (feature-assets 57,803; events 5
 
 8. hoi4-save-inspection (8,255 B; scripts/save_inspect.py, 12,991 B, read-only, no dependencies). Activation: user supplies/names a save, or runtime state would settle a question source cannot. Workflow: query plain-text saves (`info`, `keys`, `get`, `find`, `flatten`, `diff`, `footprint`) with recipes for why a gate is unavailable (4.1), what an action changed via pre/post save diff (4.2), save-reload persistence via `savecheck` (4.3), AI behaviour tallies (4.4), state leaks via footprint (4.5), engine-rule probes (4.6), dead-gate search (4.7). Verification: report save name, in-game date, game version, commands run and exact values (section 5).
 
-9. hoi4-live-playtest (3,421 B; references/: setup.md, clausewitz-mcp.md, hoi4-live-tools.md 15.9 KB). Activation: explicitly requested live evidence through the selected provider, or manual checks. Workflow: capability gate (use only advertised qualified tool names, no automatic fallback to desktop control), 7-step test recipe (lines 24-32) including baseline, trigger, compare state and fresh errors, release locks. hoi4-live-tools.md adds efficiency rules (reuse running game, mark the logs then read the delta once: line 26, script repeatable work with hoi4_scenario).
+9. hoi4-live-playtest (3,421 B; references/: setup.md, an external-provider note since retired, hoi4-live-tools.md 15.9 KB). Activation: explicitly requested live evidence through the selected provider, or manual checks. Workflow: capability gate (use only advertised qualified tool names, no automatic fallback to desktop control), 7-step test recipe (lines 24-32) including baseline, trigger, compare state and fresh errors, release locks. hoi4-live-tools.md adds efficiency rules (reuse running game, mark the logs then read the delta once: line 26, script repeatable work with hoi4_scenario).
 
 10. hoi4-debug-playtest (25,799 B; no references). Activation: explicit-invocation-only autonomous playtest loop. Workflow: invocation contract (mod_root, log_root, max_repair_cycles default 6, max_launch_failures default 2), scope/privacy boundary, run isolation, log directory resolution, fresh-log attribution, startup repair loop, hard stops, gameplay test protocol, test matrix, visual triage, fix-and-retest loop, evidence package, final report format. Verification: "An empty error.log alone is not completion" (line 421); objective is "no new target-mod error attributable to the tested run" (line 129).
 
@@ -277,7 +277,7 @@ Which tools skills tell agents to call:
 | Offline "testing" of weights | hoi4.probability_inspect, probability_analyze sweep/compare/simulate/sequence |
 | Edits | hoi4.focus_rewrite, gui_rewrite (optional), map_rewrite |
 | Live in-game (HOI4 Live Tools, Windows, experimental) | hoi4_status, hoi4_launch, hoi4_load, hoi4_console, hoi4_eval_effect, hoi4_fire_event, hoi4_time (step), hoi4_logs (set_mark then since=), hoi4_save, hoi4_save_query, hoi4_screen/ocr/hover, hoi4_lock, hoi4_scenario, hoi4_shutdown (from hoi4-live-tools.md and debug-playtest) |
-| Live in-game (Clausewitz MCP, Linux 1.19.2 only, default provider) | state reads without OCR or saves; tool names deliberately not listed ("Do not infer tool names from another provider", live-playtest SKILL.md) |
+| Live in-game (an external provider since retired, Linux 1.19.2 only, was the default) | state reads without OCR or saves; tool names deliberately not listed ("Do not infer tool names from another provider", live-playtest SKILL.md) |
 
 Key policy statements: MCP "supports implementation and review; successful MCP output is not a universal completion gate" (template line 146); tool exposure does not prove service health (139); retry rule: one read-only request plus at most one corrected retry per underlying failure across agents and resumed turns, then read local sources and record the gap once (133-139; repeated in integration guide "Route-unavailable behavior").
 
