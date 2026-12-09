@@ -2928,6 +2928,22 @@
       "amended_by": []
     },
     {
+      "id": "D-301",
+      "ids": [
+        "D-301"
+      ],
+      "label": "D-301",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [],
+      "rule": "The Discord promo presents ChaosX as the agentic HOI4 modding helper, with its track, the server areas it may show and the invite link fixed.",
+      "entry": "operations.md#d-301",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
