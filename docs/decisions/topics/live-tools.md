@@ -35,6 +35,7 @@ In-game testing. These are the rules in force on this topic across every decisio
 | [D-307](../live-tools.md#d-307) | 2026-12-09 | The campaign calculation engine becomes a project after the public release, save editing is explored for test setups, and an interface for comparing AI players is explored with public competitions in view. |
 | [D-308](../live-tools.md#d-308) | 2026-12-09 | The Linux port of the native bridge moves up right after the ZIN playtest of 13 December, so that mod campaign runs on the Linux copy get the full tools. The Windows port stays a low priority. |
 | [D-313](../live-tools.md#d-313) | 2026-12-09 | The IC Graphs project is adopted completely and becomes a project of the ecosystem. Its author agreed that the maintainer takes over its development, so its code may be used, changed and released freely. |
+| [D-314](../live-tools.md#d-314) | 2026-12-09 | IC Graphs is folded into HOI4 Live Tools: its viewer and file format move into the analytics, and the daily record of every country is built on our own bridge. Its prebuilt libraries are not used and their source is not requested. |
 
 ## Replaced or expired on this topic
 

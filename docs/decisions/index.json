@@ -7039,6 +7039,24 @@
       "amended_by": []
     },
     {
+      "id": "D-314",
+      "ids": [
+        "D-314"
+      ],
+      "label": "D-314",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "live-tools"
+      ],
+      "rule": "IC Graphs is folded into HOI4 Live Tools: its viewer and file format move into the analytics, and the daily record of every country is built on our own bridge. Its prebuilt libraries are not used and their source is not requested.",
+      "entry": "live-tools.md#d-314",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "FR-2",
       "ids": [
         "FR-2"
