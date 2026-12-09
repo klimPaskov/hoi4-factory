@@ -2944,6 +2944,22 @@
       "amended_by": []
     },
     {
+      "id": "D-302",
+      "ids": [
+        "D-302"
+      ],
+      "label": "D-302",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [],
+      "rule": "How outside tools are adopted: one licence rule, a Blender exporter trial, one shared save reader, comparison with other teams and a monthly scan.",
+      "entry": "operations.md#d-302",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
