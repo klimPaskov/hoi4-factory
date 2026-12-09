@@ -9,7 +9,7 @@ A row is "verified" only when a run on the public install path proves it, and th
 The maintainer films the "From Zero to Hero" tutorial when all of this is true (D-216, D-218):
 
 - [ ] The software and workflow milestones below are implemented, tested and publicly available.
-- [ ] The 3D workflow trailer is finished.
+- [x] The 3D workflow trailer is finished. It is published, by the maintainer's word of 9 December ([D-294](../decisions/operations.md#d-294)).
 - [ ] The ZIN trailer is finished.
 - [ ] The ZIN development video is finished. It is the all-in-one ecosystem trailer, with ZIN as the example mod (D-226).
 - [ ] The planned HOI4 Live Tools videos are finished.

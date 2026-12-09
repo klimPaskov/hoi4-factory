@@ -2871,6 +2871,26 @@
       "amended_by": []
     },
     {
+      "id": "D-294",
+      "ids": [
+        "D-294"
+      ],
+      "label": "D-294",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "trailers-and-video",
+        "machines",
+        "zin"
+      ],
+      "rule": "When lanes compete, three things come first: the install and workflow chain, Live Tools with its native bridge on the Mac, and ZIN. The Live Tools ports to Windows and Linux are not a priority now. The 3D trailer is published.",
+      "entry": "operations.md#d-294",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
@@ -6665,6 +6685,24 @@
       ],
       "rule": "HOI4 Live Tools is the one live game testing solution in every project. No other live-testing integration is installed, offered, recommended or kept as a fallback.",
       "entry": "live-tools.md#d-290",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-295",
+      "ids": [
+        "D-295"
+      ],
+      "label": "D-295",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-09",
+      "status": "in force",
+      "topics": [
+        "live-tools"
+      ],
+      "rule": "Every tool stays open source and free. Decompiled game material is never published and is used privately to build the tools. The maintainer has settled the legal question of native work himself, and agents do not raise it again.",
+      "entry": "live-tools.md#d-295",
       "replaces": [],
       "amended_by": []
     },

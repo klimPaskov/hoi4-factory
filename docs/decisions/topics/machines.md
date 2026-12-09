@@ -61,6 +61,7 @@ Windows, Mac and WSL rules. These are the rules in force on this topic across ev
 | [D-277](../operations.md#d-277) | 2026-12-06 | After the stream of 6 December the 3D models, the agentic 3D workflow and its publish-ready trailer come first. Work goes on until the weekly usage reaches about 99%. Setup 1.0.0 comes second on the PC in the next cycle, and the sessions of that cycle are started and initialized before the allowance ends. On the PC this ends the park of D-270, and HOI4 Live Tools stays with the Mac. |
 | [D-280](../operations.md#d-280) | 2026-12-06 | The Windows game runs for agents at night again, in the standing window of D-33, from the next cycle. |
 | [D-283](../operations.md#d-283) | 2026-12-06 | Work stops cleanly at 99% of the week. When the maintainer has switched to another account and writes one message, the main coordinator starts all prepared work itself. The week's shares are ZIN 35, 3D 25, HOI4 Live Tools on the Mac 20, Setup and the rest 20. |
+| [D-294](../operations.md#d-294) | 2026-12-09 | When lanes compete, three things come first: the install and workflow chain, Live Tools with its native bridge on the Mac, and ZIN. The Live Tools ports to Windows and Linux are not a priority now. The 3D trailer is published. |
 
 ## Replaced or expired on this topic
 
