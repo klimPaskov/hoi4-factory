@@ -52,6 +52,8 @@ The MCP server and the shared Rust engine. These are the rules in force on this 
 | [D-132](../agent-tools.md#d-132) | 2026-11-22 | 4.20.0 ships now. After it, Agent Tools is released only when a large set of changes has landed, new tools were added, or a blocker waits on the new release. Small fixes and Rust pieces merge to main without a release. |
 | [D-146](../agent-tools.md#d-146) | 2026-11-24 | After an Agent Tools release, the Agent Tools worker may repoint the hoi4_agent_tools server in `~/.claude.json` to the new runtime, with a backup, and report it. Nothing else in user-level config. |
 | [D-176](../agent-tools.md#d-176) | 2026-11-28 | Agent Tools also serves the mod in the agent's working folder, even when its config lists other mods, so a new Setup mod works with zero setup (issue 333). |
+| [D-304](../agent-tools.md#d-304) | 2026-12-09 | Map work first measures and fixes what exists, a map is playable only after a check in the game, and two new map inputs are explored afterwards. |
+| [D-305](../agent-tools.md#d-305) | 2026-12-09 | The long-term goal of the calculators is an engine that calculates whole campaigns. For now campaign industry graphs are the balancing tool. |
 
 ## Replaced or expired on this topic
 

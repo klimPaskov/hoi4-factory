@@ -60,3 +60,5 @@ Release cadence, pins and what a promotion involves. These are the rules in forc
 | [D-276](../operations.md#d-276) | 2026-12-06 | Public documentation may state real limits. Trailers, videos and other promotional pieces show none. D-275 covers only its two rows and does not remove the limits other decisions state. |
 | [D-276](../operations.md#d-276) | 2026-12-06 | Public documentation may state real limits, such as the state of HOI4 Live Tools on Linux and Windows. Trailers, videos and other promotional pieces show none. |
 | [D-298](../live-tools.md#d-298) | 2026-12-09 | The engine layer of HOI4 Live Tools moves to its own repository, the engine knowledge registry stays private and grows from the bindings, and a script extender waits until after the public release. |
+| [D-304](../agent-tools.md#d-304) | 2026-12-09 | Map work first measures and fixes what exists, a map is playable only after a check in the game, and two new map inputs are explored afterwards. |
+| [D-305](../agent-tools.md#d-305) | 2026-12-09 | The long-term goal of the calculators is an engine that calculates whole campaigns. For now campaign industry graphs are the balancing tool. |
