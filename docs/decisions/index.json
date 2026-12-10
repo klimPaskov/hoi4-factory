@@ -3248,6 +3248,22 @@
       "amended_by": []
     },
     {
+      "id": "D-344",
+      "ids": [
+        "D-344"
+      ],
+      "label": "D-344",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [],
+      "rule": "The playable prototype page stays a draft for seeing a design, its effects and its tooltips. It gets no editor: moving nodes, arranging a tree and exporting a layout belong to HOI4 Factory later.",
+      "entry": "operations.md#d-344",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
