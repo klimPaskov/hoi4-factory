@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.119, 2026-12-10, Opus for completeness reviews
+
+- CLAUDE.md, Delegation and parallel work, and the coordinate-sessions skill: a review that decides whether work is complete, owned or correctly recorded runs on Opus at medium effort, never on Sonnet, and the cleanup and foundation objective comes first among the four (D-337).
+- Reason and evidence: on 10 December a sweep of 137 decisions for unshipped work was given to a Sonnet packet as bounded work, although its result decides what goes on the open list.
+
 ## 0.2.118, 2026-12-10, Operating standards
 
 - CLAUDE.md, Delegation and parallel work, and the coordinate-sessions skill: a focus set named in the state file, completion before expansion with a three-day rule for branches, messages to the maintainer of at most five lines, a check-in every three hours, decisions kept on the open list until their release is read, fresh sessions that load no history, and machine care owned by the machine watch (D-334, D-335).

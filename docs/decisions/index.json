@@ -3157,6 +3157,24 @@
       "amended_by": []
     },
     {
+      "id": "D-337",
+      "ids": [
+        "D-337"
+      ],
+      "label": "D-337",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "usage-and-pacing"
+      ],
+      "rule": "Getting the work organised comes first among the four objectives of D-334: the cleanup and foundation objective is done before the others take a free lane or slot. A review that decides whether work is complete, owned or correctly recorded (a decision sweep, an audit of the open list, a check of a plan or a readiness list) is judgment work and runs on Opus at medium effort, not on Sonnet. The art asset exception of D-332 stays.",
+      "entry": "operations.md#d-337",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
