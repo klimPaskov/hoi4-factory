@@ -20,6 +20,7 @@ The installer app. These are the rules in force on this topic across every decis
 | [D-180](../setup.md#d-180) | 2026-11-28 | HOI4 Mod Setup 1.0.0 is released only after an end-to-end test of every feature and every step in the app, with nothing broken. |
 | [D-284](../setup.md#d-284) | 2026-12-06 | Setup's component list carries no "Not recommended" label. A component that is not preselected is simply left unticked. |
 | [D-321](../setup.md#d-321) | 2026-12-10 | The installer app is called HOI4 Agentic Setup, replacing D-227. Only user-facing text changed, and the repository, release file names and ids keep `HOI4-Mod-Setup`. |
+| [D-338](../operations.md#d-338) | 2026-12-10 | HOI4 Agentic Setup 1.0.0 is released only when the tools it installs have a clean release of their own. hoi4-imagegen 1.0.0 comes first and Setup 1.0.0 pins it. HOI4 Agent Tools on the Rust server is required as well, unless that rewrite is still far from done, in which case imagegen 1.0.0 is the minimum. |
 
 ## Replaced or expired on this topic
 

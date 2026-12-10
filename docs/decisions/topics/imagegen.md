@@ -30,6 +30,8 @@ Image generation for HOI4 assets. These are the rules in force on this topic acr
 | [D-143](../imagegen.md#d-143) | 2026-11-23 | After a server sign-out the tool opens the sign-in page once and waits up to an hour, sessions notify the maintainer, and he finishes the sign-in. The tool never types or stores credentials. Ships as 0.4.8. |
 | [D-229](../imagegen.md#d-229) | 2026-12-04 | hoi4-imagegen no longer drops to one request at a time for six hours after a 429. It holds for the retry time the server gives, then ramps back up to the configured number, which is 11 at a time by default. This replaces the default of 10 in D-141. A sign-out is not a 429: the tool still stops and reports on a sign-in error (D-143). |
 | [D-333](../imagegen.md#d-333) | 2026-12-10 | hoi4-imagegen gets a clean 1.0.0 release and a lane that owns it until then: every picture kind a mod needs is supported or named as a gap, the tool is efficient, its public text is clean, and it has a proper interface. The interface is two things: a local review page for batches, shared with the kit's gallery and the agentic canvas, and a clear panel for the tool in HOI4 Agentic Setup with sign-in, pacing and any fallback. |
+| [D-338](../operations.md#d-338) | 2026-12-10 | hoi4-imagegen 1.0.0 is released before HOI4 Agentic Setup 1.0.0, which pins it and carries the tool's panel. |
+| [D-339](../imagegen.md#d-339) | 2026-12-10 | hoi4-imagegen 1.0.0 is a clean release with no obvious gap: every picture kind its coverage audit found missing is built before the tag, the two large ones included (equipment designer blueprints with module icons, and a coherent interface reskin set). |
 
 ## Replaced or expired on this topic
 
