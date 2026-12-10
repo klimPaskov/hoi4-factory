@@ -2529,6 +2529,24 @@
       "amended_by": []
     },
     {
+      "id": "D-320",
+      "ids": [
+        "D-320"
+      ],
+      "label": "D-320",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "sessions"
+      ],
+      "rule": "A machine-watch session, not the main coordinator, runs the routine memory, disk, slot and hold checks. It messages the coordinator only on a breach it cannot solve or a choice that is not its own.",
+      "entry": "operations.md#d-320",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-82",
       "ids": [
         "D-82"

@@ -129,6 +129,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-293](../operations.md#d-293) | 2026-12-09 | Urushi development resumes as a parallel workstream under its own coordinator. It is a critical dependency of the tutorial filming, and one milestone register shows both. |
 | [D-299](../operations.md#d-299) | 2026-12-09 | The coordinator runs the consultation briefs in order without waiting for each one, and the video brief goes to the video coordinator. |
 | [D-319](../operations.md#d-319) | 2026-12-10 | Meaningful progress per token is the measure, at a strong pace and with quality kept. Finished work is revisited only for a concrete reason, implementation comes before further analysis, and a coordinator hands over to a fresh one when its context is about half full. |
+| [D-320](../operations.md#d-320) | 2026-12-10 | A machine-watch session, not the main coordinator, runs the routine memory, disk, slot and hold checks. It messages the coordinator only on a breach it cannot solve or a choice that is not its own. |
 
 ## Replaced or expired on this topic
 

@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.116, 2026-12-10, Machine watch
+
+- The coordinate-sessions skill: a machine-watch session on Sonnet or Haiku, with a small status-line script, owns memory, disk, the slot pool, holds and the memory talk with the lanes. The coordinator's check-in reads usage only and no machine figure unless a decision needs it (D-320).
+- Reason and evidence: routine machine checks cost the coordinator's context on every check-in, and D-319 makes progress per token the measure.
+
 ## 0.2.115, 2026-12-10, Progress per token
 
 - CLAUDE.md, Delegation and parallel work, and the coordinate-sessions skill: progress per token is the measure. Finished work is revisited only for a concrete reason, implementation comes before further analysis, a coordinator answers no lane note that changes nothing and hands over when its context is about half full (D-319).
