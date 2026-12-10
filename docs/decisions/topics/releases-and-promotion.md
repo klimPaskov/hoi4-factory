@@ -79,6 +79,7 @@ Release cadence, pins and what a promotion involves. These are the rules in forc
 | [D-340](../imagegen.md#d-340) | 2026-12-10 | hoi4-imagegen 0.5.0 and then 1.0.0 are both released before 12 December 2026, so ZIN has the release for its playtest of 13 December. The lane runs its parts in parallel to meet that date. |
 | [D-341](../operations.md#d-341) | 2026-12-10 | HOI4 Agent Tools must be Rust. The all-Rust server is finished and released by 12 December 2026, under its own Opus lead with the port packets in parallel, and Setup 1.0.0 pins that release. |
 | [D-342](../operations.md#d-342) | 2026-12-10 | The Rust server of HOI4 Agent Tools is released only when it is measurably faster and more reliable than the Node server it replaces, shown per tool on the same inputs. Parity alone does not finish the port. |
+| [D-343](../operations.md#d-343) | 2026-12-10 | The playable prototype page of D-330 is built now, not after the playtest, and it is required before Setup 1.0.0 is released, because the maintainer shows it there. |
 
 ## Replaced or expired on this topic
 

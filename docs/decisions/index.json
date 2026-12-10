@@ -3230,6 +3230,24 @@
       "amended_by": []
     },
     {
+      "id": "D-343",
+      "ids": [
+        "D-343"
+      ],
+      "label": "D-343",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "releases-and-promotion"
+      ],
+      "rule": "The playable prototype page of D-330 is built now, not after the playtest, and it is required before Setup 1.0.0 is released, because the maintainer shows it there.",
+      "entry": "operations.md#d-343",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
