@@ -3258,8 +3258,24 @@
       "since": "2026-12-10",
       "status": "in force",
       "topics": [],
-      "rule": "The playable prototype page stays a draft for seeing a design, its effects and its tooltips. It gets no editor: moving nodes, arranging a tree and exporting a layout belong to HOI4 Factory later.",
+      "rule": "The playable prototype page stays a draft for seeing a design, its effects and its tooltips. It gets basic handling (free roam, movable nodes, layout export, undo, D-345), and a fully responsive editor belongs to HOI4 Factory later.",
       "entry": "operations.md#d-344",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-345",
+      "ids": [
+        "D-345"
+      ],
+      "label": "D-345",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [],
+      "rule": "The tree drafts of the prototype page get basic handling now: free roam, nodes that can be dragged, export of the arranged layout and undo. Only the fully responsive editor waits for HOI4 Factory.",
+      "entry": "operations.md#d-345",
       "replaces": [],
       "amended_by": []
     },
