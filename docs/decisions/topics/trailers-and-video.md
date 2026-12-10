@@ -72,12 +72,14 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-294](../operations.md#d-294) | 2026-12-09 | When lanes compete, three things come first: the install and workflow chain, Live Tools with its native bridge on the Mac, and ZIN. The Live Tools ports to Windows and Linux are not a priority now. The 3D trailer is published. |
 | [D-299](../operations.md#d-299) | 2026-12-09 | The coordinator runs the consultation briefs in order without waiting for each one, and the video brief goes to the video coordinator. |
 | [D-311](../operations.md#d-311) | 2026-12-09 | One workflow serves every user, the channel aims at about one strong video a month with a fair AI campaign as its flagship, the AI mod waits for the release, and both proof mods become public samples. |
+| [D-317](../operations.md#d-317) | 2026-12-10 | The Discord server promo is dropped. No session makes, edits or shows one, and nothing of it goes into another video or text. |
 
 ## Replaced or expired on this topic
 
 - [D-267](../operations.md#d-267): replaced by D-270, 2026-12-05: Live Tools comes first and the other lanes park
 - [D-246](../operations.md#d-246): replaced by D-257, 2026-12-05: ZIN runs on the Mac for the Live Tools videos
 - [D-252](../operations.md#d-252): replaced by D-255, 2026-12-05: the narrator is Algieba
+- [D-301](../operations.md#d-301): replaced by D-317, 2026-12-10: the Discord server promo is dropped
 - [D-287](../3d.md#d-287): replaced by D-288
 - 3D-7: replaced by 3D-14
 - [D-207](../3d.md#d-207): replaced by D-255, 2026-12-05: the narrator is Algieba

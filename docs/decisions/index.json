@@ -2928,19 +2928,23 @@
       "amended_by": []
     },
     {
-      "id": "D-301",
+      "id": "D-317",
       "ids": [
-        "D-301"
+        "D-317"
       ],
-      "label": "D-301",
+      "label": "D-317",
       "file": "operations.md",
       "group": "Issues, machines and outreach",
-      "since": "2026-12-09",
+      "since": "2026-12-10",
       "status": "in force",
-      "topics": [],
-      "rule": "The Discord promo presents ChaosX as the agentic HOI4 modding helper, with its track, the server areas it may show and the invite link fixed.",
-      "entry": "operations.md#d-301",
-      "replaces": [],
+      "topics": [
+        "trailers-and-video"
+      ],
+      "rule": "The Discord server promo is dropped. No session makes, edits or shows one, and nothing of it goes into another video or text.",
+      "entry": "operations.md#d-317",
+      "replaces": [
+        "D-301"
+      ],
       "amended_by": []
     },
     {
@@ -10056,6 +10060,24 @@
       "entry": "operations.md#d-252",
       "replaced_by": [
         "D-255"
+      ],
+      "partial": false
+    },
+    {
+      "id": "D-301",
+      "ids": [
+        "D-301"
+      ],
+      "label": "D-301",
+      "file": "operations.md",
+      "group": "",
+      "since": "",
+      "status": "replaced",
+      "topics": [],
+      "rule": "D-317, 2026-12-10: the Discord server promo is dropped",
+      "entry": "operations.md#d-301",
+      "replaced_by": [
+        "D-317"
       ],
       "partial": false
     },
