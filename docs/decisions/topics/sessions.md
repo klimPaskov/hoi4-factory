@@ -131,6 +131,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-320](../operations.md#d-320) | 2026-12-10 | A machine-watch session, not the main coordinator, runs the routine memory, disk, slot and hold checks. It messages the coordinator only on a breach it cannot solve or a choice that is not its own. |
 | [D-325](../operations.md#d-325) | 2026-12-10 | Until the weekly usage reset of 17 December or his word, only the critical path runs on the Windows PC: Setup 1.0.0, the tutorial gate rows, the Agent Tools re-pin and the night game runner. The video, Urushi and 3D lanes park with a resume note. |
 | [D-326](../operations.md#d-326) | 2026-12-10 | The ZIN major-tree sessions run at most three at a time and the others wait their turn. The total cost of the trees is unchanged, and each 5-hour window keeps room for the critical path of D-325 and the ZIN build chain. The coordinator reports to him again when the week reaches 60 percent. This replaces the last sentence of D-325 on ZIN keeping its own pace. |
+| [D-331](../operations.md#d-331) | 2026-12-10 | The weekly allowance is not rationed: the lanes keep their pace and everything stops cleanly at 90 percent (D-240). When lanes compete the order is the install chain with Setup 1.0.0, then ZIN for the playtest of 13 December, then the 3D military path. Workflow refinements start after 13 December. Once his questions are answered the coordinator continues on its own. |
 
 ## Replaced or expired on this topic
 

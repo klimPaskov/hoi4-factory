@@ -62,6 +62,7 @@ Decisions governing the ZIN mod. These are the rules in force on this topic acro
 | [D-308](../live-tools.md#d-308) | 2026-12-09 | The Linux port of the native bridge moves up right after the ZIN playtest of 13 December, so that mod campaign runs on the Linux copy get the full tools. The Windows port stays a low priority. |
 | [D-324](../live-tools.md#d-324) | 2026-12-10 | ZIN is not run on the Mac for the Live Tools videos. The required film is the cut of the fair AI campaign stream, on the base game or a public mod. Amends D-257. |
 | [D-326](../operations.md#d-326) | 2026-12-10 | The ZIN major-tree sessions run at most three at a time and the others wait their turn. The total cost of the trees is unchanged, and each 5-hour window keeps room for the critical path of D-325 and the ZIN build chain. The coordinator reports to him again when the week reaches 60 percent. This replaces the last sentence of D-325 on ZIN keeping its own pace. |
+| [D-331](../operations.md#d-331) | 2026-12-10 | The weekly allowance is not rationed: the lanes keep their pace and everything stops cleanly at 90 percent (D-240). When lanes compete the order is the install chain with Setup 1.0.0, then ZIN for the playtest of 13 December, then the 3D military path. Workflow refinements start after 13 December. Once his questions are answered the coordinator continues on its own. |
 
 ## Replaced or expired on this topic
 

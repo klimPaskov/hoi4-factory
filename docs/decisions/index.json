@@ -3062,6 +3062,25 @@
       "amended_by": []
     },
     {
+      "id": "D-331",
+      "ids": [
+        "D-331"
+      ],
+      "label": "D-331",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "zin"
+      ],
+      "rule": "The weekly allowance is not rationed: the lanes keep their pace and everything stops cleanly at 90 percent (D-240). When lanes compete the order is the install chain with Setup 1.0.0, then ZIN for the playtest of 13 December, then the 3D military path. Workflow refinements start after 13 December. Once his questions are answered the coordinator continues on its own.",
+      "entry": "operations.md#d-331",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
@@ -6292,6 +6311,24 @@
       ],
       "rule": "A broad prompt asks the user at four checkpoints by default. The duplicate image code of the kit merges into the image tool, crash reading is a small item, and reusable mechanic libraries wait.",
       "entry": "kit.md#d-309",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-330",
+      "ids": [
+        "D-330"
+      ],
+      "label": "D-330",
+      "file": "kit.md",
+      "group": "Agents, art and other projects",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "kit"
+      ],
+      "rule": "The playable prototype page of D-303 reaches further: decision categories and missions, balance of power, balance sheets, focus trees and research trees also get a page before script is written, and the page is dynamic wherever that is possible.",
+      "entry": "kit.md#d-330",
       "replaces": [],
       "amended_by": []
     },

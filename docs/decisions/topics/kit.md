@@ -43,6 +43,7 @@ The Agentic HOI4 Modding kit, its skills and wiki. These are the rules in force 
 | [D-208](../kit.md#d-208) | 2026-12-04 | The kit ships its Codex configuration with no approval prompts and full access on purpose, so everything works out of the box without surprise restrictions. This is intended and is not raised with the maintainer again. Reviews record it as a known, accepted setting. |
 | [D-303](../kit.md#d-303) | 2026-12-09 | A substantial new mechanic is shown first as a playable prototype page, then as the rendered game window, and is held to a depth check. One land-combat calculator is explored. |
 | [D-309](../kit.md#d-309) | 2026-12-09 | A broad prompt asks the user at four checkpoints by default. The duplicate image code of the kit merges into the image tool, crash reading is a small item, and reusable mechanic libraries wait. |
+| [D-330](../kit.md#d-330) | 2026-12-10 | The playable prototype page of D-303 reaches further: decision categories and missions, balance of power, balance sheets, focus trees and research trees also get a page before script is written, and the page is dynamic wherever that is possible. |
 
 ## Replaced or expired on this topic
 
