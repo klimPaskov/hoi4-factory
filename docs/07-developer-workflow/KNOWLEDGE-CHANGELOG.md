@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.112, 2026-12-10, a harness builds its environment inside the container
+
+- CLAUDE.md, External services, outside model services: a harness builds its virtual environment, installs and caches inside the container and never copies host-built ones in.
+- Reason and evidence: scenario 11 of the end-to-end gate failed twice, because a `.venv` made on the host held the account name in its paths and the container's name check stopped the run before any call (`.work/gate-rows/e2e/s11`).
+
 ## 0.2.111, 2026-12-09, current tools first and the consultation
 
 - CLAUDE.md, Purpose and authority: the current tools come first and HOI4 Factory is the experimental long-term destination (D-291). The ecosystem consultation is not permission to implement (D-292).
