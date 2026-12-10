@@ -3212,6 +3212,24 @@
       "amended_by": []
     },
     {
+      "id": "D-342",
+      "ids": [
+        "D-342"
+      ],
+      "label": "D-342",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "releases-and-promotion"
+      ],
+      "rule": "The Rust server of HOI4 Agent Tools is released only when it is measurably faster and more reliable than the Node server it replaces, shown per tool on the same inputs. Parity alone does not finish the port.",
+      "entry": "operations.md#d-342",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"
