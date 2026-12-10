@@ -69,6 +69,7 @@ Release cadence, pins and what a promotion involves. These are the rules in forc
 | [D-312](../operations.md#d-312) | 2026-12-09 | The final portfolio of the ecosystem consultation is approved as written: finish and release what exists first, the Live Tools bridge and analytics in parallel, then the campaign calculation engine and our own optional script extender after the release. Four new items may start before the release. |
 | [D-313](../live-tools.md#d-313) | 2026-12-09 | The IC Graphs project is adopted completely and becomes a project of the ecosystem. Its author agreed that the maintainer takes over its development, so its code may be used, changed and released freely. |
 | [D-321](../setup.md#d-321) | 2026-12-10 | The installer app is called HOI4 Agentic Setup, replacing D-227. Only user-facing text changed, and the repository, release file names and ids keep `HOI4-Mod-Setup`. |
+| [D-333](../imagegen.md#d-333) | 2026-12-10 | hoi4-imagegen gets a clean 1.0.0 release and a lane that owns it until then: every picture kind a mod needs is supported or named as a gap, the tool is efficient, its public text is clean, and it has a proper interface. The interface is two things: a local review page for batches, shared with the kit's gallery and the agentic canvas, and a clear panel for the tool in HOI4 Agentic Setup with sign-in, pacing and any fallback. |
 
 ## Replaced or expired on this topic
 

@@ -52,6 +52,7 @@ Weekly usage, session limits, model and effort choices. These are the rules in f
 | [D-289](../operations.md#d-289) | 2026-12-06 | If the trailer lane runs out of usage, its quality loop continues overnight on his Anthropic API key, capped at 80 dollars in total, until the 3D trailer is delivered or 09:00. One night only. |
 | [D-325](../operations.md#d-325) | 2026-12-10 | Until the weekly usage reset of 17 December or his word, only the critical path runs on the Windows PC: Setup 1.0.0, the tutorial gate rows, the Agent Tools re-pin and the night game runner. The video, Urushi and 3D lanes park with a resume note. |
 | [D-332](../operations.md#d-332) | 2026-12-10 | No review of art assets (pictures, icons, textures, 3D models) runs on Opus. A judgment review of an asset goes to Sonnet at low or medium effort, and a mechanical check to Haiku. This narrows D-318 for assets only: fresh reviewers of video and public text stay as D-318 says. |
+| [D-333](../imagegen.md#d-333) | 2026-12-10 | hoi4-imagegen gets a clean 1.0.0 release and a lane that owns it until then: every picture kind a mod needs is supported or named as a gap, the tool is efficient, its public text is clean, and it has a proper interface. The interface is two things: a local review page for batches, shared with the kit's gallery and the agentic canvas, and a clear panel for the tool in HOI4 Agentic Setup with sign-in, pacing and any fallback. |
 
 ## Replaced or expired on this topic
 

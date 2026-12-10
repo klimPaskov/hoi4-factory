@@ -7676,6 +7676,26 @@
       "amended_by": []
     },
     {
+      "id": "D-333",
+      "ids": [
+        "D-333"
+      ],
+      "label": "D-333",
+      "file": "imagegen.md",
+      "group": "Usage and cost",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "usage-and-pacing",
+        "releases-and-promotion",
+        "imagegen"
+      ],
+      "rule": "hoi4-imagegen gets a clean 1.0.0 release and a lane that owns it until then: every picture kind a mod needs is supported or named as a gap, the tool is efficient, its public text is clean, and it has a proper interface. The interface is two things: a local review page for batches, shared with the kit's gallery and the agentic canvas, and a clear panel for the tool in HOI4 Agentic Setup with sign-in, pacing and any fallback.",
+      "entry": "imagegen.md#d-333",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-55",
       "ids": [
         "D-55"
