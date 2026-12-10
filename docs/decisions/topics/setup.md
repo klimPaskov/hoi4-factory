@@ -19,3 +19,8 @@ The installer app. These are the rules in force on this topic across every decis
 | [D-97](../setup.md#d-97) | 2026-11-21 | Setup's audit check may pass only advisories on a short reviewed list in its repository, as Agent Tools does (D-80). The list starts with the dev-only picomatch advisory that has no fix. |
 | [D-180](../setup.md#d-180) | 2026-11-28 | HOI4 Mod Setup 1.0.0 is released only after an end-to-end test of every feature and every step in the app, with nothing broken. |
 | [D-284](../setup.md#d-284) | 2026-12-06 | Setup's component list carries no "Not recommended" label. A component that is not preselected is simply left unticked. |
+| [D-321](../setup.md#d-321) | 2026-12-10 | The installer app is called HOI4 Agentic Setup, replacing D-227. Only user-facing text changed, and the repository, release file names and ids keep `HOI4-Mod-Setup`. |
+
+## Replaced or expired on this topic
+
+- [D-227](../operations.md#d-227): replaced by D-321, 2026-12-10: the app is called HOI4 Agentic Setup

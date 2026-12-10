@@ -1358,25 +1358,6 @@
       "amended_by": []
     },
     {
-      "id": "D-227",
-      "ids": [
-        "D-227"
-      ],
-      "label": "D-227",
-      "file": "operations.md",
-      "group": "Sessions and coordination",
-      "since": "2026-12-04",
-      "status": "in force",
-      "topics": [
-        "sessions",
-        "money-keys-privacy"
-      ],
-      "rule": "HOI4 Mod Setup keeps its name at 1.0. The two shortlists of new names are closed and no lane spends more time on a rename.",
-      "entry": "operations.md#d-227",
-      "replaces": [],
-      "amended_by": []
-    },
-    {
       "id": "D-228",
       "ids": [
         "D-228"
@@ -1888,12 +1869,14 @@
         "machines",
         "zin"
       ],
-      "rule": "The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn.",
+      "rule": "The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers, with the Claude Code desktop app. Amended by D-324: ZIN is not run on the Mac for them, and the required film is the cut of the fair AI campaign stream. D-246 is withdrawn.",
       "entry": "operations.md#d-257",
       "replaces": [
         "D-246"
       ],
-      "amended_by": []
+      "amended_by": [
+        "D-324"
+      ]
     },
     {
       "id": "D-258",
@@ -6517,6 +6500,27 @@
       "amended_by": []
     },
     {
+      "id": "D-321",
+      "ids": [
+        "D-321"
+      ],
+      "label": "D-321",
+      "file": "setup.md",
+      "group": "",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "releases-and-promotion",
+        "setup"
+      ],
+      "rule": "The installer app is called HOI4 Agentic Setup, replacing D-227. Only user-facing text changed, and the repository, release file names and ids keep `HOI4-Mod-Setup`.",
+      "entry": "setup.md#d-321",
+      "replaces": [
+        "D-227"
+      ],
+      "amended_by": []
+    },
+    {
       "id": "D-15",
       "ids": [
         "D-15"
@@ -7113,6 +7117,27 @@
       ],
       "rule": "The public AI campaign stream waits for a private campaign in which France, Barbarossa, Sealion and the other major operations all succeed with the real mechanisms, and it runs only on a Saturday or Sunday on the maintainer's word.",
       "entry": "live-tools.md#d-316",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-324",
+      "ids": [
+        "D-324"
+      ],
+      "label": "D-324",
+      "file": "live-tools.md",
+      "group": "",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "trailers-and-video",
+        "machines",
+        "zin",
+        "live-tools"
+      ],
+      "rule": "ZIN is not run on the Mac for the Live Tools videos. The required film is the cut of the fair AI campaign stream, on the base game or a public mod. Amends D-257.",
+      "entry": "live-tools.md#d-324",
       "replaces": [],
       "amended_by": []
     },
@@ -9550,6 +9575,25 @@
       "amended_by": []
     },
     {
+      "id": "D-323",
+      "ids": [
+        "D-323"
+      ],
+      "label": "D-323",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "money-keys-privacy",
+        "3d-route"
+      ],
+      "rule": "A small first version of the agentic canvas of D-281 is built now, as an exception to the feature freeze, by the 3D lane after the mounted lancer. It stays a local page extending the kit's preview gallery and is no new project.",
+      "entry": "3d.md#d-323",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-45",
       "ids": [
         "D-45"
@@ -9564,6 +9608,25 @@
       ],
       "rule": "Until about 2026-11-22 the mods are test beds for the tool push. Agents start no new mod content. Approved work such as D-29 finishes.",
       "entry": "mods.md#d-45",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-322",
+      "ids": [
+        "D-322"
+      ],
+      "label": "D-322",
+      "file": "mods.md",
+      "group": "Chaos Redux",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "chaos-redux",
+        "quality"
+      ],
+      "rule": "Testing the submod workflow against other large mods is dropped. The Chaos Redux with Kaiserreich test stays the one compatibility benchmark (D-206).",
+      "entry": "mods.md#d-322",
       "replaces": [],
       "amended_by": []
     },
@@ -10063,6 +10126,24 @@
       "rule": "D-236, 2026-12-05: work continues on a second account",
       "entry": "operations.md#d-209",
       "replaced_by": [],
+      "partial": false
+    },
+    {
+      "id": "D-227",
+      "ids": [
+        "D-227"
+      ],
+      "label": "D-227",
+      "file": "operations.md",
+      "group": "",
+      "since": "",
+      "status": "replaced",
+      "topics": [],
+      "rule": "D-321, 2026-12-10: the app is called HOI4 Agentic Setup",
+      "entry": "operations.md#d-227",
+      "replaced_by": [
+        "D-321"
+      ],
       "partial": false
     },
     {

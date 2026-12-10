@@ -58,7 +58,7 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-253](../operations.md#d-253) | 2026-12-05 | The 3D workflow trailer shows the whole making of a 3D model, from nothing to the unit in the game, as one dramatized run. It need not be exact in every step, but every interface in it is shown one to one. |
 | [D-255](../operations.md#d-255) | 2026-12-05 | The narrator is the Gemini voice Algieba. It replaces Sadaltager for the Live Tools videos and the 3D workflow trailer. The 3D trailer's delivery is still picked from three samples. |
 | [D-256](../operations.md#d-256) | 2026-12-05 | The 3D workflow trailer is narrated by Algieba in the authoritative delivery, the second of the three samples. |
-| [D-257](../operations.md#d-257) | 2026-12-05 | The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers. They show the Claude Code desktop app and the actual ZIN mod. For them ZIN is run on the Mac after all, and filming starts on the Windows-ready build of 5 December. D-246 is withdrawn. |
+| [D-257](../operations.md#d-257) | 2026-12-05 | The Live Tools videos are redone as high-budget productions in the look of the maintainer's earlier trailers, with the Claude Code desktop app. Amended by D-324: ZIN is not run on the Mac for them, and the required film is the cut of the fair AI campaign stream. D-246 is withdrawn. |
 | [D-265](../operations.md#d-265) | 2026-12-05 | The tutorial is filmed only when the whole roadmap gate is true, not on a fixed day. The rehearsal covers the 3D step on a clean install with the maintainer's own Tripo sign-in. The 3D workflow trailer shows Tripo on its website. |
 | [D-270](../operations.md#d-270) | 2026-12-05 | HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos. Every other lane finishes the step in hand, pushes its work, writes its resume note and stops, and continues when Live Tools is finished and its videos are published. Only ZIN's asset work keeps running beside it. |
 | [D-270](../operations.md#d-270) | 2026-12-05 | HOI4 Live Tools is the first priority. The remaining weekly usage goes to Live Tools development and its videos, and every other lane is parked until Live Tools is finished and its videos are published. Only ZIN asset work runs beside it. |
@@ -74,6 +74,7 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-299](../operations.md#d-299) | 2026-12-09 | The coordinator runs the consultation briefs in order without waiting for each one, and the video brief goes to the video coordinator. |
 | [D-311](../operations.md#d-311) | 2026-12-09 | One workflow serves every user, the channel aims at about one strong video a month with a fair AI campaign as its flagship, the AI mod waits for the release, and both proof mods become public samples. |
 | [D-317](../operations.md#d-317) | 2026-12-10 | The Discord server promo is dropped. No session makes, edits or shows one, and nothing of it goes into another video or text. |
+| [D-324](../live-tools.md#d-324) | 2026-12-10 | ZIN is not run on the Mac for the Live Tools videos. The required film is the cut of the fair AI campaign stream, on the base game or a public mod. Amends D-257. |
 
 ## Replaced or expired on this topic
 

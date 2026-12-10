@@ -106,6 +106,7 @@ The kit's 3D route, models, animation and review rules. These are the rules in f
 | [D-286](../3d.md#d-286) | 2026-12-06 | The 3D workflow trailer shows every model the project has made, ZIN models and imperfect ones included, each in the animation or static pose and at the distance that looks good. Only a model regarded as completely unacceptable stays out. |
 | [D-288](../3d.md#d-288) | 2026-12-06 | The workflow section of the 3D trailer is not shortened and may run longer if needed. All six steps stay. |
 | [D-315](../3d.md#d-315) | 2026-12-09 | Tripo credits for the maintainer own models may be spent without asking him first when a press is truly needed. Free steps still come first, and every press is logged with its amount. |
+| [D-323](../3d.md#d-323) | 2026-12-10 | A small first version of the agentic canvas of D-281 is built now, as an exception to the feature freeze, by the 3D lane after the mounted lancer. It stays a local page extending the kit's preview gallery and is no new project. |
 
 ## Replaced or expired on this topic
 

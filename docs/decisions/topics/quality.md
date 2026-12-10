@@ -41,6 +41,7 @@ Quality bars, acceptance and benchmark rules. These are the rules in force on th
 | [D-264](../operations.md#d-264) | 2026-12-05 | Setup 1.0.0: one session works the acceptance lines that had no owner overnight, and the maintainer decides in the morning, line by line, what ships as a stated limit. The macOS hand check runs with his own two security clicks and a session on the Mac for the other steps. |
 | [D-272](../operations.md#d-272) | 2026-12-05 | HOI4 Mod Setup 1.0.0 is cut only after both faults of the acceptance run are fixed: the conflict screen a returning Codex user meets on an untouched project, and the three modified files right after a new mod's first commit. |
 | [D-291](../factory.md#d-291) | 2026-12-09 | Current tools first, HOI4 Factory later. Factory is the experimental long-term destination, and any work on it is separately approved with readiness gates. |
+| [D-322](../mods.md#d-322) | 2026-12-10 | Testing the submod workflow against other large mods is dropped. The Chaos Redux with Kaiserreich test stays the one compatibility benchmark (D-206). |
 
 ## Replaced or expired on this topic
 

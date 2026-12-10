@@ -8,6 +8,7 @@ Decisions recorded for the maintainer's own mods, Chaos Redux and ZIN. New decis
 |---|---|---|---|
 | D-45 | 2026-11-08 | Until about 2026-11-22 the mods are test beds for the tool push. Agents start no new mod content. Approved work such as D-29 finishes. | [below](#d-45) |
 | **Chaos Redux** | | | |
+| D-322 | 2026-12-10 | Testing the submod workflow against other large mods is dropped. The Chaos Redux with Kaiserreich test stays the one compatibility benchmark (D-206). | [below](#d-322) |
 | S04-1, M-14 | 2026-11-06 | The chaosx.visual_revision and chaosx.focus_country_assets tools live in a private plugin in the private chaos-redux-vault repository, not in the public Chaos-Redux repository. See agent-tools. | [expansion record](../08-expansion-research/00-decision-record.md) |
 | 3D-15 | 2026-11-08 | Every Chaos Redux unit re-animated on the night of 2026-11-06 returns to its earlier version and is redone later through the tools-and-presets route, now with Tripo. The trailer follows D-56 in [3D](3d.md#decisions). | [expansion record](../08-expansion-research/00-decision-record.md) |
 | W0-1 | 2026-11-02 | Chaos Redux checks report, as a warning only, when its hoi4_wiki snapshot is behind the kit's, and name the refresh command. | [expansion record](../08-expansion-research/00-decision-record.md) |
@@ -32,6 +33,7 @@ New entries go here in full, oldest first.
 | ID | Date | Question | Decision |
 |---|---|---|---|
 | <a id="d-45"></a>D-45 | 2026-11-08 | What do agents do in Chaos Redux and ZIN until about 2026-11-22? | The mods serve as test beds: benchmarks, dogfooding and fixtures for the tool push. Agents start no new mod content in either mod. Work already approved, such as D-29, finishes, and the ZIN work the maintainer runs through the ZIN lead and their own workers continues as they direct it. Maintainer decision |
+| <a id="d-322"></a>D-322 | 2026-12-10 | The audit of 10 December found his request to test the submod workflow against other large overhaul mods with no owner. What happens to it? | Testing the submod workflow against other large mods besides Kaiserreich is dropped. He had asked for such tests against several other large overhaul mods. The Chaos Redux with Kaiserreich test stays the one compatibility benchmark ([D-206](kit.md#d-206)). No lane spends time on other mods. Maintainer decision. |
 
 ## Replaced or expired
 

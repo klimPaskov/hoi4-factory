@@ -37,6 +37,7 @@ In-game testing. These are the rules in force on this topic across every decisio
 | [D-313](../live-tools.md#d-313) | 2026-12-09 | The IC Graphs project is adopted completely and becomes a project of the ecosystem. Its author agreed that the maintainer takes over its development, so its code may be used, changed and released freely. |
 | [D-314](../live-tools.md#d-314) | 2026-12-09 | IC Graphs is folded into HOI4 Live Tools: its viewer and file format move into the analytics, and the daily record of every country is built on our own bridge. Its prebuilt libraries are not used and their source is not requested. |
 | [D-316](../live-tools.md#d-316) | 2026-12-09 | The public AI campaign stream waits for a private campaign in which France, Barbarossa, Sealion and the other major operations all succeed with the real mechanisms, and it runs only on a Saturday or Sunday on the maintainer's word. |
+| [D-324](../live-tools.md#d-324) | 2026-12-10 | ZIN is not run on the Mac for the Live Tools videos. The required film is the cut of the fair AI campaign stream, on the base game or a public mod. Amends D-257. |
 
 ## Replaced or expired on this topic
 
