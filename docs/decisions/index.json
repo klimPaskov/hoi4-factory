@@ -9634,6 +9634,63 @@
       "amended_by": []
     },
     {
+      "id": "D-327",
+      "ids": [
+        "D-327"
+      ],
+      "label": "D-327",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "money-keys-privacy",
+        "3d-route"
+      ],
+      "rule": "Reliable production of military units is the first priority of the 3D workflow: infantry, tanks, aircraft, ships, artillery, cavalry and mechanised vehicles, in batches, by the cheapest route that gives an equally good result. The 3D lane resumes on 10 December and works on the military path first. The mounted lancer and the first canvas follow.",
+      "entry": "3d.md#d-327",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-328",
+      "ids": [
+        "D-328"
+      ],
+      "label": "D-328",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "money-keys-privacy",
+        "3d-route"
+      ],
+      "rule": "A variant of a finished unit is made without regenerating the model: a newly made texture on the same mesh, or separate parts swapped on the same rig. A tint or filter stays forbidden. This amends D-86 for variants.",
+      "entry": "3d.md#d-328",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-329",
+      "ids": [
+        "D-329"
+      ],
+      "label": "D-329",
+      "file": "3d.md",
+      "group": "Surfaces, budget and review",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "money-keys-privacy",
+        "3d-route"
+      ],
+      "rule": "One bounded trial binds a new infantry mesh to a vanilla infantry skeleton and plays vanilla clips on it, judged beside the armed route. It is a freeze exception for this one trial.",
+      "entry": "3d.md#d-329",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-45",
       "ids": [
         "D-45"

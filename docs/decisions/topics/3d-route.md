@@ -107,6 +107,9 @@ The kit's 3D route, models, animation and review rules. These are the rules in f
 | [D-288](../3d.md#d-288) | 2026-12-06 | The workflow section of the 3D trailer is not shortened and may run longer if needed. All six steps stay. |
 | [D-315](../3d.md#d-315) | 2026-12-09 | Tripo credits for the maintainer own models may be spent without asking him first when a press is truly needed. Free steps still come first, and every press is logged with its amount. |
 | [D-323](../3d.md#d-323) | 2026-12-10 | A small first version of the agentic canvas of D-281 is built now, as an exception to the feature freeze, by the 3D lane after the mounted lancer. It stays a local page extending the kit's preview gallery and is no new project. |
+| [D-327](../3d.md#d-327) | 2026-12-10 | Reliable production of military units is the first priority of the 3D workflow: infantry, tanks, aircraft, ships, artillery, cavalry and mechanised vehicles, in batches, by the cheapest route that gives an equally good result. The 3D lane resumes on 10 December and works on the military path first. The mounted lancer and the first canvas follow. |
+| [D-328](../3d.md#d-328) | 2026-12-10 | A variant of a finished unit is made without regenerating the model: a newly made texture on the same mesh, or separate parts swapped on the same rig. A tint or filter stays forbidden. This amends D-86 for variants. |
+| [D-329](../3d.md#d-329) | 2026-12-10 | One bounded trial binds a new infantry mesh to a vanilla infantry skeleton and plays vanilla clips on it, judged beside the armed route. It is a freeze exception for this one trial. |
 
 ## Replaced or expired on this topic
 
