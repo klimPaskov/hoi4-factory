@@ -36,7 +36,7 @@
     },
     {
       "name": "coordinate-sessions",
-      "description": "Use only when the maintainer explicitly asks a session to coordinate large work that runs as many parallel sessions across the HOI4 projects. Run one coordinator that starts, answers, resumes and archives the work sessions, keep the state file and its open list current through an hourly check-in, and hand over to a fresh coordinator when its context grows long."
+      "description": "Use only when the maintainer explicitly asks a session to coordinate large work that runs as many parallel sessions across the HOI4 projects. Run one coordinator that starts, answers, resumes and archives the work sessions, keep the state file and its open list current through a check-in every three hours, and hand over to a fresh coordinator when its context grows long."
     },
     {
       "name": "prepare-promotion-release",

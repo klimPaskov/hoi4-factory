@@ -1,6 +1,6 @@
 ---
 name: coordinate-sessions
-description: "Use only when the maintainer explicitly asks a session to coordinate large work that runs as many parallel sessions across the HOI4 projects. Run one coordinator that starts, answers, resumes and archives the work sessions, keep the state file and its open list current through an hourly check-in, and hand over to a fresh coordinator when its context grows long."
+description: "Use only when the maintainer explicitly asks a session to coordinate large work that runs as many parallel sessions across the HOI4 projects. Run one coordinator that starts, answers, resumes and archives the work sessions, keep the state file and its open list current through a check-in every three hours, and hand over to a fresh coordinator when its context grows long."
 disable-model-invocation: true
 ---
 
@@ -25,9 +25,9 @@ Use this workflow only when the maintainer explicitly asks a session to coordina
 
 The private status page of D-31 is no longer kept. The maintainer follows the work through the coordinator's messages and its batches of questions, and the state file with its open list is the coordinators' own record. Do not make or refresh a page unless he asks for one again.
 
-### Hourly check-in
+### Check-in every three hours (D-335)
 
-Schedule one recurring check-in in the coordinator with `CronCreate`, at an off minute such as `13 * * * *`. A schedule lives only as long as its session and expires after 7 days, so a new coordinator schedules its own. Run it hourly while work sessions are live. When every session is idle, archived or waiting on the maintainer, replace it with a check-in every three hours (`13 */3 * * *`), and switch back when work resumes (D-48). Each check-in:
+Schedule one recurring check-in in the coordinator with `CronCreate`, at an off minute such as `13 */3 * * *`. A schedule lives only as long as its session and expires after 7 days, so a new coordinator schedules its own. Run it hourly while work sessions are live. When every session is idle, archived or waiting on the maintainer, replace it with a check-in every three hours (`13 */3 * * *`), and switch back when work resumes (D-48). Each check-in:
 
 1. Reads usage (`get_usage`) and reports it. It reads no machine figure unless a decision needs it, because the machine watch owns free disk and memory (D-320). Usage does not stop new sessions: the work may use the weekly limit until it runs out (D-125, which replaced D-39's 80% line).
 2. Reads each session's state with `list_sessions` and the end of its transcript with `list_events`. It sends one short resume message to each session a crash paused, staggering heavy jobs (Blender, the game, Rust builds) so only one runs at a time. It archives sessions that reported done.

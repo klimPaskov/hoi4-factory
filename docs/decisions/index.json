@@ -3100,6 +3100,63 @@
       "amended_by": []
     },
     {
+      "id": "D-334",
+      "ids": [
+        "D-334"
+      ],
+      "label": "D-334",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "releases-and-promotion",
+        "zin"
+      ],
+      "rule": "Until HOI4 Agentic Setup 1.0.0 is released and the ZIN playtest of 13 December is done, four objectives are active and nothing else: Setup 1.0.0 with the tutorial gate, the ZIN playtest build with the image tool fix 0.4.9, hoi4-imagegen 1.0.0, and cleanup and foundation. Every other item is parked, and one parked item starts each time an active one finishes, 3D military units first. This replaces the order of D-331 and parks the 3D work that D-327 had resumed.",
+      "entry": "operations.md#d-334",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-335",
+      "ids": [
+        "D-335"
+      ],
+      "label": "D-335",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "releases-and-promotion",
+        "machines"
+      ],
+      "rule": "Operating standards for every coordinator and lane on both machines: a small focus set, completion before expansion, messages to the maintainer of at most five lines, a check-in every three hours, one open list that keeps a decision until its release is installed, sessions that start from a short foundation and are archived when parked, and memory, disk, WSL and worktree care done automatically by the machine watch.",
+      "entry": "operations.md#d-335",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-336",
+      "ids": [
+        "D-336"
+      ],
+      "label": "D-336",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "zin"
+      ],
+      "rule": "Until the playtest of 13 December the ZIN family runs only what the playtest build needs. Its lead parks every other lane with a resume note, and at most three ZIN sessions work at a time in total, trees included. This tightens D-326.",
+      "entry": "operations.md#d-336",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"

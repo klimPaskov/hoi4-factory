@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.118, 2026-12-10, Operating standards
+
+- CLAUDE.md, Delegation and parallel work, and the coordinate-sessions skill: a focus set named in the state file, completion before expansion with a three-day rule for branches, messages to the maintainer of at most five lines, a check-in every three hours, decisions kept on the open list until their release is read, fresh sessions that load no history, and machine care owned by the machine watch (D-334, D-335).
+- Reason and evidence: on 10 December the 5-hour usage window ran out twice, 38 worktrees had accumulated, and the fix of D-229 had stayed unreleased for six days with no owner.
+
 ## 0.2.117, 2026-12-10, No Opus reviews of art assets
 
 - CLAUDE.md, Delegation and parallel work, and the coordinate-sessions skill: a review of an art asset (picture, icon, texture, 3D model) never runs on Opus (D-332). A judgment review goes to Sonnet at low or medium effort and a mechanical check to Haiku. Reviews of video and public text keep D-318.

@@ -66,6 +66,7 @@ Windows, Mac and WSL rules. These are the rules in force on this topic across ev
 | [D-308](../live-tools.md#d-308) | 2026-12-09 | The Linux port of the native bridge moves up right after the ZIN playtest of 13 December, so that mod campaign runs on the Linux copy get the full tools. The Windows port stays a low priority. |
 | [D-324](../live-tools.md#d-324) | 2026-12-10 | ZIN is not run on the Mac for the Live Tools videos. The required film is the cut of the fair AI campaign stream, on the base game or a public mod. Amends D-257. |
 | [D-325](../operations.md#d-325) | 2026-12-10 | Until the weekly usage reset of 17 December or his word, only the critical path runs on the Windows PC: Setup 1.0.0, the tutorial gate rows, the Agent Tools re-pin and the night game runner. The video, Urushi and 3D lanes park with a resume note. |
+| [D-335](../operations.md#d-335) | 2026-12-10 | Operating standards for every coordinator and lane on both machines: a small focus set, completion before expansion, messages to the maintainer of at most five lines, a check-in every three hours, one open list that keeps a decision until its release is installed, sessions that start from a short foundation and are archived when parked, and memory, disk, WSL and worktree care done automatically by the machine watch. |
 
 ## Replaced or expired on this topic
 
