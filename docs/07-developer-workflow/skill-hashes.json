@@ -62,15 +62,15 @@
     {
       "name": "coordinate-sessions",
       "source": "docs/07-developer-workflow/skill-workflows/coordinate-sessions/BODY.md",
-      "body_sha256": "da9df3a3846fa3e89eee8bef5fa26ccffb7c083889c729df331811a300d25362",
+      "body_sha256": "c02effa7b8e9f6a775e305e373dd524c8262fe5b47e407e932dffc1a1bb49fa4",
       "generated": [
         {
           "path": ".claude/skills/coordinate-sessions/SKILL.md",
-          "sha256": "e1a416106b8cb219719a72d7a813f527d2158d91b61b183633f6e4f8e04079d1"
+          "sha256": "95f937fd8712909c930976b0338c18c01a6b6950b3ebd9ec132a565ad7f14527"
         },
         {
           "path": ".codex/skills/coordinate-sessions/SKILL.md",
-          "sha256": "43181add2f91d23e6375e7b18580b4a9164442c104be67a4c0d39a21d1ebcf41"
+          "sha256": "2b103e16fc134fb092e3ac0093cbe195ac66abfc2c153e094adebe6b830ae839"
         },
         {
           "path": ".codex/skills/coordinate-sessions/agents/openai.yaml",
@@ -78,7 +78,7 @@
         },
         {
           "path": ".agents/skills/coordinate-sessions/SKILL.md",
-          "sha256": "43181add2f91d23e6375e7b18580b4a9164442c104be67a4c0d39a21d1ebcf41"
+          "sha256": "2b103e16fc134fb092e3ac0093cbe195ac66abfc2c153e094adebe6b830ae839"
         },
         {
           "path": ".agents/skills/coordinate-sessions/agents/openai.yaml",
@@ -89,15 +89,15 @@
     {
       "name": "delegate-parallel-work",
       "source": "docs/07-developer-workflow/skill-workflows/delegate-parallel-work/BODY.md",
-      "body_sha256": "19bf1cd43c1bd5d19e3f58a64403614359c166c01006ddf31cd086c94259fa53",
+      "body_sha256": "89dc3d4e4c3352a70a858d64306de1fc23c50a5ad9d2fcc719f5cac3fd816a96",
       "generated": [
         {
           "path": ".claude/skills/delegate-parallel-work/SKILL.md",
-          "sha256": "b2d14094dbd70b2eb9b1ca83296a251a6e2026dc341b65863de160127765fc3c"
+          "sha256": "3b0bff17857276c103d28bcef49a6d2891863f47c68f6bcb1810248b08129155"
         },
         {
           "path": ".codex/skills/delegate-parallel-work/SKILL.md",
-          "sha256": "b2d14094dbd70b2eb9b1ca83296a251a6e2026dc341b65863de160127765fc3c"
+          "sha256": "3b0bff17857276c103d28bcef49a6d2891863f47c68f6bcb1810248b08129155"
         },
         {
           "path": ".codex/skills/delegate-parallel-work/agents/openai.yaml",
@@ -105,7 +105,7 @@
         },
         {
           "path": ".agents/skills/delegate-parallel-work/SKILL.md",
-          "sha256": "b2d14094dbd70b2eb9b1ca83296a251a6e2026dc341b65863de160127765fc3c"
+          "sha256": "3b0bff17857276c103d28bcef49a6d2891863f47c68f6bcb1810248b08129155"
         },
         {
           "path": ".agents/skills/delegate-parallel-work/agents/openai.yaml",

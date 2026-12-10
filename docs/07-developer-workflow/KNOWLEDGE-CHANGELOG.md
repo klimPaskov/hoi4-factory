@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.114, 2026-12-10, Opus for leads and reviewers
+
+- CLAUDE.md, Delegation and parallel work: the model follows the judgment the work needs. Opus at medium effort for the lead of a priority chain, for fresh reviewers of visual work, video and public text, and for design-heavy work. Sonnet for bounded packets with a clear check, Haiku for mechanical work (D-318, which amends D-53).
+- Reason and evidence: in the night of 9 to 10 December the faults that cost rework came where judgment was needed: attribution lines and a mod's words in public pull requests against a clear order, a lead that sat idle on a failed check, a gate that passed a mod the game then rejected in four places, and a cut reported ready that was half title cards.
+
 ## 0.2.113, 2026-12-10, invented values in public text, and Windows Update before an unattended night
 
 - CLAUDE.md, External services: public fixtures, docstrings, issues and pull request text hold invented values only, never words from an unreleased mod, and a repository's own authorship rule is read before the first commit there.

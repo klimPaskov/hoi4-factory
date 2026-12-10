@@ -7,7 +7,7 @@ The slot pool, memory and disk lines, exclusive game and benchmark runs. These a
 | ID | Since | Rule in force |
 |---|---|---|
 | [D-34](../operations.md#d-34) | 2026-11-08 | Sessions are not capped, D-31 stands. The coordinator archives finished sessions and runs one heavy job at a time. |
-| [D-53](../operations.md#d-53) | 2026-11-08 | No session or worker runs above high effort, and each gets the model its work needs: Sonnet for structured or mechanical work, Opus at medium only for design-heavy work. |
+| [D-53, D-318](../operations.md#d-53) | 2026-11-08, 2026-12-10 | No session or worker runs above high effort. Each gets the model its work needs: Opus at medium effort for the lead of a priority chain, for every fresh reviewer of visual work, video and public text, and for design-heavy work. Sonnet or Haiku for bounded mechanical packets with a clear check. |
 | [D-75](../3d.md#d-75) | 2026-11-15 | Bulk 3D model work starts only after every D-57 asset type passes on the Tripo route. ZIN's own lane makes ZIN's models on the kit route. On the night of 2026-11-15 the Tripo work gets the heavy-job slot first. |
 | [D-96](../operations.md#d-96) | 2026-11-21 | Agents may drop the Linux file cache in WSL as root when memory blocks a heavy job and nothing runs in WSL. That one command is the only use of root they have. |
 | [D-113](../operations.md#d-113) | 2026-11-22 | Several heavy jobs may run at once: a pool of four slots (two at first) in `scripts/heavy-slot.sh`, each start checked against the memory and disk lines, with an exclusive mode for Windows game launches and quiet benchmarks. |

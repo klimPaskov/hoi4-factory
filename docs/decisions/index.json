@@ -2491,19 +2491,21 @@
     {
       "id": "D-53",
       "ids": [
-        "D-53"
+        "D-53",
+        "D-318"
       ],
-      "label": "D-53",
+      "label": "D-53, D-318",
       "file": "operations.md",
       "group": "Sessions and coordination",
-      "since": "2026-11-08",
+      "since": "2026-11-08, 2026-12-10",
       "status": "in force",
       "topics": [
         "sessions",
         "usage-and-pacing",
-        "heavy-jobs"
+        "heavy-jobs",
+        "trailers-and-video"
       ],
-      "rule": "No session or worker runs above high effort, and each gets the model its work needs: Sonnet for structured or mechanical work, Opus at medium only for design-heavy work.",
+      "rule": "No session or worker runs above high effort. Each gets the model its work needs: Opus at medium effort for the lead of a priority chain, for every fresh reviewer of visual work, video and public text, and for design-heavy work. Sonnet or Haiku for bounded mechanical packets with a clear check.",
       "entry": "operations.md#d-53",
       "replaces": [],
       "amended_by": []
