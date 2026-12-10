@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.115, 2026-12-10, Progress per token
+
+- CLAUDE.md, Delegation and parallel work, and the coordinate-sessions skill: progress per token is the measure. Finished work is revisited only for a concrete reason, implementation comes before further analysis, a coordinator answers no lane note that changes nothing and hands over when its context is about half full (D-319).
+- Reason and evidence: on 10 December a light pace still took 16 points of the 5-hour window in 41 minutes, mostly through lanes answering broadcasts with turns that woke the coordinator, whose context was past half.
+
 ## 0.2.114, 2026-12-10, Opus for leads and reviewers
 
 - CLAUDE.md, Delegation and parallel work: the model follows the judgment the work needs. Opus at medium effort for the lead of a priority chain, for fresh reviewers of visual work, video and public text, and for design-heavy work. Sonnet for bounded packets with a clear check, Haiku for mechanical work (D-318, which amends D-53).

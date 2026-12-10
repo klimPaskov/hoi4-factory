@@ -2511,6 +2511,24 @@
       "amended_by": []
     },
     {
+      "id": "D-319",
+      "ids": [
+        "D-319"
+      ],
+      "label": "D-319",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "sessions"
+      ],
+      "rule": "Meaningful progress per token is the measure, at a strong pace and with quality kept. Finished work is revisited only for a concrete reason, implementation comes before further analysis, and a coordinator hands over to a fresh one when its context is about half full.",
+      "entry": "operations.md#d-319",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-82",
       "ids": [
         "D-82"

@@ -128,6 +128,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-289](../operations.md#d-289) | 2026-12-06 | If the trailer lane runs out of usage, its quality loop continues overnight on his Anthropic API key, capped at 80 dollars in total, until the 3D trailer is delivered or 09:00. One night only. |
 | [D-293](../operations.md#d-293) | 2026-12-09 | Urushi development resumes as a parallel workstream under its own coordinator. It is a critical dependency of the tutorial filming, and one milestone register shows both. |
 | [D-299](../operations.md#d-299) | 2026-12-09 | The coordinator runs the consultation briefs in order without waiting for each one, and the video brief goes to the video coordinator. |
+| [D-319](../operations.md#d-319) | 2026-12-10 | Meaningful progress per token is the measure, at a strong pace and with quality kept. Finished work is revisited only for a concrete reason, implementation comes before further analysis, and a coordinator hands over to a fresh one when its context is about half full. |
 
 ## Replaced or expired on this topic
 
