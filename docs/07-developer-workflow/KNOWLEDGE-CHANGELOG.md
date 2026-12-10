@@ -2,6 +2,12 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.113, 2026-12-10, invented values in public text, and Windows Update before an unattended night
+
+- CLAUDE.md, External services: public fixtures, docstrings, issues and pull request text hold invented values only, never words from an unreleased mod, and a repository's own authorship rule is read before the first commit there.
+- CLAUDE.md, On Windows only: the coordinator checks for a pending Windows Update restart before an unattended night.
+- Reason and evidence: on 10 December a review of five HOI4 Live Tools pull requests found a mod's month name, year and screen title in two test files and two public issues, and attribution lines that repository forbids in two commits. The same night Windows Update restarted the PC at 04:31 and nothing ran until 09:07.
+
 ## 0.2.112, 2026-12-10, a harness builds its environment inside the container
 
 - CLAUDE.md, External services, outside model services: a harness builds its virtual environment, installs and caches inside the container and never copies host-built ones in.
