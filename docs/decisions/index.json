@@ -3187,8 +3187,27 @@
       "topics": [
         "releases-and-promotion"
       ],
-      "rule": "HOI4 Agentic Setup 1.0.0 is released only when the tools it installs have a clean release of their own. hoi4-imagegen 1.0.0 comes first and Setup 1.0.0 pins it. HOI4 Agent Tools on the Rust server is required as well, unless that rewrite is still far from done, in which case imagegen 1.0.0 is the minimum.",
+      "rule": "HOI4 Agentic Setup 1.0.0 is released only when the tools it installs have a clean release of their own. hoi4-imagegen 1.0.0 comes first and Setup 1.0.0 pins it. HOI4 Agent Tools on the Rust server is required as well, with no exception (D-341).",
       "entry": "operations.md#d-338",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
+      "id": "D-341",
+      "ids": [
+        "D-341"
+      ],
+      "label": "D-341",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "usage-and-pacing",
+        "releases-and-promotion"
+      ],
+      "rule": "HOI4 Agent Tools must be Rust. The all-Rust server is finished and released by 12 December 2026, under its own Opus lead with the port packets in parallel, and Setup 1.0.0 pins that release.",
+      "entry": "operations.md#d-341",
       "replaces": [],
       "amended_by": []
     },
@@ -6723,7 +6742,7 @@
         "releases-and-promotion",
         "setup"
       ],
-      "rule": "HOI4 Agentic Setup 1.0.0 is released only when the tools it installs have a clean release of their own. hoi4-imagegen 1.0.0 comes first and Setup 1.0.0 pins it. HOI4 Agent Tools on the Rust server is required as well, unless that rewrite is still far from done, in which case imagegen 1.0.0 is the minimum.",
+      "rule": "HOI4 Agentic Setup 1.0.0 is released only when the tools it installs have a clean release of their own. hoi4-imagegen 1.0.0 comes first and Setup 1.0.0 pins it. HOI4 Agent Tools on the Rust server is required as well, with no exception (D-341).",
       "entry": "operations.md#d-338",
       "replaces": [],
       "amended_by": []
