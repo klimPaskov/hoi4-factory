@@ -3081,6 +3081,25 @@
       "amended_by": []
     },
     {
+      "id": "D-332",
+      "ids": [
+        "D-332"
+      ],
+      "label": "D-332",
+      "file": "operations.md",
+      "group": "Issues, machines and outreach",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "usage-and-pacing",
+        "trailers-and-video"
+      ],
+      "rule": "No review of art assets (pictures, icons, textures, 3D models) runs on Opus. A judgment review of an asset goes to Sonnet at low or medium effort, and a mechanical check to Haiku. This narrows D-318 for assets only: fresh reviewers of video and public text stay as D-318 says.",
+      "entry": "operations.md#d-332",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "S04 authorized",
       "ids": [
         "S04 authorized"

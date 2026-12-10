@@ -2,6 +2,11 @@
 
 This is the versioned index of accepted engineering guidance changes. Detailed candidates retain evidence and review records. It is separate from product runtime memory and game design canon. Follow [the policy](REUSABLE-KNOWLEDGE-POLICY.md).
 
+## 0.2.117, 2026-12-10, No Opus reviews of art assets
+
+- CLAUDE.md, Delegation and parallel work, and the coordinate-sessions skill: a review of an art asset (picture, icon, texture, 3D model) never runs on Opus (D-332). A judgment review goes to Sonnet at low or medium effort and a mechanical check to Haiku. Reviews of video and public text keep D-318.
+- Reason and evidence: asset work is made in bulk, so an Opus reviewer per batch was a large share of the usage, and the maintainer ruled it out on 10 December.
+
 ## 0.2.116, 2026-12-10, Machine watch
 
 - The coordinate-sessions skill: a machine-watch session on Sonnet or Haiku, with a small status-line script, owns memory, disk, the slot pool, holds and the memory talk with the lanes. The coordinator's check-in reads usage only and no machine figure unless a decision needs it (D-320).
