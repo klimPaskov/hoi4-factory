@@ -75,6 +75,7 @@ Trailers and promotion videos, their standards and order. These are the rules in
 | [D-311](../operations.md#d-311) | 2026-12-09 | One workflow serves every user, the channel aims at about one strong video a month with a fair AI campaign as its flagship, the AI mod waits for the release, and both proof mods become public samples. |
 | [D-317](../operations.md#d-317) | 2026-12-10 | The Discord server promo is dropped. No session makes, edits or shows one, and nothing of it goes into another video or text. |
 | [D-324](../live-tools.md#d-324) | 2026-12-10 | ZIN is not run on the Mac for the Live Tools videos. The required film is the cut of the fair AI campaign stream, on the base game or a public mod. Amends D-257. |
+| [D-325](../operations.md#d-325) | 2026-12-10 | Until the weekly usage reset of 17 December or his word, only the critical path runs on the Windows PC: Setup 1.0.0, the tutorial gate rows, the Agent Tools re-pin and the night game runner. The video, Urushi and 3D lanes park with a resume note. |
 
 ## Replaced or expired on this topic
 

@@ -50,6 +50,7 @@ Weekly usage, session limits, model and effort choices. These are the rules in f
 | [D-273](../operations.md#d-273) | 2026-12-05 | Chaos Redux and Kaiserreich may be loaded together once to check the compatibility report in the game, on the isolated Linux copy, and on Windows through Live Tools when the Windows game is allowed, as long as the run uses little of the weekly usage. |
 | [D-277](../operations.md#d-277) | 2026-12-06 | After the stream of 6 December the 3D models, the agentic 3D workflow and its publish-ready trailer come first. Work goes on until the weekly usage reaches about 99%. Setup 1.0.0 comes second on the PC in the next cycle, and the sessions of that cycle are started and initialized before the allowance ends. On the PC this ends the park of D-270, and HOI4 Live Tools stays with the Mac. |
 | [D-289](../operations.md#d-289) | 2026-12-06 | If the trailer lane runs out of usage, its quality loop continues overnight on his Anthropic API key, capped at 80 dollars in total, until the 3D trailer is delivered or 09:00. One night only. |
+| [D-325](../operations.md#d-325) | 2026-12-10 | Until the weekly usage reset of 17 December or his word, only the critical path runs on the Windows PC: Setup 1.0.0, the tutorial gate rows, the Agent Tools re-pin and the night game runner. The video, Urushi and 3D lanes park with a resume note. |
 
 ## Replaced or expired on this topic
 

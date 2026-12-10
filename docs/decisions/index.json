@@ -2530,6 +2530,27 @@
       "amended_by": []
     },
     {
+      "id": "D-325",
+      "ids": [
+        "D-325"
+      ],
+      "label": "D-325",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "usage-and-pacing",
+        "trailers-and-video",
+        "machines"
+      ],
+      "rule": "Until the weekly usage reset of 17 December or his word, only the critical path runs on the Windows PC: Setup 1.0.0, the tutorial gate rows, the Agent Tools re-pin and the night game runner. The video, Urushi and 3D lanes park with a resume note.",
+      "entry": "operations.md#d-325",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-82",
       "ids": [
         "D-82"
