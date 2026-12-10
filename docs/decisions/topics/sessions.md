@@ -130,6 +130,7 @@ How sessions, coordinators, subagents and worktrees are run. These are the rules
 | [D-319](../operations.md#d-319) | 2026-12-10 | Meaningful progress per token is the measure, at a strong pace and with quality kept. Finished work is revisited only for a concrete reason, implementation comes before further analysis, and a coordinator hands over to a fresh one when its context is about half full. |
 | [D-320](../operations.md#d-320) | 2026-12-10 | A machine-watch session, not the main coordinator, runs the routine memory, disk, slot and hold checks. It messages the coordinator only on a breach it cannot solve or a choice that is not its own. |
 | [D-325](../operations.md#d-325) | 2026-12-10 | Until the weekly usage reset of 17 December or his word, only the critical path runs on the Windows PC: Setup 1.0.0, the tutorial gate rows, the Agent Tools re-pin and the night game runner. The video, Urushi and 3D lanes park with a resume note. |
+| [D-326](../operations.md#d-326) | 2026-12-10 | The ZIN major-tree sessions run at most three at a time and the others wait their turn. The total cost of the trees is unchanged, and each 5-hour window keeps room for the critical path of D-325 and the ZIN build chain. The coordinator reports to him again when the week reaches 60 percent. This replaces the last sentence of D-325 on ZIN keeping its own pace. |
 
 ## Replaced or expired on this topic
 

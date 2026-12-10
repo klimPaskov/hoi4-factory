@@ -2551,6 +2551,25 @@
       "amended_by": []
     },
     {
+      "id": "D-326",
+      "ids": [
+        "D-326"
+      ],
+      "label": "D-326",
+      "file": "operations.md",
+      "group": "Sessions and coordination",
+      "since": "2026-12-10",
+      "status": "in force",
+      "topics": [
+        "sessions",
+        "zin"
+      ],
+      "rule": "The ZIN major-tree sessions run at most three at a time and the others wait their turn. The total cost of the trees is unchanged, and each 5-hour window keeps room for the critical path of D-325 and the ZIN build chain. The coordinator reports to him again when the week reaches 60 percent. This replaces the last sentence of D-325 on ZIN keeping its own pace.",
+      "entry": "operations.md#d-326",
+      "replaces": [],
+      "amended_by": []
+    },
+    {
       "id": "D-82",
       "ids": [
         "D-82"
