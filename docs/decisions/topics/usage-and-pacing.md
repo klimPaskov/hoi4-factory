@@ -56,6 +56,7 @@ Weekly usage, session limits, model and effort choices. These are the rules in f
 | [D-337](../operations.md#d-337) | 2026-12-10 | Getting the work organised comes first among the four objectives of D-334: the cleanup and foundation objective is done before the others take a free lane or slot. A review that decides whether work is complete, owned or correctly recorded (a decision sweep, an audit of the open list, a check of a plan or a readiness list) is judgment work and runs on Opus at medium effort, not on Sonnet. The art asset exception of D-332 stays. |
 | [D-338](../operations.md#d-338) | 2026-12-10 | hoi4-imagegen 1.0.0 is released before HOI4 Agentic Setup 1.0.0, which pins it and carries the tool's panel. |
 | [D-339](../imagegen.md#d-339) | 2026-12-10 | hoi4-imagegen 1.0.0 is a clean release with no obvious gap: every picture kind its coverage audit found missing is built before the tag, the two large ones included (equipment designer blueprints with module icons, and a coherent interface reskin set). |
+| [D-340](../imagegen.md#d-340) | 2026-12-10 | hoi4-imagegen 0.5.0 and then 1.0.0 are both released before 12 December 2026, so ZIN has the release for its playtest of 13 December. The lane runs its parts in parallel to meet that date. |
 
 ## Replaced or expired on this topic
 

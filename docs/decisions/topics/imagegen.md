@@ -32,6 +32,7 @@ Image generation for HOI4 assets. These are the rules in force on this topic acr
 | [D-333](../imagegen.md#d-333) | 2026-12-10 | hoi4-imagegen gets a clean 1.0.0 release and a lane that owns it until then: every picture kind a mod needs is supported or named as a gap, the tool is efficient, its public text is clean, and it has a proper interface. The interface is two things: a local review page for batches, shared with the kit's gallery and the agentic canvas, and a clear panel for the tool in HOI4 Agentic Setup with sign-in, pacing and any fallback. |
 | [D-338](../operations.md#d-338) | 2026-12-10 | hoi4-imagegen 1.0.0 is released before HOI4 Agentic Setup 1.0.0, which pins it and carries the tool's panel. |
 | [D-339](../imagegen.md#d-339) | 2026-12-10 | hoi4-imagegen 1.0.0 is a clean release with no obvious gap: every picture kind its coverage audit found missing is built before the tag, the two large ones included (equipment designer blueprints with module icons, and a coherent interface reskin set). |
+| [D-340](../imagegen.md#d-340) | 2026-12-10 | hoi4-imagegen 0.5.0 and then 1.0.0 are both released before 12 December 2026, so ZIN has the release for its playtest of 13 December. The lane runs its parts in parallel to meet that date. |
 
 ## Replaced or expired on this topic
 
