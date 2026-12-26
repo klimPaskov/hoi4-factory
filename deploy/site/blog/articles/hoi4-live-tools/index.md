@@ -121,14 +121,14 @@ Test tools such as the console, effects and events are for testing sessions. In 
 
 ## What it cannot do
 
-The platform table of the README, in its own words:
+The platform table of the README:
 
 | | macOS (Apple silicon) | Windows | Linux (x86_64) |
 | --- | --- | --- | --- |
 | Runtime | native: reads the game's memory, over 200 tools | Python server: reads the screen, 57 tools | native, for developers |
 | Mod testing | yes | yes, including launching with your playset | no |
 | Campaigns (`hoi4-live play`) | yes | through the Python server | no |
-| Game version | 1.20.3.0 (build A7252CC4) | any (1.20.3.0: first live run on 23 December 2026) | 1.20.1.0 |
+| Game version | 1.20.3.0 (build A7252CC4) | 1.20.3.0 (first live run on 23 December 2026) | 1.20.1.0 |
 
 > [!LIMIT]
 > Most live tests of the macOS runtime ran with game 1.20.1.0 and development builds, and the released runtime itself has not been run against the game yet. On Windows a mod test on 1.20.3.0 passed 59 of 60 steps on 23 December. The native test plan runner is unit-tested and not yet run in the game. By the release notes no naval landing or paradrop has been shown in a game. No full 1936 to 1945 campaign has been finished, and the western campaign is not won yet.
