@@ -53,7 +53,7 @@ The file `install.lock.json` comes last. It names every file the app owns and th
 
 ## Where the pieces end up
 
-Most of it lives in the mod folder. A generated `.gitignore` keeps the parts that can be fetched again, such as `.tools/`, `hoi4_wiki/` and the Codex copies, out of your commits. HOI4 Agent Tools is installed for your user account, outside the mod, and so are Git, Python and Node.js when one of them was missing.
+Most of it lives in the mod folder. A generated `.gitignore` keeps the parts that can be fetched again, such as `.tools/`, `hoi4_wiki/` and the Codex copies, out of your commits. HOI4 Agent Tools is installed for your user account, outside the mod, and so are Git, Python and Node.js when one of them was missing. The one file that goes into the game folder is `winmm.dll` of the HOI4 Script Extender, and only if you choose it.
 
 ::drawing name="places" alt="What goes into the mod folder and what goes elsewhere on the computer" caption="Desktop app. Keys never go into the mod folder, so you can share the folder."
 

@@ -45,7 +45,7 @@ Division events now cover deployment from training, scripted creation, combat lo
 
 `winmm.dll` is a Windows library for multimedia, and the game asks for it at startup. Windows looks in the game's own folder first, so a file of that name beside `hoi4.exe` gets loaded. Mine hands every real multimedia call on to the system's `winmm.dll`, so sound and timers work as before.
 
-The library acts only inside a program called `hoi4.exe`. It takes the SHA-256 of that file and compares it with the builds it knows. Today that is one: **1.20.3.0.bb4c (9926)**, the Steam open beta. If your game still shows 1.20.3.0.ffbb (02c5), use 0.1.0.
+The library acts only inside a program called `hoi4.exe`. It takes the SHA-256 of that file and compares it with the builds it knows. Today that is one: **1.20.3.0.bb4c (9926)**, the Steam open beta. It follows the newest build of the game, so if yours shows another one, let Steam update it.
 
 ::drawing name="start" alt="Start of the game: the DLL checks the build, then the places in the code, then each module. A wrong build leaves the game untouched" caption="The right build and the wrong one. Every check comes before the change it protects."
 
@@ -162,7 +162,7 @@ The extender collects these files from all active mods and applies them while th
 ## What it cannot do
 
 > [!LIMIT]
-> Windows x64 and the 1.20.3.0.bb4c (9926) open beta, nothing else. With 1.20.3.0.ffbb (02c5), use 0.1.0. Multiplayer: every player needs the same version of the extender and the same mods. This is new and not tested yet. In 0.1.1 the effects pause in shared games.
+> Windows x64 and the 1.20.3.0.bb4c (9926) open beta, nothing else. Multiplayer: every player needs the same version of the extender and the same mods. This is new and not tested yet. In 0.1.1 the effects pause in shared games.
 
 - A feature trigger can answer yes in a shared game while the hourly work behind it pauses.
 - Script gets the state of a province, not the province's number.
